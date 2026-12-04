@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Trang chủ</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Khám phá</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Thư viện</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Lịch</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Add-on</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Thiết đặt</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>Bảng</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>Khám phá</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>Thư viện</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>Lịch</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Add-on</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Thiết đặt</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Tìm kiếm hoặc dán liên kết</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>tìm kiếm</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Toàn màn hình</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>Thử lại</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Thử lại</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>Tiếp tục xem</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>Xem tất cả</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>Xem tất cả</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>Xem tất cả</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>Phổ biến - Phim</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>Phổ biến - Loạt phim</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>Phim</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>Loạt phim</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>Phổ biến</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>Đặc sắc</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>Thể loại</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>Tất cả</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>Phim</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>Loạt phim</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>Theo lần xem cuối cùng</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>xem nhiều nhất</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>đã xem</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>chưa xem</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>Đã cài đặt</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>Tất cả</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Tìm kiếm add-on</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ Thêm add-on</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>Cấu hình</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>Tổng quan</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>giao diện</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>Trình phát</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>Truyền trực tuyến</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>Lối tắt</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>Phiên bản ứng dụng</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>Phiên bản bản dựng</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>Phiên bản máy chủ</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>Phiên bản shell</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>Tổng quan</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>giao diện</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>Trình phát</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>Truyền trực tuyến</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>Lối tắt</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>Quét mã QR hoặc mở liên kết, sau đó đăng nhập vào Stremio.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>Mở trong trình duyệt</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Hủy bỏ</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>Ngôn ngữ giao diện người dùng</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Phím Esc thoát toàn màn hình</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>Làm mờ ảnh các tập chưa xem</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>Bật hỗ trợ gamepad</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>Phụ đề</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Ngôn ngữ phụ đề mặc định</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Ngôn ngữ phụ đề thứ hai</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>Kích thước phụ đề mặc định</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>Âm thanh</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>Âm thanh vòm</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>Điều khiển</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>Nút mũi tên tua thời lượng</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>Tự động phát</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>Tự động phát tập tiếp theo</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>Công cụ torrent tích hợp của Xbox</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>Trực tuyến</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>Kích thước bộ nhớ đệm</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>Hồ sơ torrent</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>Mặc định</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>Nhanh</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>Chẩn đoán truyền trực tuyến</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>Điều hướng giữa các menu</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>Đi tới Tìm kiếm</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>Phát / Tạm dừng</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>Tua tới / lui</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>Bật/tắt phụ đề</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Quay lại</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  Đoạn giới thiệu</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Đánh dấu là đã xem</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Chia sẻ</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>Luồng</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>Đang tải luồng...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>Chi tiết lỗi</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>Thể loại</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>Dàn diễn viên</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>Đạo diễn</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>Hiển thị</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Đồng bộ lịch sử xem với Trakt</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>Xác thực</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>Thiết đặt tài khoản</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>Xuất dữ liệu người dùng</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>Đăng ký lịch</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>Liên hệ hỗ trợ</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>Mã nguồn</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>Điều khoản dịch vụ</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>Chính sách bảo mật</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>Yêu cầu xóa tài khoản</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>Đổi mật khẩu</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Hiển thị hoạt động đang xem trên Discord</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Không khả dụng trên Xbox</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>Luồng âm thanh mặc định</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>Đã đánh dấu tập là đã xem.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>Đã đánh dấu tập là chưa xem.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>Đã đánh dấu là đã xem.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>Đã đánh dấu là chưa xem.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>Đánh dấu là đã xem</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>Đánh dấu là chưa xem</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>Hồ sơ Xbox cục bộ</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>Liên kết tài khoản Stremio của bạn để đồng bộ thư viện và add-on.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>Liên kết tài khoản</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>Xác thực</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>Đăng xuất</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>Đăng xuất</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>Trợ giúp &amp; Phản hồi</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Đã lưu thiết đặt.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>Đã lưu. Hãy khởi động lại Stremio để áp dụng ngôn ngữ giao diện.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>Đã lưu. Thay đổi về truyền trực tuyến sẽ có hiệu lực sau khi khởi động lại Stremio.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>Chuyển đổi menu phụ đề</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>Chọn rãnh âm thanh</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>Điều chỉnh độ trễ phụ đề</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Tắt</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>Không có rãnh phụ đề</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>Không có rãnh âm thanh</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>Màu phụ đề</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>Màu nền phụ đề</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>Màu đường viền phụ đề</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>Trắng</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>Vàng</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>Trong suốt</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>Đen</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Nút mũi tên tua thời lượng khi giữ phím Shift</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>Phát trong nền</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>Nâng cao</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>Giải mã tăng tốc phần cứng</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>Tạm dừng phát lại khi thu nhỏ</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>Đen</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>Trắng</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>Thời lượng bật lên của video tiếp theo</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>Đã tắt</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 giây</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 giây</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 giây</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 giây</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 giây</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 giây</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 giây</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 giây</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 giây</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 giây</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 giây</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 giây</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 giây</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 giây</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 giây</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 giây</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 giây</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 giây</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>Tiếp theo</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>Tập tiếp theo đã sẵn sàng.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>Xem ngay</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>Bỏ qua</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>Thoát khi đóng</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Do Xbox quản lý</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>Phát trong trình phát ngoài</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>Đã tắt</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Xử lý video bằng GPU Nvidia</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>Chế độ video</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>Mặc định</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>Tạo kiểu phụ đề ASS</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>URL máy chủ truyền trực tuyến: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>Công cụ Xbox tích hợp</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>Thêm URL</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>Tải lại</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>Đang tải lại</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>Trực tuyến</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>Lỗi</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>Đang tải lại công cụ truyền trực tuyến tích hợp của Xbox...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>Đã tải lại công cụ truyền trực tuyến tích hợp của Xbox.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>Tải lại truyền trực tuyến không thành công:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>Điểm cuối HTTPS truyền trực tuyến: </value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>Đã tắt</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>Hồ sơ chuyển mã</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>Đã tắt</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>Phát kế tiếp</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>Không xác định</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>Thông tin được cung cấp bởi</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>Vị trí</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>Độ phân giải</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>Tốc độ phát lại</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Âm lượng</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>Đã tắt tiếng</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>Bộ đệm</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>Điều hướng lịch sử</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>Chuyển đổi toàn màn hình</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>Hiển thị lối tắt</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>Hướng dẫn gamepad</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>Điều chỉnh âm lượng</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>Bật/tắt tiếng</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>Điều chỉnh kích thước phụ đề</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>Điều chỉnh tốc độ phát lại</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>Chuyển đổi menu thông tin</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>Chuyển đổi menu tốc độ phát lại</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>Chuyển đổi menu thống kê</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>Điều khiển bằng gamepad</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>Cần trái / Phím điều hướng: Di chuyển
+A: Chọn
+B: Quay lại
+X: Hướng dẫn gamepad
+LB / RB, LT / RT: Chuyển mục
+
+Trình phát:
+X / Menu: Phát / Tạm dừng
+Y: Tỷ lệ video
+LB / RB: Phụ đề / Âm thanh
+Xem: Tốc độ phát lại
+Cần phải: Tua / Âm lượng</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Lưu</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Hủy bỏ</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>Chọn màu phụ đề</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>Chọn màu nền phụ đề</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>Chọn màu đường viền phụ đề</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>Không</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Đánh dấu là đã xem</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Bật thông báo</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>Mùa phim</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>Tập phim</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>Hiển thị luồng</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Nhiều hơn</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>Hãy nhập số mùa và số tập hợp lệ.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>Tập này không khả dụng.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>Đã đánh dấu mùa là đã xem.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>Đã đánh dấu mùa là chưa xem.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>Thêm nó vào thư viện của bạn để nhận thông báo khi nó có sẵn.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>Đã tắt thông báo.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>Đã bật thông báo.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>Đánh dấu là chưa xem</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>Đánh dấu là đã xem</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>Tắt thông báo</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>Bật thông báo</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>Sao chép liên kết luồng</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>Đã sao chép liên kết luồng vào bảng nhớ tạm.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>Sao chép liên kết tải video</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>Đã sao chép liên kết tải video vào bảng nhớ tạm.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>Sao chép liên kết nam châm</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>Đã sao chép liên kết nam châm vào bảng nhớ tạm.</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>Không có liên kết luồng nào để chia sẻ.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Thích</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Yêu thích</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>Thích</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>Bỏ thích</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>Yêu thích</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>Bỏ yêu thích</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>Đã lưu đánh giá.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>Không thể tải đánh giá của bạn.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>Không thể lưu đánh giá của bạn.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>Lịch sử tìm kiếm</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Xóa lịch sử</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>Luồng HTTP trực tiếp</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>Đang tải luồng HTTP...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>Đang phát luồng HTTP trực tiếp.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>Liên kết nam châm</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>Đang tải siêu dữ liệu torrent...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>Không phát được liên kết nam châm:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>Video đang được phát trực tuyến trước khi torrent tải xuống hoàn tất.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0} phụ đề ngoài đã sẵn sàng.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>Quá trình phát torrent chưa bắt đầu. Hãy kiểm tra tính khả dụng của các máy ngang hàng rồi thử lại.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>Đã dừng phát.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>Không thể phát liên kết đã dán:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>Lỗi phát lại, vui lòng thử lại</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>Danh mục vẫn đang tải...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>Không có add-on nào được yêu cầu cho danh mục!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>Chọn danh mục</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>Add-on này trả về nội dung trống.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>Nội dung không tải được, đã xảy ra lỗi.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>Bạn hiện đang ngoại tuyến</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>Chưa chọn danh mục nào!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>Đang tải ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>Đang tải manifest add-on</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>Add-on đã cài đặt!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>Đã xảy ra lỗi khi thêm add-on</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>Không thể truy cập add-on tại địa chỉ này. Hãy kiểm tra URL và kết nối của bạn, rồi thử lại.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>Địa chỉ này không trả về manifest add-on hợp lệ. Hãy kiểm tra URL rồi thử lại.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>Địa chỉ add-on phải bắt đầu bằng https://. Hãy kiểm tra URL rồi thử lại.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>Gỡ bỏ add-on này</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>Mở liên kết ngoài không thành công</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>Liên kết không hợp lệ</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>tìm kiếm</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>Đang tải ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>Tìm kiếm không thành công</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>Không tìm thấy kết quả</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>đang tải...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>Không tìm thấy luồng nào</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>Đang tải ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>Yêu cầu liên kết mới</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>Hết hạn sau</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>Đồng bộ hóa Add-on</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>Có gì đó không ổn!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>Phát</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>Chi tiết</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>Bỏ qua</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>Loại bỏ</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>Không tìm thấy luồng nào có thể phát.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>Đề xuất tìm kiếm</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>Chia sẻ add-on</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>Đã sao chép liên kết add-on vào bảng nhớ tạm.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>Đã đăng xuất trên Xbox này.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>Không thể xóa thông tin đăng nhập đã lưu khỏi Xbox này. Hãy thử lại.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>Không thể xóa dữ liệu tài khoản trên Xbox này. Hãy thử lại.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>Xóa tài khoản khỏi Xbox này</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>Đăng nhập</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>Đăng ký</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Mật khẩu</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Xác nhận mật khẩu</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>Tôi chấp nhận Điều khoản dịch vụ</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>Điều khoản dịch vụ</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>Tôi chấp nhận Chính sách bảo mật</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Chính sách bảo mật</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Gửi cho tôi tin tức sản phẩm của Stremio (tùy chọn)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Tài khoản Stremio</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>Dùng mã QR</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Hãy nhập địa chỉ e-mail hợp lệ.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Hãy nhập mật khẩu của bạn.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>Mật khẩu không khớp.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>Hãy chấp nhận Điều khoản dịch vụ và Chính sách bảo mật để tạo tài khoản.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>Xác thực không thành công. Hãy kiểm tra kết nối của bạn rồi thử lại.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>Đã kết nối tài khoản. Thư viện và add-on đã được đồng bộ.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>Đang kiểm tra nền tảng thời gian chạy.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>Bản dựng này yêu cầu Xbox hoặc chế độ Phát triển trên máy tính.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>Thiết bị này không tương thích với môi trường thời gian chạy cần thiết.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>Sẵn sàng.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>Cần ít nhất {0} MiB dung lượng đĩa trống cho bộ nhớ đệm torrent.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>Không thể chuẩn bị bộ nhớ tạm của Xbox.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>Không thể dọn dẹp tài nguyên khởi động một cách an toàn.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>Torrent này không chứa video được hỗ trợ.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>Hết thời gian chờ siêu dữ liệu torrent. Hãy kiểm tra mạng và tính khả dụng của máy ngang hàng.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>Không thể tải siêu dữ liệu torrent.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: Đang đệm các mảnh torrent đầu và cuối.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>Đang chờ các mảnh torrent tại vị trí phát.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>Bộ đệm đã sẵn sàng; đang tiếp tục phát.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>Mất kết nối internet; phiên torrent và bộ đệm hiện tại đang được giữ lại.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>Đã có kết nối internet.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>Kết nối internet đã trở lại; đang làm mới việc tìm máy ngang hàng qua tracker và DHT.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>Kết nối internet đã trở lại; đã làm mới việc tìm máy ngang hàng.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>Kết nối internet đã trở lại; vẫn đang tìm máy ngang hàng.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>Kết nối đã trở lại, nhưng không thể làm mới việc tìm máy ngang hàng torrent.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>Kết nối đã trở lại, nhưng chưa tìm thấy máy ngang hàng torrent nào dùng được; đang thử lại.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>Máy ngang hàng torrent và tốc độ tải xuống đã khả dụng trở lại.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>Không thể đọc hoặc dừng an toàn trạng thái bộ nhớ đệm torrent.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>Bộ nhớ đệm torrent {0} MiB đã đầy và không có mục chưa ghim nào có thể loại bỏ an toàn.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>Đã dừng truyền trực tuyến vì đã đạt giới hạn lưu trữ của phiên torrent.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>Không thể dọn dẹp tài nguyên torrent tạm thời một cách an toàn.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>Không thể dọn dẹp tài nguyên ứng dụng một cách an toàn.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>Lỗi</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>Thông điệp</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>Tải xuống</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>Máy ngang hàng</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>Đã đệm:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>Đã tải xuống</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>Kích thước bộ nhớ đệm</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>Phiên</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>Tua lại từ đầu</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>Tua lại từ đầu</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>Đang tìm thông tin video…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>Đang kết nối với nguồn…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>Đang chờ dữ liệu video…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>Đang quay lại vị trí đã lưu của bạn…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>Đang tải vị trí đã chọn…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>Tốc độ tải xuống</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>Máy ngang hàng (đã kết nối / đã biết)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>Đã tải trong phiên này</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>Bộ nhớ đệm đã cấp / giới hạn</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>Dữ liệu đã xác minh trong bộ nhớ đệm</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>Máy ngang hàng đang gửi dữ liệu</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>Dữ liệu sẵn sàng trong cửa sổ đọc</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>Bộ đệm do trình phát báo cáo</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>Mảnh đã loại bỏ</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>Mảnh đã tải lại</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>Giao diện phụ đề</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>Phụ đề của bạn sẽ trông như thế này.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>Kích cỡ</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>Kiểu</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>In đậm</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>Nhỏ</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>Vừa</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>Lớn</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>Bóng đổ</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>Tối</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>Tương phản</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>Sáng</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>Tùy chỉnh</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>Đã đồng bộ các thay đổi add-on.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>Add-on cục bộ đã thay đổi, nhưng đồng bộ tài khoản không thành công.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>Đã khôi phục tài khoản. Thư viện và add-on đã được đồng bộ.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>Phiên đã lưu của bạn đã hết hạn. Hãy liên kết lại tài khoản.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>Không thể đồng bộ tài khoản. Bạn có thể thử lại từ đây.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>Quá trình liên kết tài khoản đã bị hủy.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>Đã đồng bộ thư viện và add-on.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>Đồng bộ tài khoản không thành công. Hãy thử lại.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>Đã lưu cục bộ; thư viện sẽ được đồng bộ lại sau.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>Hãy liên kết tài khoản Stremio của bạn trước khi xuất dữ liệu.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>Không thể mở dữ liệu đã xuất.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>Không thể xuất dữ liệu người dùng. Hãy thử lại.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>Hãy liên kết tài khoản Stremio của bạn trước khi đăng ký lịch.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>Không có tập mới cho ngày này</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>Không thể mở trang đặt lại mật khẩu.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Hãy liên kết tài khoản Stremio của bạn trước khi kết nối Trakt.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>Phiên Stremio của bạn đã hết hạn. Hãy liên kết lại tài khoản.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Đã ngắt kết nối Trakt Thống kê.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Tài khoản Stremio không có mã định danh người dùng hợp lệ.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Không thể mở trang xác thực Trakt.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>Hãy hoàn tất xác thực Trakt trong trình duyệt, rồi quay lại đây.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Không thể cập nhật Trakt. Hãy thử lại.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Xác thực Trakt chưa hoàn tất.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Đã kết nối Trakt Thống kê.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Không thể làm mới trạng thái Trakt. Hãy quay lại để thử lại.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Đã mở đăng ký lịch Stremio.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>Không thể mở đăng ký lịch.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>Không tìm thấy luồng nào. Hãy cài đặt add-on cung cấp nội dung này.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>Có {0} luồng</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{0} trong số {1} luồng</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>Phát URL/Liên kết nam châm</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>Hãy bắt đầu xem một bộ phim hoặc loạt phim, nội dung đó sẽ xuất hiện ở đây.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>Đồng bộ tài khoản</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>Chi tiết lỗi</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>Tóm tắt</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>Danh sách tập</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>Danh sách tập</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 giây</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 giây</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  đến  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>Phím cách</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Thiết đặt</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>Add-on</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>Gỡ cài đặt</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>Cấu hình</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>Đặc biệt</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>Mùa {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>Tập {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>Tập phim</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>Phim</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>Loạt phim</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>Kênh</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>Kênh TV</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>Khác</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Mở thiết đặt hồ sơ</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Loại nội dung</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Danh mục</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Đoạn giới thiệu</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Thêm vào thư viện</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Hiển thị</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Màu phụ đề</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Màu nền phụ đề</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Màu đường viền phụ đề</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Chuyển đổi toàn màn hình</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Vị trí phát</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Phát hoặc tạm dừng</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tắt tiếng</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Âm lượng</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tốc độ phát lại</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Phụ đề</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Luồng âm thanh</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tỷ lệ video</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Thêm tùy chọn phát</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Mở toàn bộ chi tiết lỗi</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Thêm vào thư viện</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Quay lại danh sách tập</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Nhà cung cấp luồng</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence không khả dụng trong vùng chứa ứng dụng Xbox.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox quản lý việc tạm ngưng và đóng ứng dụng.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Trình phát ngoài dành cho máy tính không khả dụng trong vùng chứa ứng dụng Xbox.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Media Foundation quản lý việc giải mã phần cứng trên Xbox.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Các điều khiển xử lý Nvidia dành cho máy tính không được cung cấp trong vùng chứa ứng dụng Xbox.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation chọn chế độ video.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation không hỗ trợ ghi đè kiểu phụ đề ASS.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Công cụ Xbox tích hợp không sử dụng URL của máy chủ phát trực tuyến bên ngoài.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>Xem tất cả {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>Thêm vào thư viện</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>Loại khỏi Thư viện</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>Đánh dấu tập là đã xem</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>Đánh dấu tập là chưa xem</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>Đã kết nối tài khoản. Đồng bộ không thành công; hãy chọn “Đồng bộ tài khoản” để thử lại.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tất cả</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>Tất cả</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>Người dùng ẩn danh</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Xóa tìm kiếm</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>Bảng nhớ tạm không chứa URL hoặc liên kết nam châm hợp lệ.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>Cộng đồng</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>Đã cài đặt</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>Thư viện của bạn đang trống. Hãy thêm phim hoặc loạt phim từ trang chi tiết tương ứng.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>Không có mục nào trong thư viện khớp với bộ lọc đã chọn.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>Đăng nhập / Đăng ký</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>Không thể lưu trạng thái hoàn tất phát. Hãy thử lại.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>Thông tin phát</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>Cắt</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>Vừa khít</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>Kéo giãn</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>tìm kiếm</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>Chọn một tập để xem các luồng.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>Thống kê</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>Bật/tắt phụ đề</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>Tỷ lệ video</value>
+  </data>
+</root>

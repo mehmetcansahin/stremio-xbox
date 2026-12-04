@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Startseite</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Entdecken</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Bibliothek</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Kalender</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Addons</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Einstellungen</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>Dashboard</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>Entdecken</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>Bibliothek</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>Kalender</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Addons</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Einstellungen</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Suchen oder Link einfügen</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Suche</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Vollbild</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>Wiederholen</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Wiederholen</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>Weiterschauen</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>Alle anzeigen</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>Alle anzeigen</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>Alle anzeigen</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>Beliebt - Film</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>Beliebt - Serie</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>Serie</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>Beliebt</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>Vorgestellt</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>Serie</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>Nach zuletzt gesehen</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>Nach Anzahl gesehen</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>gesehen</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>Nicht gesehen</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>Installiert</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Addons suchen</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ Addon hinzufügen</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>Installieren</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>Konfigurieren</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>Allgemein</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>Oberfläche</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>Player</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>Streaming</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>Tastenkombinationen</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>App-Version</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>Build-Version</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>Server-Version</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>Shell-Version</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>Allgemein</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>Oberfläche</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>Player</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>Streaming</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>Tastenkombinationen</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>Scannen Sie den QR-Code oder öffnen Sie den Link und melden Sie sich dann bei Stremio an.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>Im Browser öffnen</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>Sprache</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Esc-Taste beendet den Vollbildmodus</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>Bilder noch nicht angesehener Folgen verpixeln</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>Gamepad-Unterstützung aktivieren</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>Untertitel</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Standardauswahl für die Untertitelsprache</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Zweite Untertitelsprache</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>Standardgröße der Untertitel</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>Surround-Sound</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>Steuerung</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>Zeitsprung mit Pfeiltasten</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>Automatische Wiedergabe</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>Nächste Episode automatisch wiedergeben</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>Native Xbox-Torrent-Engine</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>Online</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>Zwischenspeicher-Größe</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>Torrent-Profil</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>Schnell</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>Streaming-Diagnose</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>Zwischen Menüs navigieren</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>Zur Suche gehen</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>Wiedergabe / Pause</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>Vor- / zurückspulen</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>Untertitel umschalten</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Zurück</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  Filmvorschau</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Als angesehen markieren</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Teilen</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>Streams</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>Streams werden geladen...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>Fehlerdetails</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>Genres</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>Besetzung</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>Regisseure</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>Anzeigen</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt Scrobbling</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>Authentifizieren</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>Kontoeinstellungen</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>Daten exportieren</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>Kalender abonnieren</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>Kundendienst kontaktieren</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>Quellcode</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>Nutzungsbedingungen</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>Datenschutzerklärung</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>Kontolöschung anfordern</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>Passwort ändern</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Wiedergabeaktivität auf Discord anzeigen</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Auf Xbox nicht verfügbar</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>Standard-Audiospur</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>Folge als angesehen markiert.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>Folge als nicht angesehen markiert.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>Als angesehen markiert.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>Als nicht angesehen markiert.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>Als angesehen markieren</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>Als nicht angesehen markieren</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>Lokales Xbox-Profil</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>Verbinden Sie Ihr Stremio-Konto, um Ihre Bibliothek und Addons zu synchronisieren.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>Konto verbinden</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>Authentifizieren</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>Abmelden</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>Abmelden</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>Hilfe und Feedback</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Einstellungen gespeichert.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>Gespeichert. Starten Sie Stremio neu, um die Oberflächensprache zu übernehmen.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>Gespeichert. Die Streaming-Änderung wird nach einem Neustart von Stremio wirksam.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>Untertitel-Menü umschalten</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>Audio-Menü umschalten</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>Verzögerung der Untertitel anpassen</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Aus</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>Keine Untertitelspuren</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>Keine Audiospuren</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>Farbe der Untertitel</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>Hintergrundfarbe der Untertitel</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>Umrandungsfarbe der Untertitel</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>Weiß</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>Gelb</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>Transparent</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>Schwarz</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Zeitsprung mit Pfeiltasten bei gedrückter Umschalttaste</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>Im Hintergrund abspielen</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>Erweitert</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>Hardwarebeschleunigte Dekodierung</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>Wiedergabe pausieren, wenn die Anwendung minimiert wird</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>Schwarz</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>Weiß</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>Dauer des Popup für nächstes Video</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>Deaktiviert</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 Sekunden</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 Sekunden</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 Sekunden</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 Sekunden</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 Sekunden</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 Sekunden</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 Sekunden</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 Sekunden</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 Sekunden</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 Sekunden</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 Sekunden</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 Sekunden</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 Sekunden</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 Sekunden</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 Sekunden</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 Sekunden</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 Sekunden</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 Sekunden</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>Als Nächstes</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>Die nächste Folge ist bereit.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>Jetzt ansehen</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>Ablehnen</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>Beim Schließen beenden</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Von Xbox verwaltet</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>Wiedergabe im externen Player</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>Deaktiviert</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Nvidia GPU-Videoverarbeitung</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>Videomodus</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>ASS-Untertitel gestalten</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>Streaming-Server-URL: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>Native Xbox-Engine</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>URL hinzufügen</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>Neu laden</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>Wird neu geladen</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>Online</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>Fehler</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>Native Xbox-Streaming-Engine wird neu geladen...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>Native Xbox-Streaming-Engine neu geladen.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>Neuladen des Streamings fehlgeschlagen:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>Streaming-HTTPS-Endpunkt: </value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>Deaktiviert</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>Transkodierungsprofil</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>Deaktiviert</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>Nächstes abspielen</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>Unbekannt</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>Informationen bereitgestellt von</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>Auflösung</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>Wiedergabegeschwindigkeit</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Lautstärke</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>Stumm</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>Puffer</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>Im Verlauf navigieren</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>Vollbild umschalten</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>Tastenkürzel anzeigen</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>Gamepad-Anleitung</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>Lautstärke anpassen</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>Stummschaltung umschalten</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>Untertitelgröße anpassen</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>Wiedergabegeschwindigkeit anpassen</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>Info-Menü umschalten</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>Wiedergabegeschwindigkeit-Menü umschalten</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>Statistikmenü umschalten</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>Gamepad-Steuerung</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>Linker Stick / Steuerkreuz: Navigieren
+A: Auswählen
+B: Zurück
+X: Gamepad-Anleitung
+LB / RB, LT / RT: Bereich wechseln
+
+Im Player:
+X / Menü: Wiedergabe / Pause
+Y: Videoskalierung
+LB / RB: Untertitel / Audio
+Ansicht: Wiedergabegeschwindigkeit
+Rechter Stick: Spulen / Lautstärke</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Schließen</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Speichern</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Abbrechen</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>Farbe wählen:</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>Farbe wählen:</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>Farbe wählen:</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>Keine</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Als angesehen markieren</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Benachrichtigungen aktivieren</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>Staffel</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>Folge</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>Streams zeigen</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Mehr</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>Geben Sie eine gültige Staffel- und Folgennummer ein.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>Diese Folge ist nicht verfügbar.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>Staffel als angesehen markiert.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>Staffel als nicht angesehen markiert.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>Fügen Sie es zu Ihrer Bibliothek hinzu, um benachrichtigt zu werden, sobald es verfügbar ist.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>Benachrichtigungen deaktiviert.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>Benachrichtigungen aktiviert.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>Als nicht angesehen markieren</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>Als angesehen markieren</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>Benachrichtigungen deaktivieren</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>Benachrichtigungen aktivieren</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>Stream-Link kopieren</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>Stream-Link wurde in die Zwischenablage kopiert.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>Video-Download-Link kopieren</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>Video-Download-Link wurde in die Zwischenablage kopiert.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>Magnet-Link kopieren</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>Magnet-Link wurde in die Zwischenablage kopiert</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>Kein teilbarer Stream-Link verfügbar.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Gefällt mir</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Liebe ich</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>Gefällt mir</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>Gefällt mir nicht mehr</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>Liebe ich</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>Liebe ich nicht mehr</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>Bewertung gespeichert.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>Ihre Bewertung konnte nicht geladen werden.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>Ihre Bewertung konnte nicht gespeichert werden.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>Suchverlauf</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Verlauf löschen</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>Direkter HTTP-Stream</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>HTTP-Stream wird geladen...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>Direkter HTTP-Stream wird wiedergegeben.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>Magnet-Link</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>Torrent-Metadaten werden geladen...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>Magnet-Wiedergabe fehlgeschlagen:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>Das Video wird bereits gestreamt, bevor der Torrent-Download abgeschlossen ist.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0} externe Untertitel sind bereit.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>Die Torrent-Wiedergabe wurde nicht gestartet. Prüfe die Verfügbarkeit von Peers und versuche es erneut.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>Wiedergabe gestoppt.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>Der eingefügte Link konnte nicht abgespielt werden:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>Wiedergabefehler, bitte versuchen Sie es erneut</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>Katalog wird noch geladen...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>Keine Addons wurden für Kataloge angefordert!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>Katalog auswählen</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>Dieses Addon liefert leeren Inhalt.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>Diese Inhalte konnten nicht geladen werden, da ein Fehler vorlag.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>Sie sind gerade offline.</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>Kein Katalog ausgewählt!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>Wird geladen ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>Addon-Manifest wird geladen</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>Addon installiert!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>Beim Hinzufügen des Addons ist ein Fehler aufgetreten</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>Das Addon unter dieser Adresse ist nicht erreichbar. Prüfen Sie die URL und Ihre Verbindung und versuchen Sie es erneut.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>Diese Adresse hat kein gültiges Addon-Manifest geliefert. Prüfen Sie die URL und versuchen Sie es erneut.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>Addon-Adressen müssen mit https:// beginnen. Prüfen Sie die URL und versuchen Sie es erneut.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>Dieses Addon deinstallieren</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>Öffnen des externen Links fehlgeschlagen</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>Ungültiger Link</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>Installieren</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>Suche</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>Wird geladen ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>Suche fehlgeschlagen</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>Es wurden keine Ergebnisse gefunden</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>Ladevorgang...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>Keine Streams verfügbar</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>Wird geladen ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>Neuen Link anfordern</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>Läuft ab in</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>Addons Synchronisieren</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>Etwas ist schiefgelaufen!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>Abspielen</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>Ablehnen</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>Entfernen</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>Es wurden keine abspielbaren Streams gefunden.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>Suchvorschläge</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>Addon teilen</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>Addon-Link wurde in die Zwischenablage kopiert.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>Auf dieser Xbox abgemeldet.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>Die gespeicherte Anmeldung konnte nicht von dieser Xbox entfernt werden. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>Die Kontodaten auf dieser Xbox konnten nicht gelöscht werden. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>Konto von dieser Xbox entfernen</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>Anmelden</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>Registrieren</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>E-Mail</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Passwort</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Passwort bestätigen</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>Ich akzeptiere die Nutzungsbedingungen</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>Nutzungsbedingungen</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>Ich akzeptiere die Datenschutzerklärung</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Datenschutzerklärung</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Produktneuigkeiten von Stremio erhalten (optional)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Stremio-Konto</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>QR-Code verwenden</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Geben Sie eine gültige E-Mail-Adresse ein.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Geben Sie Ihr Passwort ein.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>Die Passwörter stimmen nicht überein.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>Akzeptieren Sie die Nutzungsbedingungen und die Datenschutzerklärung, um ein Konto zu erstellen.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>Authentifizierung fehlgeschlagen. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>Konto verbunden. Bibliothek und Addons sind synchronisiert.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>Laufzeitplattform wird geprüft.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>Dieser Build erfordert Xbox oder den Desktop-Entwicklermodus.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>Dieses Gerät ist nicht mit der erforderlichen Laufzeitumgebung kompatibel.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>Bereit.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>Für den Torrent-Zwischenspeicher sind mindestens {0} MiB freier Speicherplatz erforderlich.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>Der temporäre Xbox-Speicher konnte nicht vorbereitet werden.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>Die Startressourcen konnten nicht sicher bereinigt werden.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>Dieser Torrent enthält kein unterstütztes Video.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>Zeitüberschreitung beim Laden der Torrent-Metadaten. Prüfen Sie das Netzwerk und die Verfügbarkeit von Peers.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>Torrent-Metadaten konnten nicht geladen werden.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: Erste und letzte Torrent-Teile werden gepuffert.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>Warten auf Torrent-Teile an der Wiedergabeposition.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>Der Puffer ist bereit; die Wiedergabe wird fortgesetzt.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>Die Internetverbindung wurde unterbrochen; die Torrent-Sitzung und der aktuelle Puffer bleiben erhalten.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>Die Internetverbindung ist verfügbar.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>Die Internetverbindung ist wieder da; die Peer-Suche über Tracker und DHT wird aktualisiert.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>Die Internetverbindung ist wieder da; die Peer-Suche wurde aktualisiert.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>Die Internetverbindung ist wieder da; die Peer-Suche läuft noch.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>Die Verbindung ist wieder da, aber die Suche nach Torrent-Peers konnte nicht aktualisiert werden.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>Die Verbindung ist wieder da, aber es wurden noch keine nutzbaren Torrent-Peers gefunden; neuer Versuch läuft.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>Torrent-Peers und Download-Geschwindigkeit sind wieder verfügbar.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>Der Status des Torrent-Zwischenspeichers konnte nicht gelesen oder sicher gestoppt werden.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>Der Torrent-Zwischenspeicher mit {0} MiB ist voll, und kein nicht angeheftetes Element kann sicher entfernt werden.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>Das Streaming wurde beendet, weil das Speicherlimit der Torrent-Sitzung erreicht wurde.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>Temporäre Torrent-Ressourcen konnten nicht sicher bereinigt werden.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>Die Anwendungsressourcen konnten nicht sicher bereinigt werden.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>Fehler</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>Nachricht</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>Downloads</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>Peers</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>Gepuffert:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>Heruntergeladen</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>Zwischenspeicher-Größe</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>Sitzungen</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>Zum Anfang zurückspulen</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>Zum Anfang zurückspulen</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>Videoinformationen werden gesucht…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>Verbindung zu Quellen wird hergestellt…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>Warten auf Videodaten…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>Zurück zur gespeicherten Position…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>Ausgewählte Position wird geladen…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>Download-Geschwindigkeit</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>Peers (verbunden / bekannt)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>In dieser Sitzung heruntergeladen</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>Zwischenspeicher belegt / Limit</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>Verifizierte Daten im Zwischenspeicher</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>Sendende Peers</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>Bereite Daten im Lesefenster</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>Vom Player gemeldeter Puffer</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>Verdrängte Teile</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>Erneut heruntergeladene Teile</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>Untertiteldarstellung</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>So werden Ihre Untertitel aussehen.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>Größe</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>Stil</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>Fett</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>Klein</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>Mittel</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>Groß</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>Schatten</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>Dunkel</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>Kontrast</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>Hell</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>Benutzerdefiniert</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>Addon-Änderungen synchronisiert.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>Das lokale Addon wurde geändert, aber die Kontosynchronisierung ist fehlgeschlagen.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>Konto wiederhergestellt. Bibliothek und Addons sind synchronisiert.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>Ihre gespeicherte Sitzung ist abgelaufen. Verbinden Sie das Konto erneut.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>Das Konto konnte nicht synchronisiert werden. Sie können es hier erneut versuchen.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>Die Kontoverbindung wurde abgebrochen.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>Bibliothek und Addons synchronisiert.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>Kontosynchronisierung fehlgeschlagen. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>Lokal gespeichert; die Bibliothekssynchronisierung wird später erneut versucht.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>Verbinden Sie Ihr Stremio-Konto, bevor Sie Daten exportieren.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>Die exportierten Daten konnten nicht geöffnet werden.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>Die Benutzerdaten konnten nicht exportiert werden. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>Verbinden Sie Ihr Stremio-Konto, bevor Sie den Kalender abonnieren.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>Keine neuen Episoden für diesen Tag</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>Die Seite zum Zurücksetzen des Passworts konnte nicht geöffnet werden.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Verbinden Sie Ihr Stremio-Konto, bevor Sie Trakt verknüpfen.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>Ihre Stremio-Sitzung ist abgelaufen. Verbinden Sie das Konto erneut.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Trakt Scrobbling wurde getrennt.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Das Stremio-Konto hat keine gültige Benutzerkennung.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Die Trakt-Authentifizierungsseite konnte nicht geöffnet werden.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>Schließen Sie die Trakt-Authentifizierung im Browser ab und kehren Sie dann hierher zurück.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Trakt konnte nicht aktualisiert werden. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Die Trakt-Authentifizierung ist noch nicht abgeschlossen.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Trakt Scrobbling ist verbunden.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Der Trakt-Status konnte nicht aktualisiert werden. Kehren Sie zurück, um es erneut zu versuchen.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Das Stremio-Kalenderabonnement wurde geöffnet.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>Das Kalenderabonnement konnte nicht geöffnet werden.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>Keine Streams gefunden. Installieren Sie ein Addon, das diesen Titel anbietet.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>{0} Streams verfügbar</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{0} von {1} Streams</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>URL/Magnet-Link abspielen</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>Starten Sie einen Film oder eine Serie, dann erscheint der Titel hier.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>Konto synchronisieren</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>Fehlerdetails</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>Zusammenfassung</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>Folgen</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>Folgen</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 Sekunde</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 Sekunden</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  bis  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Strg + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Strg + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>Leertaste</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Umschalttaste + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Einstellungen</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>Addons</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>Deinstallieren</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>Konfigurieren</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>Specials</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>Staffel {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>Folge {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>Folge</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>Serie</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>Fernsehkanal</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>Sonstige</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Profileinstellungen öffnen</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Inhaltstyp</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Katalog</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Filmvorschau</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Zur Bibliothek hinzufügen</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Anzeigen</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Farbe der Untertitel</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Hintergrundfarbe der Untertitel</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Umrandungsfarbe der Untertitel</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Vollbild umschalten</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Wiedergabeposition</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Wiedergabe oder Pause</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Stummschalten</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Lautstärke</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Wiedergabegeschwindigkeit</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Untertitel</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Audiospuren</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Videoskalierung</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Weitere Wiedergabeoptionen</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Vollständige Fehlerdetails öffnen</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Zur Bibliothek hinzufügen</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Zurück zu den Folgen</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Stream-Anbieter</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence ist im Xbox-App-Container nicht verfügbar.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox verwaltet das Anhalten und Beenden der App.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Externe Desktop-Player sind im Xbox-App-Container nicht verfügbar.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Media Foundation verwaltet die Hardwaredekodierung auf Xbox.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Die Nvidia-Verarbeitungsoptionen für den Desktop stehen im Xbox-App-Container nicht zur Verfügung.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation wählt den Videomodus.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation erlaubt kein Überschreiben von ASS-Stilen.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Die native Xbox-Engine verwendet keine externe Streaming-Server-URL.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>Alle anzeigen: {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>Zur Bibliothek hinzufügen</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>Aus Bibliothek entfernen</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>Folge als angesehen markieren</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>Folge als nicht angesehen markieren</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>Konto verbunden. Synchronisierung fehlgeschlagen; wählen Sie „Konto synchronisieren“, um es erneut zu versuchen.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>Anonymer Benutzer</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Suche löschen</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>Die Zwischenablage enthält weder eine gültige URL noch einen gültigen Magnet-Link.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>Community</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>Installiert</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>Ihre Bibliothek ist leer. Fügen Sie einen Film oder eine Serie über die Detailseite hinzu.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>Keine Bibliothekseinträge entsprechen den ausgewählten Filtern.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>Anmelden / Registrieren</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>Der Wiedergabeabschluss konnte nicht gespeichert werden. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>Wiedergabeinformationen</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>Zuschneiden</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>Passgenau</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>Strecken</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Suche</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>Wählen Sie eine Folge aus, um die Streams anzuzeigen.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>Statistiken</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>Untertitel umschalten</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>Videoskalierung</value>
+  </data>
+</root>

@@ -1,0 +1,25 @@
+diff --git a/boost/asio/detail/winapp_thread.hpp b/boost/asio/detail/winapp_thread.hpp
+index f8399d6..d8485a7 100644
+--- a/boost/asio/detail/winapp_thread.hpp
++++ b/boost/asio/detail/winapp_thread.hpp
+@@ -89,7 +89,19 @@ public:
+   void join()
+   {
+     if (arg_)
+-      ::WaitForSingleObjectEx(arg_->thread_, INFINITE, false);
++    {
++      // Stremio Xbox probe: complete ownership cleanup after a successful join.
++      if (::WaitForSingleObjectEx(arg_->thread_, INFINITE, false) != WAIT_OBJECT_0)
++      {
++        DWORD last_error = ::GetLastError();
++        boost::system::error_code ec(last_error,
++            boost::asio::error::get_system_category());
++        boost::asio::detail::throw_error(ec, "thread.join");
++      }
++      ::CloseHandle(arg_->thread_);
++      arg_->destroy();
++      arg_ = 0;
++    }
+   }
+ 
+   // Get number of CPUs.

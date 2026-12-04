@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>முகப்பு</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>கண்டறிக</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>நூலகம்</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>நாட்காட்டி</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>துணை நிரல்கள்</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>அமைப்புகள்</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>பலகை</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>கண்டறிக</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>நூலகம்</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>நாட்காட்டி</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>துணை நிரல்கள்</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>அமைப்புகள்</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>தேடவும் அல்லது இணைப்பை ஒட்டவும்</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>தேடல்</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>முழுத் திரை</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>மீண்டும் முயற்சி</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>மீண்டும் முயற்சி</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>தொடர்ந்து பார்க்கவும்</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>அனைத்தையும் பார்</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>அனைத்தையும் பார்</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>அனைத்தையும் பார்</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>பிரபலமானவை - திரைப்படம்</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>பிரபலமானவை - தொடர்</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>திரைப்படம்</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>தொடர்</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>பிரபலமானவை</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>சிறப்பம்சங்கள்</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>வகை</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>அனைத்தும்</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>திரைப்படம்</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>தொடர்</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>கடைசியாக பார்க்கப்பட்டது</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>அதிகம் பார்க்கப்பட்டது</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>பார்க்கப்பட்டது</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>பார்க்கப்படாதவை</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>நிறுவப்பட்டது</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>அனைத்தும்</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>துணை நிரல்களைத் தேடு</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ துணை நிரலைச் சேர்</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>நிறுவு</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>கட்டமை</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>பொது</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>இடைமுகம்</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>பிளேயர்</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>ஸ்ட்ரீமிங்</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>குறுக்குவழிகள்</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>பயன்பாட்டுப் பதிப்பு</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>உருவாக்கப் பதிப்பு</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>சேவையகப் பதிப்பு</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>ஷெல் பதிப்பு</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>பொது</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>இடைமுகம்</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>பிளேயர்</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>ஸ்ட்ரீமிங்</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>குறுக்குவழிகள்</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>QR குறியீட்டை ஸ்கேன் செய்யவும் அல்லது இணைப்பைத் திறக்கவும், பிறகு Stremio-வில் உள்நுழையவும்.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>உலாவி மூலம் திற</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>ரத்துசெய்</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>UI மொழி</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Escape விசை முழுத் திரையில் இருந்து வெளியேறும்</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>பார்க்காத அத்தியாயங்கள் படத்தைத் தெளிவற்றதாக்கு</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>கேம்பேட் ஆதரவை இயக்கு</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>வசனங்கள்</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>இயல்புநிலை வசன மொழி</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>இரண்டாம் நிலை வசன மொழி</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>இயல்புநிலை வசன அளவு</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>ஆடியோ</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>சரவுண்ட் சவுண்ட்</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>கட்டுப்பாடுகள்</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>அம்பு விசைகளால் முன்/பின் நகரும் நேரம்</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>தானியங்கு-இயக்கு</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>அடுத்த அத்தியாயத்தை தானாக இயக்கு</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>உள்ளமைந்த Xbox டோரன்ட் எஞ்சின்</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>ஆன்லைனில்</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>தற்காலிக சேமிப்பு அளவு</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>டொரண்ட் சுயவிவரம்</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>இயல்புநிலை</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>வேகமான</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>ஸ்ட்ரீமிங் கண்டறிதல்</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>பட்டியல்களுக்கு இடையில் செல்லவும்</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>தேடலுக்குச் செல்</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>இயக்கு / இடைநிறுத்து</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>முன்னோக்கி / பின்னோக்கி நகர்த்து</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>வசனங்களை இயக்கு / முடக்கு</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>பின்செல்க</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  டிரெய்லர்</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>பார்க்கப்பட்டதாக குறி</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>பகிர்</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>ஸ்ட்ரீம்கள்</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>ஸ்ட்ரீம்கள் ஏற்றப்படுகின்றன...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>பிழை விவரங்கள்</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>வகைகள்</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>நடிகர்கள்</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>இயக்குனர்கள்</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>காட்டு</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt ஸ்க்ரோப்ளிங்</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>அங்கீகரி</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>கணக்கு அமைப்புகள்</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>பயனர் தரவை ஏற்றுமதி செய்</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>நாட்காட்டிக்கு சந்தா செலுத்து</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>ஆதரவைத் தொடர்பு கொள்</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>மூலக் குறியீடு</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>சேவை விதிமுறைகள்</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>தனியுரிமைக் கொள்கை</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>கணக்கு நீக்கத்தைக் கோரு</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>கடவுச்சொல்லை மாற்று</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Discord-இல் பார்க்கும் செயல்பாட்டைக் காட்டு</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Xbox-இல் கிடைக்காது</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>இயல்புநிலை ஆடியோ தடம்</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>அத்தியாயம் பார்க்கப்பட்டதாகக் குறிக்கப்பட்டது.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>அத்தியாயம் பார்க்கப்படாததாகக் குறிக்கப்பட்டது.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>பார்க்கப்பட்டதாகக் குறிக்கப்பட்டது.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>பார்க்கப்படாததாகக் குறிக்கப்பட்டது.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>பார்க்கப்பட்டதாக குறி</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>பார்க்கப்படாததாக குறி</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>உள்ளூர் Xbox சுயவிவரம்</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>உங்கள் நூலகத்தையும் துணை நிரல்களையும் ஒத்திசைக்க உங்கள் Stremio கணக்கை இணைக்கவும்.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>கணக்கை இணை</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>அங்கீகரி</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>வெளியேறு</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>வெளியேறு</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>உதவி &amp; கருத்து</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>அமைப்புகள் சேமிக்கப்பட்டன.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>சேமிக்கப்பட்டது. இடைமுக மொழியைப் பயன்படுத்த Stremio-வை மீண்டும் தொடங்கவும்.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>சேமிக்கப்பட்டது. Stremio-வை மீண்டும் தொடங்கிய பிறகு ஸ்ட்ரீமிங் மாற்றம் நடைமுறைக்கு வரும்.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>வசனங்கள் பட்டியலை மாற்று</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>ஆடியோ பட்டியலை மாற்று</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>வசனங்களின் தாமதத்தை சரிசெய்</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>ஆஃப்</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>வசனத் தடங்கள் இல்லை</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>ஆடியோ தடங்கள் இல்லை</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>வசனங்களின் வண்ணம்</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>வசனங்களின் பின்னணி வண்ணம்</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>வசனங்களின் கோடிட்டு காட்டும் வண்ணம்</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>வெள்ளை</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>மஞ்சள்</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>ஒளிபுகும்</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>கருப்பு</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Shift அழுத்திப் பிடிக்கும்போது அம்பு விசைகளால் முன்/பின் நகரும் நேரம்</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>பின்னணியில் இயக்கு</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>மேம்பட்ட</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>வன்பொருள்-விரைவுபடுத்தப்பட்ட குறியீடு நீக்கம்</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>சிறிதாக்கப்படும்போது பிளேபேக்கை இடைநிறுத்து</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>கருப்பு</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>வெள்ளை</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>அடுத்த காணொலி பாப்அப் கால அளவு</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>முடக்கப்பட்டது</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 வினாடிகள்</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 வினாடிகள்</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 வினாடிகள்</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 வினாடிகள்</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 வினாடிகள்</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 வினாடிகள்</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 வினாடிகள்</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 வினாடிகள்</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 வினாடிகள்</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 வினாடிகள்</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 வினாடிகள்</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 வினாடிகள்</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 வினாடிகள்</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 வினாடிகள்</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 வினாடிகள்</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 வினாடிகள்</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 வினாடிகள்</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 வினாடிகள்</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>அடுத்து</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>அடுத்த அத்தியாயம் தயாராக உள்ளது.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>இப்போது பார்க்கவும்</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>நிராகரி</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>மூடும்போது வெளியேறு</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Xbox நிர்வகிக்கிறது</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>வெளிப்புற பிளேயரில் இயக்கு</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>முடக்கப்பட்டது</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Nvidia GPU காணொலிச் செயலாக்கம்</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>காணொலி முறை</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>இயல்புநிலை</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>ASS வசனங்களுக்குப் பாணியைப் பயன்படுத்து</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>ஸ்ட்ரீமிங் சேவையக URL:</value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>உள்ளமைந்த Xbox எஞ்சின்</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>நிலை</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>URL-ஐச் சேர்</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>மீண்டும் ஏற்று</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>மீண்டும் ஏற்றப்படுகிறது</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>ஆன்லைனில்</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>பிழை</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>உள்ளமைந்த Xbox ஸ்ட்ரீமிங் எஞ்சின் மீண்டும் ஏற்றப்படுகிறது...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>உள்ளமைந்த Xbox ஸ்ட்ரீமிங் எஞ்சின் மீண்டும் ஏற்றப்பட்டது.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>ஸ்ட்ரீமிங்கை மீண்டும் ஏற்ற முடியவில்லை:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>ஸ்ட்ரீமிங் HTTPS இறுதிப்புள்ளி:</value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>முடக்கப்பட்டது</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>குறியீட்டு மாற்ற சுயவிவரம்</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>முடக்கப்பட்டது</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>அடுத்ததை இயக்கு</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>அறியப்படாத தலைப்பு</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>வழங்குநர்:</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>இடம்</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>தெளிவுத்திறன்</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>பிளேபேக் வேகம்</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>ஒலியளவு</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>ஒலி முடக்கப்பட்டது</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>இடையகம்</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>வரலாற்றில் செல்லவும்</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>முழுத் திரையை மாற்று</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>குறுக்குவழிகளைக் காட்டு</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>கேம்பேட் வழிகாட்டி</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>ஒலியளவைச் சரிசெய்</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>ஒலியை நிறுத்து / இயக்கு</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>வசனங்களின் அளவை சரிசெய்</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>பிளேபேக் வேகத்தைச் சரிசெய்</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>தகவல் பட்டியலை மாற்று</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>பிளேபேக் வேகப் பட்டியலை மாற்று</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>புள்ளிவிவரப் பட்டியலை மாற்று</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>கேம்பேட் கட்டுப்பாடுகள்</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>இடது ஸ்டிக் / D-பேட்: வழிசெலுத்து
+A: தேர்ந்தெடு
+B: பின்செல்க
+X: கேம்பேட் வழிகாட்டி
+LB / RB, LT / RT: பகுதியை மாற்று
+
+பிளேயர்:
+X / மெனு: இயக்கு / இடைநிறுத்து
+Y: காணொலி அளவு முறை
+LB / RB: வசனங்கள் / ஆடியோ
+வியூ: பிளேபேக் வேகம்
+வலது ஸ்டிக்: முன்/பின் நகர்த்து / ஒலியளவு</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>மூடு</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>சேமி</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ரத்துசெய்</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>ஒரு வண்ணத்தைத் தேர்ந்தெடுங்கள்:</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>ஒரு வண்ணத்தைத் தேர்ந்தெடுங்கள்:</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>ஒரு வண்ணத்தைத் தேர்ந்தெடுங்கள்:</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>ஏதுமில்லை</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>பார்க்கப்பட்டதாக குறி</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>அறிவிப்புகளை இயக்கு</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>சீசன்</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>அத்தியாயம்</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>ஸ்ட்ரீம்களைக் காட்டு</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>மேலும்</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>சரியான பருவம் மற்றும் அத்தியாய எண்ணை உள்ளிடவும்.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>இந்த அத்தியாயம் கிடைக்கவில்லை.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>பருவம் பார்க்கப்பட்டதாகக் குறிக்கப்பட்டது.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>பருவம் பார்க்கப்படாததாகக் குறிக்கப்பட்டது.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>கிடைத்தவுடன் அறிவிப்பைப் பெற உங்கள் நூலகத்தில் சேர்க்கவும்.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>அறிவிப்புகள் முடக்கப்பட்டன.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>அறிவிப்புகள் இயக்கப்பட்டன.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>பார்க்கப்படாததாக குறி</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>பார்க்கப்பட்டதாக குறி</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>அறிவிப்புகளை முடக்கு</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>அறிவிப்புகளை இயக்கு</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>ஸ்ட்ரீம் இணைப்பை நகலெடு</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>ஸ்ட்ரீம் இணைப்பு கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>காணொலி பதிவிறக்க இணைப்பை நகலெடு</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>காணொலி பதிவிறக்க இணைப்பு கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>மேக்னட் இணைப்பை நகலெடு</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>மேக்னட் இணைப்பு கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது.</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>பகிரக்கூடிய ஸ்ட்ரீம் இணைப்பு எதுவும் இல்லை.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>பிடித்தது</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>மிகவும் பிடித்தது</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>பிடித்தது</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>பிடித்ததை நீக்கு</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>மிகவும் பிடித்தது</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>மிகவும் பிடித்ததை நீக்கு</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>மதிப்பீடு சேமிக்கப்பட்டது.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>உங்கள் மதிப்பீட்டை ஏற்ற முடியவில்லை.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>உங்கள் மதிப்பீட்டைச் சேமிக்க முடியவில்லை.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>தேடல் வரலாறு</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>வரலாற்றை அழி</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>நேரடி HTTP ஸ்ட்ரீம்</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>HTTP ஸ்ட்ரீம் ஏற்றப்படுகிறது...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>நேரடி HTTP ஸ்ட்ரீம் இயங்குகிறது.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>மேக்னட் இணைப்பு</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>டோரன்ட் மெட்டாடேட்டா ஏற்றப்படுகிறது...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>மேக்னட் பிளேபேக் தோல்வியடைந்தது:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>டோரன்ட் பதிவிறக்கம் முடிவதற்கு முன்பே வீடியோ ஸ்ட்ரீம் செய்யப்படுகிறது.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0} வெளிப்புற வசன வரிகள் தயாராக உள்ளன.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>டோரன்ட் பிளேபேக் தொடங்கவில்லை. பியர்கள் கிடைப்பதைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>பிளேபேக் நிறுத்தப்பட்டது.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>ஒட்டிய இணைப்பை இயக்க முடியவில்லை:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>பிளேபேக் பிழை, மீண்டும் முயற்சிக்கவும்</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>கேட்டலாக் இன்னும் ஏற்றப்படுகிறது...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>கேட்டலாக்குகளுக்கு துணை நிரல்கள் எதுவும் கோரப்படவில்லை!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>கேட்டலாக்கைத் தேர்ந்தெடு</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>இந்த துணை நிரல் உள்ளடக்கத்தை காலியாகக் காட்டியது.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>உள்ளடக்கம் ஏற்றப்படவில்லை, பிழை ஏற்பட்டது.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>நீங்கள் தற்போது ஆஃப்லைனில் உள்ளீர்கள்</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>கேட்டலாக் எதுவும் தேர்ந்தெடுக்கப்படவில்லை!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>ஏற்றுகிறது ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>துணை நிரல் மேனிஃபெஸ்ட்டை ஏற்றுகிறது</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>துணை நிரல் நிறுவப்பட்டது!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>துணை நிரலைச் சேர்க்கும்போது பிழை ஏற்பட்டது</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>இந்த முகவரியில் உள்ள துணை நிரலை அணுக முடியவில்லை. URL மற்றும் உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>இந்த முகவரி சரியான துணை நிரல் மேனிஃபெஸ்டை வழங்கவில்லை. URL-ஐச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>துணை நிரலின் முகவரி https:// என்று தொடங்க வேண்டும். URL-ஐச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>இந்த துணை நிரலை நிறுவல் நீக்கு</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>வெளிப்புற இணைப்பைத் திறக்க முடியவில்லை</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>தவறான இணைப்பு</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>நிறுவு</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>தேடல்</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>ஏற்றுகிறது ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>தேடல் தோல்வியடைந்தது</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>முடிவுகள் எதுவும் காணப்படவில்லை</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>ஏற்றுகிறது...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>ஸ்ட்ரீம்கள் எதுவும் காணப்படவில்லை</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>ஏற்றுகிறது ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>ஒரு புதிய இணைப்பைக் கோரு</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>இதில் காலாவதியாகிறது</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>துணை நிரல்களை ஒத்திசை</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>ஏதோ தவறு நடந்தது!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>இயக்கு</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>விவரங்கள்</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>நிராகரி</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>நீக்கு</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>இயக்கக்கூடிய ஸ்ட்ரீம்கள் எதுவும் கிடைக்கவில்லை.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>தேடல் பரிந்துரைகள்</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>துணை நிரலை பகிரவும்</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>துணை நிரல் இணைப்பு கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>இந்த Xbox-இல் வெளியேறப்பட்டது.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>சேமித்த உள்நுழைவை இந்த Xbox-இலிருந்து அகற்ற முடியவில்லை. மீண்டும் முயலவும்.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>இந்த Xbox-இல் உள்ள கணக்குத் தரவை அழிக்க முடியவில்லை. மீண்டும் முயலவும்.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>இந்த Xbox-இலிருந்து கணக்கை அகற்று</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>உள்நுழை</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>பதிவு செய்க</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>மின்னஞ்சல்</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>கடவுச்சொல்</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>கடவுச்சொல்லை உறுதிப்படுத்து</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>சேவை விதிமுறைகளை ஏற்கிறேன்</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>சேவை விதிமுறைகள்</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>தனியுரிமைக் கொள்கையை ஏற்கிறேன்</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>தனியுரிமைக் கொள்கை</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Stremio தயாரிப்புச் செய்திகளை எனக்கு அனுப்பவும் (விருப்பத்தேர்வு)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Stremio கணக்கு</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>QR குறியீட்டைப் பயன்படுத்து</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>சரியான மின்னஞ்சல் முகவரியை உள்ளிடவும்.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>உங்கள் கடவுச்சொல்லை உள்ளிடவும்.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>கடவுச்சொற்கள் பொருந்தவில்லை.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>கணக்கை உருவாக்க சேவை விதிமுறைகளையும் தனியுரிமைக் கொள்கையையும் ஏற்கவும்.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>அங்கீகாரம் தோல்வியடைந்தது. உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>கணக்கு இணைக்கப்பட்டது. நூலகமும் துணை நிரல்களும் ஒத்திசைக்கப்பட்டன.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>ரன்டைம் தளம் சரிபார்க்கப்படுகிறது.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>இந்த உருவாக்கத்திற்கு Xbox அல்லது டெஸ்க்டாப் டெவலப்மென்ட் பயன்முறை தேவை.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>இந்தச் சாதனம் தேவையான ரன்டைமுடன் இணக்கமாக இல்லை.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>தயார்.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>டோரன்ட் தற்காலிக சேமிப்பிற்குக் குறைந்தது {0} MiB காலி வட்டு இடம் தேவை.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>தற்காலிக Xbox சேமிப்பகத்தைத் தயார் செய்ய முடியவில்லை.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>தொடக்க வளங்களைப் பாதுகாப்பாகச் சுத்தம் செய்ய முடியவில்லை.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>இந்த டோரன்டில் ஆதரிக்கப்படும் காணொலி எதுவும் இல்லை.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>டோரன்ட் மெட்டாடேட்டா நேரம் முடிந்தது. நெட்வொர்க்கையும் பியர்கள் கிடைப்பதையும் சரிபார்க்கவும்.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>டோரன்ட் மெட்டாடேட்டாவை ஏற்ற முடியவில்லை.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: முதல் மற்றும் கடைசி டோரன்ட் துண்டுகள் இடையகப்படுத்தப்படுகின்றன.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>பிளேபேக் இடத்திலுள்ள டோரன்ட் துண்டுகளுக்காகக் காத்திருக்கிறது.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>இடையகம் தயார்; பிளேபேக் தொடர்கிறது.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>இணைய இணைப்பு துண்டிக்கப்பட்டது; டோரன்ட் அமர்வும் தற்போதைய இடையகமும் பாதுகாக்கப்படுகின்றன.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>இணைய இணைப்பு கிடைக்கிறது.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>இணைய இணைப்பு மீண்டும் கிடைத்தது; டிராக்கர் மற்றும் DHT பியர் தேடல் புதுப்பிக்கப்படுகிறது.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>இணைய இணைப்பு மீண்டும் கிடைத்தது; பியர் தேடல் புதுப்பிக்கப்பட்டது.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>இணைய இணைப்பு மீண்டும் கிடைத்தது; பியர் தேடல் இன்னும் நடைபெறுகிறது.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>இணைப்பு மீண்டும் கிடைத்தது, ஆனால் டோரன்ட் பியர் தேடலைப் புதுப்பிக்க முடியவில்லை.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>இணைப்பு மீண்டும் கிடைத்தது, ஆனால் பயன்படுத்தக்கூடிய டோரன்ட் பியர்கள் இன்னும் கிடைக்கவில்லை; மீண்டும் முயற்சிக்கிறது.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>டோரன்ட் பியர்களும் பதிவிறக்க வேகமும் மீண்டும் கிடைக்கின்றன.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>டோரன்ட் தற்காலிக சேமிப்பு நிலையைப் படிக்கவோ பாதுகாப்பாக நிறுத்தவோ முடியவில்லை.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>{0} MiB டோரன்ட் தற்காலிக சேமிப்பு நிரம்பியுள்ளது; பாதுகாப்பாக அகற்றக்கூடிய பின் செய்யப்படாத உருப்படி எதுவும் இல்லை.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>டோரன்ட் அமர்வின் சேமிப்பு வரம்பை எட்டியதால் ஸ்ட்ரீமிங் நிறுத்தப்பட்டது.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>தற்காலிக டோரன்ட் வளங்களைப் பாதுகாப்பாகச் சுத்தம் செய்ய முடியவில்லை.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>பயன்பாட்டு வளங்களைப் பாதுகாப்பாகச் சுத்தம் செய்ய முடியவில்லை.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>பிழை</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>நிலை</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>செய்தி</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>பதிவிறக்கங்கள்</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>பியர்கள்</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>இடையகப்படுத்தப்பட்டது:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>பதிவிறக்கியது</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>தற்காலிக சேமிப்பு அளவு</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>அமர்வுகள்</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>ஆரம்பத்திற்குப் பின்னோக்கி செல்</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>ஆரம்பத்திற்குப் பின்னோக்கி செல்</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>காணொலித் தகவலைத் தேடுகிறது…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>மூலங்களுடன் இணைக்கிறது…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>காணொலித் தரவுக்காகக் காத்திருக்கிறது…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>நீங்கள் சேமித்த இடத்திற்குத் திரும்புகிறது…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>தேர்ந்தெடுத்த இடம் ஏற்றப்படுகிறது…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>பதிவிறக்க வேகம்</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>பியர்கள் (இணைந்தவை / அறியப்பட்டவை)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>இந்த அமர்வில் பதிவிறக்கியது</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>தற்காலிக சேமிப்பு ஒதுக்கீடு / வரம்பு</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>தற்காலிக சேமிப்பில் சரிபார்க்கப்பட்ட தரவு</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>தரவு அனுப்பும் பியர்கள்</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>வாசிப்புச் சாளரத்தில் தயாரான தரவு</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>பிளேயர் தெரிவித்த இடையகம்</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>வெளியேற்றப்பட்ட துண்டுகள்</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>மீண்டும் பதிவிறக்கிய துண்டுகள்</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>வசனத் தோற்றம்</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>உங்கள் வசனங்கள் இப்படித் தோன்றும்.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>அளவு</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>பாணி</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>தடித்த</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>சிறியது</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>நடுத்தரம்</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>பெரியது</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>நிழல்</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>இருண்ட</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>மாறுபாடு</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>வெளிர்</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>தனிப்பயன்</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>துணை நிரல் மாற்றங்கள் ஒத்திசைக்கப்பட்டன.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>உள்ளூர் துணை நிரல் மாற்றப்பட்டது, ஆனால் கணக்கு ஒத்திசைவு தோல்வியடைந்தது.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>கணக்கு மீட்டமைக்கப்பட்டது. நூலகமும் துணை நிரல்களும் ஒத்திசைக்கப்பட்டன.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>உங்கள் சேமிக்கப்பட்ட அமர்வு காலாவதியானது. கணக்கை மீண்டும் இணைக்கவும்.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>கணக்கை ஒத்திசைக்க முடியவில்லை. இங்கிருந்து மீண்டும் முயற்சிக்கலாம்.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>கணக்கு இணைப்பு ரத்துசெய்யப்பட்டது.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>நூலகமும் துணை நிரல்களும் ஒத்திசைக்கப்பட்டன.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>கணக்கு ஒத்திசைவு தோல்வியடைந்தது. மீண்டும் முயற்சிக்கவும்.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>சாதனத்தில் சேமிக்கப்பட்டது; நூலக ஒத்திசைவு பின்னர் மீண்டும் முயற்சிக்கப்படும்.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>தரவை ஏற்றுமதி செய்வதற்கு முன் உங்கள் Stremio கணக்கை இணைக்கவும்.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>ஏற்றுமதி செய்யப்பட்ட தரவைத் திறக்க முடியவில்லை.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>பயனர் தரவை ஏற்றுமதி செய்ய முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>நாட்காட்டிக்கு சந்தா செலுத்தும் முன் உங்கள் Stremio கணக்கை இணைக்கவும்.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>இந்த நாளுக்கு புதிய அத்தியாயங்கள் இல்லை</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>கடவுச்சொல் மீட்டமைப்புப் பக்கத்தைத் திறக்க முடியவில்லை.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Trakt-ஐ இணைக்கும் முன் உங்கள் Stremio கணக்கை இணைக்கவும்.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>உங்கள் Stremio அமர்வு காலாவதியானது. கணக்கை மீண்டும் இணைக்கவும்.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Trakt ஸ்க்ரோப்ளிங் துண்டிக்கப்பட்டது.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Stremio கணக்கில் சரியான பயனர் அடையாளங்காட்டி இல்லை.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Trakt அங்கீகாரப் பக்கத்தைத் திறக்க முடியவில்லை.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>உலாவியில் Trakt அங்கீகாரத்தை முடித்து, பிறகு இங்கே திரும்பவும்.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Trakt-ஐப் புதுப்பிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Trakt அங்கீகாரம் இன்னும் முடியவில்லை.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Trakt ஸ்க்ரோப்ளிங் இணைக்கப்பட்டுள்ளது.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Trakt நிலையைப் புதுப்பிக்க முடியவில்லை. மீண்டும் முயற்சிக்க இங்கே திரும்பவும்.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Stremio நாட்காட்டி சந்தா திறக்கப்பட்டது.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>நாட்காட்டி சந்தாவைத் திறக்க முடியவில்லை.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>ஸ்ட்ரீம்கள் எதுவும் காணப்படவில்லை. இந்தத் தலைப்பை வழங்கும் துணை நிரலை நிறுவவும்.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>{0} ஸ்ட்ரீம்கள் கிடைக்கின்றன</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{1}-இல் {0} ஸ்ட்ரீம்கள்</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>URL/மேக்னட் இணைப்பை இயக்கு</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>ஒரு திரைப்படம் அல்லது தொடரைப் பார்க்கத் தொடங்கவும், அது இங்கே தோன்றும்.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>கணக்கை ஒத்திசை</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>பிழை விவரங்கள்</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>சுருக்கம்</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>அத்தியாயங்கள்</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>அத்தியாயங்கள்</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 வினாடி</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 வினாடிகள்</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  க்கு  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>இடைவெளி</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>ஷிஃப்ட் + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>அமைப்புகள்</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>துணை நிரல்கள்</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>நிறுவல் நீக்கு</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>கட்டமை</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>சிறப்பு</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>பருவம் {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>அத்தியாயம் {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>அத்தியாயம்</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>திரைப்படம்</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>தொடர்</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>சேனல்</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>டிவி சேனல்</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>மற்றவை</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>சுயவிவர அமைப்புகளைத் திற</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>உள்ளடக்க வகை</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>கேட்டலாக்</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>டிரெய்லர்</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>நூலகத்தில் சேர்க்கவும்</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>காட்டு</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>வசனங்களின் வண்ணம்</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>வசனங்களின் பின்னணி வண்ணம்</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>வசனங்களின் கோடிட்டு காட்டும் வண்ணம்</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>முழுத் திரையை மாற்று</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>பிளேபேக் இடம்</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>இயக்கு அல்லது இடைநிறுத்து</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ஒலியை நிறுத்து</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>ஒலியளவு</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>பிளேபேக் வேகம்</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>வசனங்கள்</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ஆடியோ தடங்கள்</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>காணொலி அளவு</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>மேலும் பிளேபேக் விருப்பங்கள்</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>முழுப் பிழை விவரங்களைத் திற</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>நூலகத்தில் சேர்க்கவும்</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>அத்தியாயங்களுக்குத் திரும்பு</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>ஸ்ட்ரீம் வழங்குநர்</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox பயன்பாட்டுக் கொள்கலனில் Discord Rich Presence கிடைக்காது.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>பயன்பாட்டை இடைநீக்குவதையும் மூடுவதையும் Xbox நிர்வகிக்கிறது.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>வெளிப்புற டெஸ்க்டாப் பிளேயர்கள் Xbox பயன்பாட்டுக் கொள்கலனில் கிடைக்காது.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox-இல் வன்பொருள் குறியீடு நீக்கத்தை Media Foundation நிர்வகிக்கிறது.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Nvidia டெஸ்க்டாப் செயலாக்கக் கட்டுப்பாடுகள் Xbox பயன்பாட்டுக் கொள்கலனில் வழங்கப்படவில்லை.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation காணொலி முறையைத் தேர்ந்தெடுக்கிறது.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation ASS பாணி மேலெழுதல்களை வழங்காது.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>உள்ளமைந்த Xbox எஞ்சின் வெளிப்புற ஸ்ட்ரீமிங் சேவையக URL-ஐப் பயன்படுத்துவதில்லை.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>{0} அனைத்தையும் பார்</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>நூலகத்தில் சேர்க்கவும்</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>நூலகத்திலிருந்து நீக்கவும்</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>அத்தியாயத்தைப் பார்க்கப்பட்டதாகக் குறி</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>அத்தியாயத்தைப் பார்க்கப்படாததாகக் குறி</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>கணக்கு இணைக்கப்பட்டது. ஒத்திசைவு தோல்வியடைந்தது; மீண்டும் முயற்சிக்க “கணக்கை ஒத்திசை” என்பதைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>அனைத்தும்</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>அனைத்தும்</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>அநாமதேய பயனர்</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>தேடலை அழி</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>கிளிப்போர்டில் சரியான URL அல்லது மேக்னட் இணைப்பு இல்லை.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>சமூகம்</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>நிறுவப்பட்டது</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>உங்கள் நூலகம் காலியாக உள்ளது. திரைப்படம் அல்லது தொடரை அதன் விவரங்கள் பக்கத்திலிருந்து சேர்க்கவும்.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>தேர்ந்தெடுத்த வடிப்பான்களுடன் பொருந்தும் நூலக உருப்படிகள் எதுவும் இல்லை.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>உள்நுழை / பதிவு செய்க</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>பிளேபேக் நிறைவைச் சேமிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>பிளேபேக் தகவல்</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>செதுக்கு</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>பொருத்து</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>நீட்டு</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>தேடல்</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>ஸ்ட்ரீம்களைக் காண ஒரு அத்தியாயத்தைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>புள்ளிவிவரங்கள்</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>வசனங்களை இயக்கு / முடக்கு</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>காணொலி அளவு</value>
+  </data>
+</root>

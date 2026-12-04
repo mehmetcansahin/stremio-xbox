@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>בית</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>גלה</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ספרייה</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>לוח שנה</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>תוספים</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>הגדרות</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>לוח</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>גלה</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>ספרייה</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>לוח שנה</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>תוספים</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>הגדרות</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>חפש או הדבק קישור</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>חיפוש</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>מסך מלא</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>לנסות שוב</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>לנסות שוב</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>המשך צפייה</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>להציג הכל</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>להציג הכל</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>להציג הכל</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>פופולרי - סרט</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>פופולרי - סדרה</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>סרט</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>סדרה</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>פופולרי</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>מומלצים</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>סוגה</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>הכל</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>סרט</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>סדרה</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>לפי נראה לאחרונה</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>לפי פעמים שנצפה</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>נצפה</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>לא נצפה</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>מותקן</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>הכל</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>חיפוש תוספים</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ הוספת תוסף</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>התקנה</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>הגדר</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>כללי</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>מראה</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>נגן</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>הזרמה</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>קיצורי דרך</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>גרסת אפליקציה</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>גרסת בנייה</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>גרסת שרת</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>גרסת מעטפת</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>כללי</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>מראה</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>נגן</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>הזרמה</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>קיצורי דרך</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>יש לסרוק את קוד ה-QR או לפתוח את הקישור, ואז להתחבר ל-Stremio.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>פתח בדפדפן</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>ביטול</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>שפת ממשק</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>יש ללחוץ על Escape כדי לצאת ממצב מסך מלא</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>טשטוש תמונות של פרקים שלא נצפו</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>הפעלת תמיכה בבקר משחק</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>כתוביות</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>שפת כתוביות ברירת מחדל</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>שפת כתוביות משנית</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>גודל כתוביות ברירת מחדל</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>אודיו</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>קול היקפי</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>בקרה</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>מקשי החצים כדי לנוע בזמן</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>ניגון אוטומטי</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>לנגן אוטומטית את הפרק הבא</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>מנוע טורנט מובנה ל-Xbox</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>מחובר</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>גודל המטמון</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>פרופיל הטורנט</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>ברירת מחדל</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>מהיר</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>אבחון הזרמה</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>ניווט בין תפריטים</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>מעבר לחיפוש</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>ניגון / עצירה</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>דילוג קדימה / אחורה</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>הפעלה / כיבוי כתוביות</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>חזור</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  קדימון</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>סמן כנצפה</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>שתף</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>מקורות</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>טוען מקורות...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>פרטי השגיאה</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>ז'אנר</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>משתתפים</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>במאים</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>הצג</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt שילוב</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>התחברות</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>הגדרות חשבון</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>ייצוא מידע</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>הרשמה ללוח שנה</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>צור קשר עם התמיכה</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>קוד מקור</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>תנאי שימוש</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>מדיניות הפרטיות</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>בקשה להסרת חשבון</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>שנה סיסמה</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>הצגת פעילות הצפייה ב-Discord</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>לא זמין ב-Xbox</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>פס קול ברירת מחדל</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>הפרק סומן כנצפה.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>הפרק סומן כלא נצפה.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>סומן כנצפה.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>סומן כלא נצפה.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>סמן כנצפה</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>סמן כלא נצפה</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>פרופיל Xbox מקומי</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>יש לקשר את חשבון ה-Stremio כדי לסנכרן את הספרייה והתוספים.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>קישור חשבון</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>התחברות</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>התנתקות</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>התנתקות</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>עזרה ומשוב</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>ההגדרות נשמרו.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>נשמר. יש להפעיל מחדש את Stremio כדי להחיל את שפת הממשק.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>נשמר. שינוי ההזרמה ייכנס לתוקף לאחר הפעלה מחדש של Stremio.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>פתיחת תפריט כתוביות</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>בחירת רצועת אודיו</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>כוונון השהיית הכתוביות</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>כבוי</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>אין רצועות כתוביות</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>אין רצועות אודיו</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>צבע כתוביות</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>צבע רקע עבור כתוביות</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>צבע מתאר עבור כתוביות</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>לבן</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>צהוב</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>שקוף</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>שחור</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>מקשי החצים כדי לנוע בזמן כאשר המקש Shift מוחזק</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>נגן ברקע</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>מתקדם</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>פענוח מואץ בחומרה</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>השהיית ניגון כאשר החלון ממוזער</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>שחור</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>לבן</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>משך הסרטון הקופץ הבא</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>מבוטל</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 שניות</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 שניות</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 שניות</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 שניות</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 שניות</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 שניות</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 שניות</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 שניות</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 שניות</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 שניות</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 שניות</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 שניות</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 שניות</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 שניות</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 שניות</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 שניות</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 שניות</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 שניות</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>בהמשך</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>הפרק הבא מוכן.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>צפייה כעת</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>הסתרה</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>יציאה בעת סגירה</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>מנוהל על ידי Xbox</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>שימוש בנגן חיצוני</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>מבוטל</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>עיבוד וידאו באמצעות Nvidia GPU</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>מצב וידאו</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>ברירת מחדל</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>עיצוב כתוביות ASS</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>כתובת שרת הזרמה: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>מנוע Xbox מובנה</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>סטטוס</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>הוספת URL</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>טעינה מחדש</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>טוען מחדש</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>מחובר</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>שגיאה</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>טוען מחדש את מנוע ההזרמה המובנה של Xbox...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>מנוע ההזרמה המובנה של Xbox נטען מחדש.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>הטעינה מחדש של ההזרמה נכשלה:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>כתובת הזרמה ב־HTTPS: </value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>מבוטל</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>פרופיל לקידוד</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>מבוטל</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>הפעלת הבא</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>לא ידוע</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>מסופק על ידי</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>מיקום</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>רזולוציה</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>מהירות ניגון</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>עוצמת קול</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>מושתק</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>אגירה</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>ניווט בהיסטוריה</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>מסך מלא</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>הצגת קיצורי דרך</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>מדריך בקר משחק</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>כוונון עוצמת הקול</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>השתקה / ביטול השתקה</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>כוונון גודל הכתוביות</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>כוונון מהירות הניגון</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>פתיחת תפריט מידע</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>פתיחת תפריט מהירות הניגון</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>פתיחת תפריט סטטיסטיקה</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>פקדי בקר משחק</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>סטיק שמאלי / לחצני כיוונים: ניווט
+A: בחירה
+B: חזור
+X: מדריך בקר משחק
+LB / RB, LT / RT: מעבר בין אזורים
+
+נגן:
+X / תפריט: ניגון / עצירה
+Y: קנה מידה של הווידאו
+LB / RB: כתוביות / אודיו
+תצוגה: מהירות ניגון
+סטיק ימני: דילוג / עוצמת קול</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>סגירה</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>שמירה</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>ביטול</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>בחירת צבע כתוביות</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>בחירת צבע רקע לכתוביות</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>בחירת צבע מתאר לכתוביות</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>כלום</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>סמן כנצפה</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>אפשר התראות</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>עונה</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>פרק</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>הצגת זרימות</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>עוד</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>יש להזין מספר עונה ופרק תקינים.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>פרק זה אינו זמין.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>העונה סומנה כנצפתה.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>העונה סומנה כלא נצפתה.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>הוסף לסיפריה וקבל התרעה מתי שיהיה מוכן.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>ההתראות הושבתו.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>ההתראות הופעלו.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>סמן כלא נצפה</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>סמן כנצפה</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>השבת התראות</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>אפשר התראות</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>העתקת קישור הזרמה</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>קישור ההזרמה הועתק ללוח.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>העתקת קישור הורדה</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>קישור הורדת הווידאו הועתק ללוח.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>העתקת קישור magnet</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>קישור magnet הועתק ללוח.</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>אין קישור הזרמה זמין לשיתוף.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>אהבתי</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>אהבתי מאוד</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>אהבתי</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>ביטול אהבתי</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>אהבתי מאוד</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>ביטול אהבתי מאוד</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>הדירוג נשמר.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>לא ניתן היה לטעון את הדירוג שלך.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>לא ניתן היה לשמור את הדירוג שלך.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>היסטוריית החיפושים</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>נקה היסטוריה</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>הזרמת HTTP ישירה</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>טוען הזרמת HTTP...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>מנגן הזרמת HTTP ישירה.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>קישור magnet</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>טוען מטא-נתונים של הטורנט...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>ניגון ה-magnet נכשל:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>הסרטון מוזרם לפני שהורדת הטורנט הושלמה.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>כתוביות חיצוניות מוכנות: {0}.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>הפעלת הטורנט לא התחילה. יש לבדוק את זמינות העמיתים ולנסות שוב.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>ההפעלה הופסקה.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>לא ניתן לנגן את הקישור שהודבק:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>שגיאת ניגון, נא לנסות שוב</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>הקטלוג עדיין נטען...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>לא התבקשו תוספים לקטלוגים!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>בחר קטלוג</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>תוסף זה החזיר תוכן ריק.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>טעינת התוכן נכשלה, אירעה שגיאה.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>הנך כרגע מנותק</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>לא נבחר קטלוג!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>טוען ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>טוען את המניפסט של התוסף</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>התוסף מותקן!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>אירעה שגיאה בזמן הוספת התוסף</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>לא ניתן להגיע לתוסף בכתובת זו. יש לבדוק את הכתובת ואת החיבור ולנסות שוב.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>כתובת זו לא החזירה מניפסט תקין של תוסף. יש לבדוק את הכתובת ולנסות שוב.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>כתובת התוסף חייבת להתחיל ב-https://. יש לבדוק את הכתובת ולנסות שוב.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>הסרת תוסף זה</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>שגיאה בפתיחת קישור חיצוני</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>קישור לא תקין</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>התקנה</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>חיפוש</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>טוען ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>חיפוש כשל</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>לא נמצאו תוצאות</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>טוען...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>לא נמצאו מקורות</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>טוען ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>בקש קישור חדש</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>יפוג בעוד</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>סינכרון תוספים</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>משהו רע קרה!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>ניגון</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>פרטים</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>הסתרה</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>הסרה</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>לא נמצאו מקורות שניתן לנגן.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>המלצות חיפוש</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>שתף את התוסף</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>קישור התוסף הועתק ללוח.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>בוצעה התנתקות ב-Xbox זה.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה להסיר את הכניסה השמורה מה-Xbox הזה. יש לנסות שוב.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה למחוק את נתוני החשבון ב-Xbox הזה. יש לנסות שוב.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>הסרת החשבון מה-Xbox הזה</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>התחברות</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>הרשמה</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>דואר אלקטרוני</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>סיסמה</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>אישור סיסמה</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>תנאי השימוש מקובלים עליי</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>תנאי שימוש</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>מדיניות הפרטיות מקובלת עליי</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>מדיניות הפרטיות</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>שלחו לי עדכונים על מוצרי Stremio (אופציונלי)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>חשבון Stremio</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>שימוש בקוד QR</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>יש להזין כתובת דואר אלקטרוני תקינה.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>יש להזין סיסמה.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>הסיסמאות אינן תואמות.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>יש לאשר את תנאי השימוש ואת מדיניות הפרטיות כדי ליצור חשבון.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>האימות נכשל. יש לבדוק את החיבור ולנסות שוב.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>החשבון חובר. הספרייה והתוספים סונכרנו.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>בודק את פלטפורמת ההרצה.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>גרסה זו דורשת Xbox או מצב פיתוח למחשב שולחני.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>מכשיר זה אינו תואם לסביבת ההרצה הנדרשת.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>מוכן.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>נדרשים לפחות {0} MiB של שטח פנוי בדיסק עבור מטמון הטורנט.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה להכין את האחסון הזמני ב-Xbox.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה לנקות את משאבי ההפעלה בבטחה.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>טורנט זה אינו מכיל וידאו נתמך.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>תם הזמן לטעינת המטא-נתונים של הטורנט. יש לבדוק את הרשת ואת זמינות העמיתים.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה לטעון את המטא-נתונים של הטורנט.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: אוגר את החלקים הראשונים והאחרונים של הטורנט.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>ממתין לחלקי טורנט במיקום הניגון.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>האגירה מוכנה; הניגון נמשך.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>החיבור לאינטרנט אבד; סשן הטורנט והאגירה הנוכחית נשמרים.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>החיבור לאינטרנט זמין.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>החיבור לאינטרנט חזר; איתור העמיתים דרך טראקרים ו-DHT מתרענן.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>החיבור לאינטרנט חזר; איתור העמיתים רוענן.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>החיבור לאינטרנט חזר; איתור העמיתים עדיין מתבצע.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>החיבור חזר, אך לא ניתן היה לרענן את איתור עמיתי הטורנט.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>החיבור חזר, אך עדיין לא נמצאו עמיתי טורנט שמישים; מנסה שוב.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>עמיתי הטורנט ומהירות ההורדה זמינים שוב.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>לא ניתן היה לקרוא את מצב מטמון הטורנט או לעצור אותו בבטחה.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>מטמון הטורנט בגודל {0} MiB מלא, ואין פריט לא מוצמד שניתן לפנות בבטחה.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>ההזרמה נעצרה כי הושגה מגבלת האחסון של סשן הטורנט.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה לנקות בבטחה את משאבי הטורנט הזמניים.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה לנקות את משאבי היישום בבטחה.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>שגיאה</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>סטטוס</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>הודעה</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>הורדות</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>עמיתים</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>נאגר:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>הורד</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>גודל המטמון</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>סשנים</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>חזור להתחלה</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>חזור להתחלה</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>מאתר את פרטי הווידאו…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>מתחבר למקורות…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>ממתין לנתוני וידאו…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>חוזר למיקום השמור…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>טוען את המיקום שנבחר…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>מהירות הורדה</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>עמיתים (מחוברים / ידועים)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>הורד בסשן זה</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>הקצאת מטמון / מגבלה</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>נתונים מאומתים במטמון</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>עמיתים ששולחים נתונים</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>נתונים מוכנים בחלון הקריאה</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>אגירה שדווחה על ידי הנגן</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>חלקים שפונו</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>חלקים שהורדו מחדש</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>מראה הכתוביות</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>כך ייראו הכתוביות שלך.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>גודל</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>סגנון</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>מודגש</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>קטן</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>בינוני</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>גדול</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>צל</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>כהה</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>ניגודיות</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>בהיר</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>מותאם אישית</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>שינויי התוספים סונכרנו.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>התוסף המקומי השתנה, אך סנכרון החשבון נכשל.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>החשבון שוחזר. הספרייה והתוספים סונכרנו.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>תוקף ההתחברות השמורה פג. יש לקשר את החשבון מחדש.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה לסנכרן את החשבון. אפשר לנסות שוב מכאן.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>קישור החשבון בוטל.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>הספרייה והתוספים סונכרנו.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>סנכרון החשבון נכשל. יש לנסות שוב.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>נשמר מקומית; סנכרון הספרייה ינוסה שוב מאוחר יותר.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>יש לקשר את חשבון ה-Stremio לפני ייצוא המידע.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה לפתוח את המידע המיוצא.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה לייצא את מידע המשתמש. יש לנסות שוב.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>יש לקשר את חשבון ה-Stremio לפני ההרשמה ללוח השנה.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>אין פרקים חדשים ליום זה</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה לפתוח את דף איפוס הסיסמה.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>יש לקשר את חשבון ה-Stremio לפני חיבור Trakt.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>תוקף ההתחברות ל-Stremio פג. יש לקשר את החשבון מחדש.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>השילוב עם Trakt נותק.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>לחשבון ה-Stremio אין מזהה משתמש תקין.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה לפתוח את דף האימות של Trakt.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>יש להשלים את האימות של Trakt בדפדפן ואז לחזור לכאן.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה לעדכן את Trakt. יש לנסות שוב.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>האימות של Trakt עדיין לא הושלם.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>השילוב עם Trakt מחובר.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה לרענן את מצב Trakt. יש לחזור כדי לנסות שוב.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>המינוי ללוח השנה של Stremio נפתח.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>לא ניתן היה לפתוח את המינוי ללוח השנה.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>לא נמצאו מקורות. יש להתקין תוסף שמספק את התוכן הזה.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>{0} מקורות זמינים</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{0} מתוך {1} מקורות</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>ניגון קישור URL/Magnet</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>סרטים וסדרות שהתחלת לצפות בהם יופיעו כאן.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>סנכרון חשבון</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>פרטי השגיאה</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>תקציר</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>פרקים</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>פרקים</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 שנייה</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 שניות</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  אל  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>רווח</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>הגדרות</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>תוספים</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>הסר התקנה</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>הגדר</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>מיוחד</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>עונה {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>פרק {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>פרק</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>סרט</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>סדרה</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>ערוץ</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>ערוץ טלויזיה</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>אחר</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>פתיחת הגדרות הפרופיל</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>סוג תוכן</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>קטלוג</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>קדימון</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>הוסף לספרייה</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>הצג</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>צבע כתוביות</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>צבע רקע עבור כתוביות</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>צבע מתאר עבור כתוביות</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>מסך מלא</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>מיקום הניגון</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ניגון או השהיה</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>השתקה</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>עוצמת קול</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>מהירות ניגון</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>כתוביות</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>רצועות שמע</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>קנה מידה של הווידאו</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>אפשרויות ניגון נוספות</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>פתיחת פרטי השגיאה המלאים</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>הוסף לספרייה</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>חזרה לפרקים</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>ספק המקורות</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence אינו זמין במכל האפליקציה של Xbox.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox מנהל את ההשעיה והסגירה של האפליקציה.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>נגנים חיצוניים למחשב שולחני אינם זמינים במכל האפליקציה של Xbox.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Media Foundation מנהל את הפענוח בחומרה ב-Xbox.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>פקדי העיבוד של Nvidia למחשב שולחני אינם זמינים במכל האפליקציה של Xbox.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation בוחר את מצב הווידאו.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation אינו מאפשר לעקוף את סגנון כתוביות ASS.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>מנוע Xbox המובנה אינו משתמש בכתובת URL של שרת סטרימינג חיצוני.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>הצגת הכל: {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>הוסף לספרייה</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>הסר מהספרייה</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>סמן את הפרק כנצפה</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>סמן את הפרק כלא נצפה</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>החשבון חובר. הסנכרון נכשל; כדי לנסות שוב, יש לבחור באפשרות "סנכרון חשבון".</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>הכל</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>הכל</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>משתמש אנונימי</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>ניקוי החיפוש</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>הלוח אינו מכיל כתובת URL או קישור magnet תקינים.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>קהילה</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>מותקן</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>הספרייה שלך ריקה. אפשר להוסיף סרט או סדרה מדף הפרטים שלהם.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>אין פריטים בספרייה שתואמים למסננים שנבחרו.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>התחברות / הרשמה</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>לא ניתן היה לשמור את סיום הניגון. יש לנסות שוב.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>מידע על הניגון</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>חיתוך</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>התאמה</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>מתיחה</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>חיפוש</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>יש לבחור פרק כדי להציג את המקורות.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>סטטיסטיקה</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>הפעלה / כיבוי כתוביות</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>קנה מידה של הווידאו</value>
+  </data>
+</root>

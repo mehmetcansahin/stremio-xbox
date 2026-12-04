@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Acasă</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Descoperă</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Bibliotecă</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Calendar</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Extensii</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Setări</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>Acasă</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>Descoperă</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>Bibliotecă</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>Calendar</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Extensii</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Setări</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Caută sau lipește linkul</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>căutare</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pe tot ecranul</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>Reîncercare</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Reîncercare</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>Continuați vizionarea</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>Vezi tot</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>Vezi tot</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>Vezi tot</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>Popular - Film</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>Popular - Serial</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>Serial</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>Popular</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>Recomandat</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>Gen</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>Toate</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>Serial</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>După ultima vizionare</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>După numărul de vizionări</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>văzute</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>Nevizionat</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>Instalat</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>Toate</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Căutați extensii</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ Adaugă extensie</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>Instalează</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>Configurați</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>interfață</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>Player</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>Streaming</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>Comenzi rapide</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>Versiune Aplicație</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>Versiune Build</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>Versiune Server</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>Versiune Shell</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>interfață</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>Player</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>Streaming</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>Comenzi rapide</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>Scanează codul QR sau deschide linkul, apoi conectează-te la Stremio.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>Deschideți în browser</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Anulează</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>Limbă UI</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Tasta Esc iese din modul ecran complet</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>Blurează episoadele nevizionate</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>Activați suportul pentru gamepad</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>Subtitrări</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Limbă implicită subtitrări</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Limbă secundară subtitrări</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>Dimensiune implicită subtitrărilor</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>Sunet surround</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>Comenzi</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>Derulare înainte/înapoi</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>Redare automată</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>Redare automată episod următor</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>Motor torrent Xbox nativ</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>Online</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>Dimensiune cache</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>Profil torrent</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>Implicit</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>Rapid</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>Diagnosticare streaming</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>Navigați între meniuri</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>Accesați căutarea</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>Redați / Pauză</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>Derulare înainte / înapoi</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>Comutare subtitrări</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Înapoi</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  Trailer</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Marcați ca vizualizat</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Partajați</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>Fluxuri</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>Se încarcă fluxurile...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>Detalii eroare</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>Genuri</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>Distribuție</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>Regizori</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>Arată</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Scrobbling Trakt</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>Autentificare</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>Setări cont</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>Exportă datele utilizatorului</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>Abonați-vă la calendar</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>Contactați suportul tehnic</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>Codul sursă</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>Termeni și Condiții</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>Politica de Confidențialitate</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>Solicitați ștergerea contului</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>Schimbați parola</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Afișează activitatea de vizionare pe Discord</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Indisponibil pe Xbox</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>Coloana audio implicită</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>Episodul a fost marcat ca vizionat.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>Episodul a fost marcat ca nevizionat.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>Marcat ca vizionat.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>Marcat ca nevizionat.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>Marcați ca vizualizat</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>Marcați ca ne-vizualizat</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>Profil Xbox local</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>Conectează-ți contul Stremio pentru a sincroniza biblioteca și extensiile.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>Conectați-vă la cont</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>Autentificare</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>Deconectează-te</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>Deconectare</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>Ajutor și Feedback</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Setări salvate.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>Salvat. Repornește Stremio pentru a aplica limba interfeței.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>Salvat. Modificarea de streaming se aplică după repornirea aplicației Stremio.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>Comutați meniul de subtitrări</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>Comutați meniul de audio</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>Ajustați întârzierea subtitrărilor</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Oprit</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>Nicio pistă de subtitrare</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>Nicio pistă audio</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>Culoare subtitrări</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>Culoare fundal subtitrări</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>Culoare contur subtitrări</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>Alb</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>Galben</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>Transparent</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>Negru</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Derulare înainte/înapoi când tasta Shift este apăsată</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>Redați în fundal</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>Avansate</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>Decodificare accelerată de hardware</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>Opriți redarea când este minimizată</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>Negru</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>Alb</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>Durata afișării notificării pentru episodul următor</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>Dezactivate</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 secunde</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 secunde</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 secunde</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 de secunde</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 de secunde</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 de secunde</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 de secunde</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 de secunde</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 de secunde</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 de secunde</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 de secunde</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 de secunde</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 de secunde</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 de secunde</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 de secunde</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 de secunde</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 de secunde</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 de secunde</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>Urmează</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>Episodul următor este gata.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>Urmărește acum</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>Ignoră</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>Ieșire la închidere</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Gestionat de Xbox</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>Redați în playerul extern</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>Dezactivate</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Procesare video Nvidia GPU</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>Mod video</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>Implicit</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>Stilizare subtitrări ASS</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>URL server de streaming: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>Motor Xbox nativ</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>Stare</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>Adaugă URL</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>Reîncărcare</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>Se reîncarcă</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>Online</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>Eroare</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>Se reîncarcă motorul de streaming Xbox nativ...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>Motorul de streaming Xbox nativ a fost reîncărcat.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>Reîncărcarea streamingului a eșuat:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>Endpoint HTTPS pentru streaming: </value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>Dezactivate</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>Profil transcodare</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>Dezactivate</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>Redați următorul</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>Necunoscut</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>Informații furnizate de</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>Poziție</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>Rezoluție</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>Viteză redare</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Volum</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>Fără sunet</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>Memorie tampon</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>Navigați în Istoric</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>Comutați la modul ecran complet</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>Arată Scurtături</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>Ghid gamepad</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>Ajustați volumul</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>Comutare mod Mut</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>Ajustați dimensiunea subtitrărilor</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>Ajustați viteza de redare</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>Comutați meniul de informații</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>Comutați meniul de viteză de redare</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>Comutați meniul de statistici</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>Controale Gamepad</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>Stick stâng / Pad direcțional: Navigare
+A: Selectează
+B: Revino înapoi
+X: Ghid gamepad
+LB / RB, LT / RT: Schimbare secțiune
+
+În player:
+X / Meniu: Redare / Pauză
+Y: Încadrare video
+LB / RB: Subtitrări / Audio
+Vizualizare: Viteză redare
+Stick drept: Derulare / Volum</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Închide</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Salvează</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Anulează</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>Alege o culoare:</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>Alege o culoare:</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>Alege o culoare:</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>Niciunul</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Marcați ca vizualizat</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Activați notificările</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>Sezon</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>Episod</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>Afișează fluxurile</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Mai mult</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>Introdu un număr de sezon și de episod valid.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>Acest episod nu este disponibil.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>Sezonul a fost marcat ca vizionat.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>Sezonul a fost marcat ca nevizionat.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>Adaugă-l în biblioteca ta pentru a fi notificat când devine disponibil.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>Notificări dezactivate.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>Notificări activate.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>Marcați ca ne-vizualizat</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>Marcați ca vizualizat</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>Dezactivați notificările</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>Activați notificările</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>Copiați linkul pentru flux</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>Linkul fluxului a fost copiat în clipboard.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>Copiați linkul de descărcare a videoclipului</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>Linkul de descărcare a videoclipului a fost copiat în clipboard.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>Copiați linkul magnet</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>Linkul magnetului a fost copiat în clipboard</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>Nu există niciun link de flux partajabil.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Îmi place</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Ador</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>Îmi place</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>Nu-mi mai place</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>Ador</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>Nu mai ador</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>Evaluare salvată.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>Evaluarea ta nu a putut fi încărcată.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>Evaluarea ta nu a putut fi salvată.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>Istoric căutare</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Șterge istoricul</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>Flux HTTP direct</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>Se încarcă fluxul HTTP...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>Se redă fluxul HTTP direct.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>Link magnet</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>Se încarcă metadatele torrentului...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>Redarea linkului magnet a eșuat:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>Videoclipul este redat în flux înainte ca descărcarea torrentului să se încheie.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0} subtitrări externe sunt pregătite.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>Redarea torrentului nu a pornit. Verificați disponibilitatea partenerilor din rețea și încercați din nou.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>Redarea a fost oprită.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>Linkul lipit nu a putut fi redat:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>Eroare de redare, te rugăm să reîncerci</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>Catalogul încă se încarcă...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>Nu au fost solicitate extensii pentru cataloage!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>Selectează catalogul</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>Această extensie a returnat conținut gol.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>Conținutul nu s-a încărcat, a apărut o eroare.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>Ești în modul offline</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>Niciun catalog selectat!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>Se încarcă...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>Se încarcă manifestul extensiei</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>Extensie instalată!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>A apărut o eroare la adăugarea extensiei</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>Extensia de la această adresă nu poate fi accesată. Verifică URL-ul și conexiunea, apoi încearcă din nou.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>Această adresă nu a returnat un manifest de extensie valid. Verifică URL-ul și încearcă din nou.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>Adresa extensiei trebuie să înceapă cu https://. Verifică URL-ul și încearcă din nou.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>Dezinstalează această extensie</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>Nu s-a putut deschide linkul extern</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>Legătură invalidă</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>Instalează</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>căutare</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>Se încarcă...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>Căutarea a eșuat</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>Nu au fost găsite rezultate</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>se încarcă...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>Nu au fost găsite stream-uri</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>Se încarcă...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>Solicitați un nou link</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>Expiră în</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>Sincronizează extensiile</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>Ceva nu a mers bine!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>Redă</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>Detalii</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>Ignoră</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>Elimină</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>Nu s-a găsit niciun flux redabil.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>Sugestii de căutare</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>Distribuie extensia</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>Linkul extensiei a fost copiat în clipboard.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>Te-ai deconectat de pe acest Xbox.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>Autentificarea salvată nu a putut fi eliminată de pe acest Xbox. Încearcă din nou.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>Datele contului de pe acest Xbox nu au putut fi șterse. Încearcă din nou.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>Elimină contul de pe acest Xbox</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>Autentificare</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>Înregistrare</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Parolă</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Confirmați parola</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>Accept Termenii și Condițiile</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>Termeni și Condiții</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>Accept Politica de Confidențialitate</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Politica de Confidențialitate</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Trimite-mi noutăți despre produsele Stremio (opțional)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Cont Stremio</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>Folosește codul QR</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Introdu o adresă de email validă.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Introdu parola</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>Parolele nu se potrivesc.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>Acceptă Termenii și Condițiile și Politica de Confidențialitate pentru a crea un cont.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>Autentificarea a eșuat. Verifică conexiunea și încearcă din nou.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>Cont conectat. Biblioteca și extensiile sunt sincronizate.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>Se verifică platforma de rulare.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>Acest build necesită Xbox sau modul Dezvoltare pe desktop.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>Acest dispozitiv nu este compatibil cu mediul de rulare necesar.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>Gata.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>Sunt necesari cel puțin {0} MiB de spațiu liber pe disc pentru cache-ul torrentului.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>Spațiul de stocare temporar Xbox nu a putut fi pregătit.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>Resursele de pornire nu au putut fi curățate în siguranță.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>Acest torrent nu conține un videoclip acceptat.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>Timpul de așteptare pentru metadatele torrentului a expirat. Verifică rețeaua și disponibilitatea partenerilor.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>Metadatele torrentului nu au putut fi încărcate.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: se încarcă în memoria tampon primele și ultimele bucăți ale torrentului.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>Se așteaptă bucățile torrentului la poziția de redare.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>Memoria tampon este pregătită; redarea continuă.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>Conexiunea la internet s-a pierdut; sesiunea torrent și memoria tampon curentă sunt păstrate.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>Conexiunea la internet este disponibilă.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>Conexiunea la internet a revenit; se reîmprospătează căutarea partenerilor prin tracker și DHT.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>Conexiunea la internet a revenit; căutarea partenerilor a fost reîmprospătată.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>Conexiunea la internet a revenit; căutarea partenerilor continuă.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>Conexiunea a revenit, dar căutarea partenerilor torrent nu a putut fi reîmprospătată.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>Conexiunea a revenit, dar încă nu s-au găsit parteneri torrent utilizabili; se reîncearcă.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>Partenerii torrent sunt din nou disponibili, iar viteza de descărcare a revenit.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>Starea cache-ului torrent nu a putut fi citită sau oprită în siguranță.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>Cache-ul torrent de {0} MiB este plin și niciun element nefixat nu poate fi eliminat în siguranță.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>Streamingul s-a oprit deoarece s-a atins limita de stocare a sesiunii torrent.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>Resursele temporare ale torrentului nu au putut fi curățate în siguranță.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>Resursele aplicației nu au putut fi curățate în siguranță.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>Eroare</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>Stare</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>Mesaj</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>Descărcări</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>Surse</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>Încărcat:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>Descărcat</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>Dimensiune cache</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>Sesiuni</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>Derulează la început</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>Derulează la început</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>Se caută informațiile video…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>Conectare la surse…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>Se așteaptă datele video…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>Revenire la poziția salvată…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>Se încarcă poziția selectată…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>Viteză de descărcare</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>Parteneri (conectați / cunoscuți)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>Descărcat în această sesiune</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>Cache alocat / limită</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>Date verificate în cache</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>Parteneri care trimit date</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>Date pregătite în fereastra de citire</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>Memorie tampon raportată de player</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>Bucăți eliminate</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>Bucăți descărcate din nou</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>Aspectul subtitrărilor</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>Așa vor arăta subtitrările tale.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>Dimensiune</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>Stil</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>Aldin</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>Mică</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>Medie</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>Mare</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>Umbră</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>Întunecat</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>Contrast</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>Deschis</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>Personalizat</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>Modificările extensiilor au fost sincronizate.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>Extensia locală s-a modificat, dar sincronizarea contului a eșuat.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>Cont restaurat. Biblioteca și extensiile sunt sincronizate.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>Sesiunea salvată a expirat. Conectează din nou contul.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>Contul nu a putut fi sincronizat. Poți reîncerca de aici.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>Conectarea contului a fost anulată.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>Biblioteca și extensiile au fost sincronizate.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>Sincronizarea contului a eșuat. Încearcă din nou.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>Salvat local; sincronizarea bibliotecii va fi reîncercată mai târziu.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>Conectează-ți contul Stremio înainte de a exporta datele.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>Datele exportate nu au putut fi deschise.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>Datele utilizatorului nu au putut fi exportate. Încearcă din nou.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>Conectează-ți contul Stremio înainte de a te abona la calendar.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>Niciun episod nou pentru această zi</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>Pagina de resetare a parolei nu a putut fi deschisă.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Conectează-ți contul Stremio înainte de a conecta Trakt.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>Sesiunea ta Stremio a expirat. Conectează din nou contul.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Scrobblingul Trakt a fost deconectat.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Contul Stremio nu are un identificator de utilizator valid.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Pagina de autentificare Trakt nu a putut fi deschisă.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>Finalizează autentificarea Trakt în browser, apoi revino aici.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Trakt nu a putut fi actualizat. Încearcă din nou.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Autentificarea Trakt nu s-a finalizat încă.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Scrobblingul Trakt este conectat.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Starea Trakt nu a putut fi reîmprospătată. Revino aici pentru a reîncerca.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Abonamentul la calendarul Stremio a fost deschis.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>Abonamentul la calendar nu a putut fi deschis.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>Nu s-au găsit fluxuri. Instalează o extensie care oferă acest titlu.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>Fluxuri disponibile: {0}</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>Fluxuri: {0} din {1}</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>Redați URL-ul/Linkul Magnet</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>Începe să vizionezi un film sau un serial și va apărea aici.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>Sincronizează contul</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>Detalii eroare</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>Rezumat</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>Episoade</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>Episoade</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 secundă</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 secunde</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  la  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>Spațiu</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Setări</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>Extensii</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>Dezinstalați</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>Configurați</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>Speciale</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>Sezonul {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>Episodul {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>Episod</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>Serial</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>Canal</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>Canal TV</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>Altele</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Deschide setările profilului</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Tip de conținut</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Catalog</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Trailer</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Adaugă în Bibliotecă</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Arată</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Culoare subtitrări</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Culoare fundal subtitrări</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Culoare contur subtitrări</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Comutați la modul ecran complet</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Poziția redării</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Redă sau întrerupe</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Dezactivare sunet</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Volum</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Viteză redare</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Subtitrări</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Piste audio</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Încadrare video</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Mai multe opțiuni de redare</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Deschide toate detaliile erorii</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Adaugă în Bibliotecă</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Înapoi la episoade</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Furnizor de fluxuri</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence nu este disponibil în containerul aplicației Xbox.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox gestionează suspendarea și închiderea aplicației.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Playerele externe pentru desktop nu sunt disponibile în containerul aplicației Xbox.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Media Foundation gestionează decodificarea hardware pe Xbox.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Comenzile de procesare Nvidia pentru desktop nu sunt disponibile în containerul aplicației Xbox.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation selectează modul video.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation nu permite suprascrierea stilurilor ASS.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Motorul Xbox nativ nu folosește un URL de server de streaming extern.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>Vezi tot din {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>Adaugă în Bibliotecă</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>Șterge din Bibliotecă</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>Marchează episodul ca vizionat</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>Marchează episodul ca nevizionat</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>Cont conectat. Sincronizarea a eșuat; selectează „Sincronizează contul” pentru a încerca din nou.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Toate</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>Toate</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>Utilizator anonim</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Șterge căutarea</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>Clipboardul nu conține un URL sau un link magnet valid.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>Comunitate</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>Instalat</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>Biblioteca ta este goală. Adaugă un film sau un serial din pagina sa de detalii.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>Niciun element din bibliotecă nu corespunde filtrelor selectate.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>Autentificare / Înregistrare</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>Finalizarea redării nu a putut fi salvată. Încearcă din nou.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>Informații despre redare</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>Tăiat</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>Potrivit</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>Întins</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>căutare</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>Selectează un episod pentru a vedea fluxurile.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>Statistici</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>Comutare subtitrări</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>Încadrare video</value>
+  </data>
+</root>

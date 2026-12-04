@@ -1,0 +1,23 @@
+nlohmann/json 3.12.0 embeds code from other projects in its single header
+(NativeTorrent/third_party/nlohmann/json.hpp). The header and the upstream
+README (https://github.com/nlohmann/json/tree/v3.12.0#license) give these
+notices:
+
+- UTF-8 decoder.
+  Copyright (c) 2008-2009 Björn Hoehrmann <bjoern@hoehrmann.de>
+  MIT License; the license text is in nlohmann-MIT.txt.
+
+- Grisu2 floating-point formatting, slightly modified.
+  Copyright (c) 2009 Florian Loitsch <https://florian.loitsch.com/>
+  MIT License; the license text is in nlohmann-MIT.txt.
+
+- Hedley (https://nemequ.github.io/hedley/).
+  Copyright (c) 2016-2021 Evan Nemerson <evan@nemerson.com>
+  CC0-1.0 according to the upstream README; marked MIT in the header.
+
+- integer_sequence and index_sequence utilities from Google Abseil,
+  absl/utility/utility.h at abseil-cpp commit
+  10cb35e459f5ecca5b2ff107635da0bfa41011b4
+  (https://github.com/abseil/abseil-cpp).
+  Copyright 2018 The Abseil Authors
+  Apache License 2.0; the license text is in abseil-Apache-2.0.txt.

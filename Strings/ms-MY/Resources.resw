@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Laman Utama</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Teroka</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pustaka</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Takwim</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Addon</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tetapan</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>Papan</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>Teroka</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>Pustaka</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>Takwim</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Addon</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Tetapan</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Cari atau tampal pautan</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>cari</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Skrin Penuh</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>Cuba semula</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Cuba muat semula katalog rasmi</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>Teruskan menonton</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>Lihat Semua</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>Lihat Semua</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>Lihat Semua</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>Popular - Wayang</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>Popular - Siri</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>Wayang</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>Siri</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>Popular</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>Pilihan</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>Semua</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>Wayang</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>Siri</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>Terakhir ditonton</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>Paling banyak ditonton</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>ditonton</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>Belum ditonton</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>Dipasang</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>Semua</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Cari addon</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ Tambah addon</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>Pasang</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>Konfigurasi</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>Umum</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>Antara muka</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>Pemain</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>Penstriman</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>Pintasan</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>Versi Aplikasi</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>Versi Binaan</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>Versi Pelayan</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>Versi Shell</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>Umum</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>Antara muka</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>Pemain</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>Penstriman</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>Pintasan</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>Imbas kod QR atau buka pautan, kemudian log masuk ke Stremio.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>Buka pautan</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>Bahasa antara muka</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Kekunci Escape keluar dari skrin penuh</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>Kaburkan imej episod yang belum ditonton</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>Dayakan sokongan gamepad</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>Sari kata</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Bahasa sari kata lalai</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Bahasa sari kata kedua</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>Saiz sari kata lalai</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>Bunyi sekeliling</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>Kawalan</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>Masa langkau kekunci anak panah</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>Main automatik</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>Terus main episod seterusnya</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>Enjin torrent asli Xbox</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>Dalam talian</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>Saiz cache</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>Profil torrent</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>Lalai</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>Pantas</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>Diagnostik penstriman</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>Navigasi antara menu</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>Pergi ke carian</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>Main / Jeda</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>Langkau ke hadapan / ke belakang</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>Togol sari kata</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Kembali</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  Treler</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tandakan sebagai sudah ditonton</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Kongsi</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>Strim</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>Memuatkan strim...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>Butiran ralat</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>Pelakon</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>Pengarah</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>Tayang</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt Scrobbling</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>Sahkan</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>Tetapan akaun</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>Eksport data pengguna</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>Masukkan ke kalendar</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>Hubungi sokongan</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>Kod sumber</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>Terma Perkhidmatan</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>Dasar Privasi</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>Minta pemadaman akaun</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>Tukar katalaluan</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Tunjukkan aktiviti tontonan di Discord</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Tidak tersedia di Xbox</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>Trek audio lalai</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>Episod ditandakan sebagai sudah ditonton.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>Episod ditandakan sebagai belum ditonton.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>Ditandakan sebagai sudah ditonton.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>Ditandakan sebagai belum ditonton.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>Tandakan sebagai sudah ditonton</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>Tandakan sebagai belum ditonton</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>Profil Xbox setempat</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>Pautkan akaun Stremio anda untuk menyegerakkan pustaka dan addon anda.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>Pautkan akaun</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>Sahkan</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>Daftar keluar</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>Keluar</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>Bantuan &amp; Maklum Balas</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Tetapan disimpan.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>Disimpan. Mulakan semula Stremio untuk menggunakan bahasa antara muka.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>Disimpan. Perubahan penstriman berkuat kuasa selepas Stremio dimulakan semula.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>Pilih sari kata</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>Pilih trek audio</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>Laraskan kelewatan sari kata</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Mati</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>Tiada trek sari kata</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>Tiada trek audio</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>Warna sari kata</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>Warna latar sari kata</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>Warna garis luar sari kata</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>Putih</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>Kuning</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>Lut sinar</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>Hitam</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Masa lompat kekunci anak panah apabila Shift ditekan</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>Main di latar belakang</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>Lanjutan</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>Penyahkodan dipercepat perkakasan</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>Jeda main balik apabila diminimumkan</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>Hitam</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>Putih</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>Tempoh tetingkap timbul video seterusnya</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>Dilumpuhkan</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 saat</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 saat</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 saat</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 saat</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 saat</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 saat</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 saat</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 saat</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 saat</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 saat</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 saat</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 saat</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 saat</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 saat</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 saat</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 saat</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 saat</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 saat</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>Seterusnya</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>Episod seterusnya sudah sedia.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>Tonton sekarang</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>Abaikan</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>Keluar apabila ditutup</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Diurus oleh Xbox</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>Main dalam pemain luaran</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>Dilumpuhkan</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Pemprosesan Video GPU Nvidia</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>Mod video</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>Lalai</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>Gayakan sari kata ASS</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>Streaming server URL: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>Enjin asli Xbox</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>Tambah URL</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>Muat semula</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>Memuatkan semula</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>Dalam talian</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>Ralat</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>Memuatkan semula enjin penstriman asli Xbox...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>Enjin penstriman asli Xbox telah dimuatkan semula.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>Gagal memuatkan semula penstriman:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>Titik akhir HTTPS penstriman</value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>Dilumpuhkan</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>Profil transkod</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>Dilumpuhkan</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>Main seterusnya</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>Tajuk tidak diketahui</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>Disediakan oleh</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>Kedudukan</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>Resolusi</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>Kelajuan main balik</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Kelantangan</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>Disenyapkan</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>Penimbal</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>Navigasi sejarah</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>Togol skrin penuh</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>Tunjukkan pintasan</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>Panduan gamepad</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>Laraskan kelantangan</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>Togol senyap</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>Laraskan saiz sari kata</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>Laraskan kelajuan main balik</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>Togol menu maklumat</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>Togol menu kelajuan main balik</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>Togol menu statistik</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>Kawalan gamepad</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>Batang kiri / D-pad: Navigasi
+A: Pilih
+B: Kembali
+X: Panduan gamepad
+LB / RB, LT / RT: Tukar bahagian
+
+Dalam pemain:
+X / Menu: Main / Jeda
+Y: Skala video
+LB / RB: Sari kata / Audio
+View: Kelajuan main balik
+Batang kanan: Langkau / Kelantangan</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Tutup</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Simpan</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>Pilih warna sari kata</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>Pilih warna latar belakang sari kata</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>Pilih warna garis luar sari kata</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>Tiada</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tandakan musim sebagai sudah ditonton</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Hidupkan pemberitahuan</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>Musim</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>Episod</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>Tunjukkan strim</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Lagi</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>Masukkan nombor musim dan episod yang sah.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>Episod ini tidak tersedia.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>Musim ditandakan sebagai sudah ditonton.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>Musim ditandakan sebagai belum ditonton.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>Tambahkan siri ini ke pustaka anda untuk menerima pemberitahuan.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>Pemberitahuan dimatikan.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>Pemberitahuan dihidupkan.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>Tandakan musim sebagai belum ditonton</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>Tandakan musim sebagai sudah ditonton</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>Matikan pemberitahuan</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>Hidupkan pemberitahuan</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>Salin pautan strim</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>Pautan strim disalin ke papan keratan.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>Salin pautan muat turun video</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>Pautan muat turun video disalin ke papan keratan.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>Salin pautan magnet</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>Pautan magnet disalin ke papan keratan.</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>Tiada pautan strim yang boleh dikongsi.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Suka</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Sangat suka</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>Suka</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>Batal suka</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>Sangat suka</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>Batal sangat suka</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>Penilaian disimpan.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>Penilaian anda tidak dapat dimuatkan.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>Penilaian anda tidak dapat disimpan.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>Sejarah carian</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Kosongkan sejarah</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>Strim HTTP terus</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>Memuatkan strim HTTP...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>Memainkan strim HTTP terus.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>Pautan magnet</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>Memuatkan metadata torrent...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>Main balik magnet gagal:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>Video sedang distrim sebelum muat turun torrent selesai.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0} sari kata luaran sedia.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>Main balik torrent tidak bermula. Semak ketersediaan peer dan cuba lagi.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>Main balik dihentikan.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>Pautan yang ditampal tidak dapat dimainkan:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>Ralat main balik, sila cuba lagi</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>Katalog masih dimuatkan...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>Tiada addon diminta untuk katalog!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>Pilih katalog</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>Addon ini mengembalikan kandungan kosong.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>Kandungan tidak dapat dimuatkan, ralat berlaku.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>Anda kini berada di luar talian</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>Tiada katalog dipilih!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>Memuatkan ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>Memuatkan manifes addon</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>Addon dipasang!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>Ralat berlaku semasa menambah addon</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>Addon di alamat ini tidak dapat dihubungi. Semak URL dan sambungan anda, kemudian cuba lagi.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>Alamat ini tidak mengembalikan manifes addon yang sah. Semak URL dan cuba lagi.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>Alamat addon mesti bermula dengan https://. Semak URL dan cuba lagi.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>Nyahpasang addon ini</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>Gagal membuka pautan luaran</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>Pautan tidak sah</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>Pasang</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>cari</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>Memuatkan ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>Carian gagal</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>Tiada hasil ditemui</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>Memuatkan...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>Tiada streams buat masa ini</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>Memuatkan ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>Minta pautan baharu</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>Tamat tempoh dalam</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>Segerakkan Addon</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>Ada sesuatu yang tidak kena!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>Main</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>Butiran</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>Abaikan</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>Alih keluar</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>Tiada strim yang boleh dimainkan ditemui.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>Cadangan carian</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>Kongsi addon</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>Pautan addon disalin ke papan keratan.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>Telah didaftar keluar pada Xbox ini.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>Log masuk yang disimpan tidak dapat dialih keluar daripada Xbox ini. Cuba lagi.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>Data akaun pada Xbox ini tidak dapat dikosongkan. Cuba lagi.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>Alih keluar akaun daripada Xbox ini</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>Masuk</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>Daftar</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Kata laluan</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Sahkan kata laluan</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>Saya menerima Terma Perkhidmatan</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>Terma Perkhidmatan</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>Saya menerima Dasar Privasi</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Dasar Privasi</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Hantarkan saya berita produk Stremio (pilihan)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Akaun Stremio</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>Guna kod QR</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Masukkan alamat e-mel yang sah.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Masukkan kata laluan anda.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>Kata laluan tidak sepadan.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>Terima Terma Perkhidmatan dan Dasar Privasi untuk membuat akaun.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>Pengesahan gagal. Semak sambungan anda dan cuba lagi.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>Akaun disambungkan. Pustaka dan addon telah disegerakkan.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>Menyemak platform masa jalan.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>Binaan ini memerlukan Xbox atau mod Pembangunan Desktop.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>Peranti ini tidak serasi dengan masa jalan yang diperlukan.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>Sedia.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>Sekurang-kurangnya {0} MiB ruang cakera kosong diperlukan untuk cache torrent.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>Storan sementara Xbox tidak dapat disediakan.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>Sumber permulaan tidak dapat dibersihkan dengan selamat.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>Torrent ini tidak mengandungi video yang disokong.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>Masa untuk metadata torrent telah tamat. Semak rangkaian dan ketersediaan peer.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>Metadata torrent tidak dapat dimuatkan.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: Menimbal kepingan torrent pertama dan terakhir.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>Menunggu kepingan torrent di kedudukan main balik.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>Penimbal sudah sedia; main balik diteruskan.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>Sambungan internet terputus; sesi torrent dan penimbal semasa sedang dikekalkan.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>Sambungan internet tersedia.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>Sambungan internet telah pulih; penemuan peer melalui tracker dan DHT sedang disegarkan.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>Sambungan internet telah pulih; penemuan peer telah disegarkan.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>Sambungan internet telah pulih; penemuan peer masih berjalan.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>Sambungan telah pulih, tetapi penemuan peer torrent tidak dapat disegarkan.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>Sambungan telah pulih, tetapi belum ada peer torrent yang boleh digunakan ditemui; mencuba semula.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>Peer torrent dan kelajuan muat turun tersedia semula.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>Status cache torrent tidak dapat dibaca atau dihentikan dengan selamat.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>Cache torrent {0} MiB telah penuh dan tiada item tidak disemat yang boleh dikeluarkan dengan selamat.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>Penstriman dihentikan kerana had storan sesi torrent telah dicapai.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>Sumber torrent sementara tidak dapat dibersihkan dengan selamat.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>Sumber aplikasi tidak dapat dibersihkan dengan selamat.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>Ralat</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>Mesej</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>Muat turun</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>Peer</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>Ditimbal</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>Dimuat turun</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>Saiz cache</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>Sesi</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>Undur ke permulaan</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>Undur ke permulaan</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>Mencari maklumat video…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>Menyambung ke sumber…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>Menunggu data video…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>Kembali ke kedudukan yang anda simpan…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>Memuatkan kedudukan yang dipilih…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>Kelajuan muat turun</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>Peer (bersambung / diketahui)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>Dimuat turun dalam sesi ini</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>Peruntukan / had cache</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>Data disahkan dalam cache</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>Peer yang menghantar data</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>Data sedia dalam tetingkap baca</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>Penimbal yang dilaporkan oleh pemain</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>Kepingan yang dikeluarkan</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>Kepingan yang dimuat turun semula</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>Penampilan sari kata</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>Sari kata anda akan kelihatan seperti ini.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>Saiz</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>Gaya</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>Tebal</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>Kecil</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>Sederhana</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>Besar</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>Bayang</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>Gelap</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>Kontras</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>Cerah</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>Tersuai</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>Perubahan addon telah disegerakkan.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>Addon setempat telah berubah, tetapi penyegerakan akaun gagal.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>Akaun dipulihkan. Pustaka dan addon telah disegerakkan.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>Sesi anda yang disimpan telah tamat tempoh. Pautkan akaun sekali lagi.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>Akaun tidak dapat disegerakkan. Anda boleh mencuba semula dari sini.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>Pemautan akaun telah dibatalkan.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>Pustaka dan addon telah disegerakkan.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>Penyegerakan akaun gagal. Cuba lagi.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>Disimpan secara setempat; penyegerakan pustaka akan dicuba semula kemudian.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>Pautkan akaun Stremio anda sebelum mengeksport data.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>Data yang dieksport tidak dapat dibuka.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>Data pengguna tidak dapat dieksport. Cuba lagi.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>Pautkan akaun Stremio anda sebelum melanggan takwim.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>Tiada episod baharu untuk tarikh ini</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>Halaman tetapan semula kata laluan tidak dapat dibuka.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Pautkan akaun Stremio anda sebelum menyambungkan Trakt.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>Sesi Stremio anda telah tamat tempoh. Pautkan akaun sekali lagi.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Penjejakan tontonan Trakt telah diputuskan.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Akaun Stremio tidak mempunyai pengecam pengguna yang sah.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Halaman pengesahan Trakt tidak dapat dibuka.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>Lengkapkan pengesahan Trakt dalam pelayar, kemudian kembali ke sini.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Trakt tidak dapat dikemas kini. Cuba lagi.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Pengesahan Trakt belum selesai.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Penjejakan tontonan Trakt telah disambungkan.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Status Trakt tidak dapat disegarkan. Kembali untuk mencuba semula.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Langganan takwim Stremio telah dibuka.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>Langganan takwim tidak dapat dibuka.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>Tiada strim ditemui. Pasang addon yang menyediakan tajuk ini.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>{0} strim tersedia</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{0} daripada {1} strim</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>Main pautan URL/Magnet</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>Mula menonton wayang atau siri, dan ia akan dipaparkan di sini.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>Segerakkan akaun</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>Butiran ralat</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>Ringkasan</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>Senarai episod</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>Senarai episod</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 saat</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 saat</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  hingga  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>Ruang</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Tetapan</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>Addon</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>Nyahpasang</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>Konfigurasi</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>Istimewa</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>Musim {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>Episod {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>Episod</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>Wayang</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>Siri</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>Saluran</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>Saluran TV</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>Lain-lain</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Buka tetapan profil</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Jenis kandungan</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Katalog</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Treler</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tambah dalam Pustaka</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tayang</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Warna sari kata</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Warna latar sari kata</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Warna garis luar sari kata</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Togol skrin penuh</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Kedudukan main balik</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Main atau jeda</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Senyapkan</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Kelantangan</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Kelajuan main balik</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Sari kata</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Trek audio</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Skala video</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Lagi pilihan main balik</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Buka butiran ralat penuh</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tambah dalam Pustaka</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Kembali ke senarai episod</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Penyedia strim</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence tidak tersedia dalam bekas aplikasi Xbox.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox mengurus penggantungan dan penamatan aplikasi.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Pemain desktop luaran tidak tersedia dalam bekas aplikasi Xbox.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Media Foundation mengurus penyahkodan perkakasan pada Xbox.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Kawalan pemprosesan desktop Nvidia tidak disediakan dalam bekas aplikasi Xbox.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation memilih mod video.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation tidak menyokong penggantian gaya sari kata ASS.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Enjin asli Xbox tidak menggunakan URL pelayan penstriman luaran.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>Lihat semua {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>Tambah dalam Pustaka</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>Keluarkan dari Pustaka</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>Tandakan episod sebagai sudah ditonton</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>Tandakan episod sebagai belum ditonton</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>Akaun disambungkan. Penyegerakan gagal; pilih Segerakkan akaun untuk mencuba semula.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Semua</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>Semua</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>Pengguna tanpa nama</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Kosongkan carian</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>Papan keratan tidak mengandungi URL atau pautan magnet yang sah.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>Komuniti</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>Dipasang</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>Pustaka anda kosong. Tambah wayang atau siri daripada halaman butirannya.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>Tiada item pustaka yang sepadan dengan penapis yang dipilih.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>Masuk / Daftar</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>Status selesai main balik tidak dapat disimpan. Cuba lagi.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>Maklumat main balik</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>Pangkas</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>Muat</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>Regang</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>cari</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>Pilih episod untuk melihat strim.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>Statistik</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>Togol sari kata</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>Skala video</value>
+  </data>
+</root>

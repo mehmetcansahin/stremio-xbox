@@ -1,0 +1,388 @@
+{
+  "schema": "stremio.libtorrent.consumer-have-refill.patch-recipe.v1",
+  "status": "INTEGRATION_DRAFT_ONLY",
+  "libtorrentCommit": "56ae8caba38bf154ffc210403cb23f91d0ecaa49",
+  "scope": "Reviewed conditional HAVE refill and bounded active-consumer free-block selection on the retained canonical Control scheduler. Preserve all other scheduler/observer code; no whole-file replacement. Exact pre-bootstrap HAVE output is a cutover input. Historical paired experiment torrent bodies are no longer accepted.",
+  "derivationInputs": [
+    {
+      "path": "NativeTorrent/.deps/libtorrent/src/peer_connection.cpp",
+      "bytes": 213247,
+      "sha256": "A51D8FCF5DECC5D4220939EE35A49B63D26E1FE322529215D2B7A3B673B47F56"
+    },
+    {
+      "path": "NativeTorrent/.deps/libtorrent/src/torrent.cpp",
+      "bytes": 401986,
+      "sha256": "401D71595947398AF1F523CE30DEEF7A2E34F065272012D9DDB7E5A443B5A37F"
+    },
+    {
+      "path": "NativeTorrent/.deps/libtorrent/include/libtorrent/aux_/torrent.hpp",
+      "bytes": 69164,
+      "sha256": "BC2B1BBAA90815FB4796F8842986ACF88B3853A85195FC6BFCF0093D7B277D5B"
+    },
+    {
+      "path": "NativeTorrent/.deps/libtorrent/include/libtorrent/aux_/active_consumer_queue.hpp",
+      "bytes": 2013,
+      "sha256": "40E39FBFD72A53148728C9658B33AFD0C5FC56FC3476E73E4AFBDF4A3EBAD340"
+    },
+    {
+      "path": "NativeTorrent/.deps/libtorrent/include/libtorrent/aux_/consumer_recovery.hpp",
+      "bytes": 828,
+      "sha256": "7C5DCBA8A830FD300624B99F24CBC4F03DB812815A1268264770B98A68CA2B30"
+    },
+    {
+      "path": "NativeTorrent/.deps/libtorrent/include/libtorrent/aux_/peer_connection.hpp",
+      "bytes": 42028,
+      "sha256": "30038FEEBE840D71AEB145979222DDA0D501BC9036BE15E936ED3B4A220ED283"
+    },
+    {
+      "path": "NativeTorrent/.deps/libtorrent/include/libtorrent/consumer_recovery_observation.hpp",
+      "bytes": 3071,
+      "sha256": "CA1396BD9209E00806BF44809F483329192FE152E6B86005947396B0925C6DE0"
+    },
+    {
+      "path": "NativeTorrent/.deps/libtorrent/include/libtorrent/extensions.hpp",
+      "bytes": 24467,
+      "sha256": "BB5B41F5189EDE17FE2AF488A0D24BD3AB6BD895A73786DE2E3937DE4779F737"
+    },
+    {
+      "path": "NativeTorrent/.deps/libtorrent/include/libtorrent/torrent_handle.hpp",
+      "bytes": 68534,
+      "sha256": "26177769AE48BED45C9C705E3C217F13D4A22AF10FDB19A50F47FB477BE21022"
+    },
+    {
+      "path": "NativeTorrent/.deps/libtorrent/src/session_impl.cpp",
+      "bytes": 238830,
+      "sha256": "884DE1598A981B988DA4522635AA4DF18C11A72490F05625860345C20F1247FC"
+    },
+    {
+      "path": "NativeTorrent/.deps/libtorrent/src/torrent_handle.cpp",
+      "bytes": 29582,
+      "sha256": "AB48BB9DF18AA1E3685B551590F405724FE5BF858C5AAFCF024600E4C0D9918C"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/control/NativeTorrent/.deps/libtorrent/src/peer_connection.cpp",
+      "bytes": 213247,
+      "sha256": "A51D8FCF5DECC5D4220939EE35A49B63D26E1FE322529215D2B7A3B673B47F56"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/control/NativeTorrent/.deps/libtorrent/src/torrent.cpp",
+      "bytes": 390248,
+      "sha256": "DEB0C42B08BBCB5F3D14C924673170BD975D302D355BA420C6D7C453A14410FB"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/control/NativeTorrent/.deps/libtorrent/include/libtorrent/aux_/torrent.hpp",
+      "bytes": 69164,
+      "sha256": "BC2B1BBAA90815FB4796F8842986ACF88B3853A85195FC6BFCF0093D7B277D5B"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/control/NativeTorrent/.deps/libtorrent/include/libtorrent/aux_/active_consumer_queue.hpp",
+      "bytes": 2013,
+      "sha256": "40E39FBFD72A53148728C9658B33AFD0C5FC56FC3476E73E4AFBDF4A3EBAD340"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/control/NativeTorrent/.deps/libtorrent/include/libtorrent/aux_/consumer_recovery.hpp",
+      "bytes": 828,
+      "sha256": "7C5DCBA8A830FD300624B99F24CBC4F03DB812815A1268264770B98A68CA2B30"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/control/NativeTorrent/.deps/libtorrent/include/libtorrent/aux_/peer_connection.hpp",
+      "bytes": 42028,
+      "sha256": "30038FEEBE840D71AEB145979222DDA0D501BC9036BE15E936ED3B4A220ED283"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/control/NativeTorrent/.deps/libtorrent/include/libtorrent/consumer_recovery_observation.hpp",
+      "bytes": 3502,
+      "sha256": "512349B283934701CE290150CC2D2E5FECA25A22346B1C9C7BB96A04B871D21B"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/control/NativeTorrent/.deps/libtorrent/include/libtorrent/extensions.hpp",
+      "bytes": 24467,
+      "sha256": "BB5B41F5189EDE17FE2AF488A0D24BD3AB6BD895A73786DE2E3937DE4779F737"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/control/NativeTorrent/.deps/libtorrent/include/libtorrent/torrent_handle.hpp",
+      "bytes": 68534,
+      "sha256": "26177769AE48BED45C9C705E3C217F13D4A22AF10FDB19A50F47FB477BE21022"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/control/NativeTorrent/.deps/libtorrent/src/session_impl.cpp",
+      "bytes": 238830,
+      "sha256": "884DE1598A981B988DA4522635AA4DF18C11A72490F05625860345C20F1247FC"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/control/NativeTorrent/.deps/libtorrent/src/torrent_handle.cpp",
+      "bytes": 29582,
+      "sha256": "AB48BB9DF18AA1E3685B551590F405724FE5BF858C5AAFCF024600E4C0D9918C"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/candidate/NativeTorrent/.deps/libtorrent/src/peer_connection.cpp",
+      "bytes": 213564,
+      "sha256": "D9EDB5129B0CC3B03E993DF84DE099473CD775E4D1C40E7099A996AF7FCCBD2A"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/candidate/NativeTorrent/.deps/libtorrent/src/torrent.cpp",
+      "bytes": 394238,
+      "sha256": "F58DFCB6DF0BAC55EAAC7DE81F001A0162655191856A90943F91C840B28DFDD3"
+    },
+    {
+      "path": "artifacts/stall-followup-20261002/experiments/consumer-have-refill-host-v1/candidate/NativeTorrent/.deps/libtorrent/include/libtorrent/aux_/torrent.hpp",
+      "bytes": 70111,
+      "sha256": "A04A479A105BA9C97D466BAFE16BCE555ACA387F911E288070B814A573DB04B9"
+    },
+    {
+      "path": "NativeTorrent/patches/Apply-LibtorrentConsumerRecovery.ps1",
+      "bytes": 3125,
+      "sha256": "1425E4C9BFB70A89BC417CB9CBE815E475FA7FDE7ADCDA5DD734A739E92B40B4"
+    },
+    {
+      "path": "NativeTorrent/patches/LibtorrentConsumerRecoveryPatch.json",
+      "bytes": 741344,
+      "sha256": "FDB04E0548125FBAE640EAFC3573EDB131C0BEE3CD760ECDB6A8D96243B2A854"
+    },
+    {
+      "path": "scripts/build-libtorrent-native.ps1",
+      "bytes": 9961,
+      "sha256": "4B3D1E2D7E75BB69A969D7C5A741D1D2C9EC7DEB4AF8367788FC740CB41ACADA"
+    }
+  ],
+  "requiredInputs": [
+    {
+      "path": "include/libtorrent/aux_/active_consumer_queue.hpp",
+      "sha256": [
+        "398957A694B2084B27F6054ABFBAC75AB965C57A56C62750E760BAB982245FB0"
+      ],
+      "bytes": [
+        2044
+      ]
+    },
+    {
+      "path": "include/libtorrent/aux_/consumer_recovery.hpp",
+      "sha256": [
+        "7C5DCBA8A830FD300624B99F24CBC4F03DB812815A1268264770B98A68CA2B30"
+      ],
+      "bytes": [
+        828
+      ]
+    },
+    {
+      "path": "include/libtorrent/aux_/peer_connection.hpp",
+      "sha256": [
+        "30038FEEBE840D71AEB145979222DDA0D501BC9036BE15E936ED3B4A220ED283"
+      ],
+      "bytes": [
+        42028
+      ]
+    },
+    {
+      "path": "include/libtorrent/consumer_recovery_observation.hpp",
+      "sha256": [
+        "CA1396BD9209E00806BF44809F483329192FE152E6B86005947396B0925C6DE0",
+        "512349B283934701CE290150CC2D2E5FECA25A22346B1C9C7BB96A04B871D21B"
+      ],
+      "bytes": [
+        3071,
+        3502
+      ]
+    },
+    {
+      "path": "include/libtorrent/extensions.hpp",
+      "sha256": [
+        "BB5B41F5189EDE17FE2AF488A0D24BD3AB6BD895A73786DE2E3937DE4779F737"
+      ],
+      "bytes": [
+        24467
+      ]
+    },
+    {
+      "path": "include/libtorrent/torrent_handle.hpp",
+      "sha256": [
+        "26177769AE48BED45C9C705E3C217F13D4A22AF10FDB19A50F47FB477BE21022"
+      ],
+      "bytes": [
+        68534
+      ]
+    },
+    {
+      "path": "src/session_impl.cpp",
+      "sha256": [
+        "884DE1598A981B988DA4522635AA4DF18C11A72490F05625860345C20F1247FC"
+      ],
+      "bytes": [
+        238830
+      ]
+    },
+    {
+      "path": "src/torrent_handle.cpp",
+      "sha256": [
+        "AB48BB9DF18AA1E3685B551590F405724FE5BF858C5AAFCF024600E4C0D9918C"
+      ],
+      "bytes": [
+        29582
+      ]
+    }
+  ],
+  "files": {
+    "src/peer_connection.cpp": {
+      "replacements": [
+        {
+          "index": 1,
+          "before": "\t\t\t}\n\t\t}\n#endif // TORRENT_ABI_VERSION\n#endif // TORRENT_DISABLE_SUPERSEEDING\n\t}\n\n\t// -----------------------------\n\t// -------- DONT HAVE ----------\n",
+          "after": "\t\t\t}\n\t\t}\n#endif // TORRENT_ABI_VERSION\n#endif // TORRENT_DISABLE_SUPERSEEDING\n\n#ifndef TORRENT_DISABLE_STREAMING\n\t\t// A validated, unique HAVE may add wanted deadline work even when\n\t\t// this peer was already interesting. Defer the existing critical pass\n\t\t// until after this protocol handler; never pick or refill inline here.\n\t\tif (!is_disconnecting()) t->defer_consumer_have_refill(index);\n#endif\n\t}\n\n\t// -----------------------------\n\t// -------- DONT HAVE ----------\n",
+          "pairedBeforeLine": 2111,
+          "pairedAfterLine": 2111
+        }
+      ],
+      "variants": [
+        {
+          "profiles": [
+            "live-consumer-recovery"
+          ],
+          "beforeSha256": "A51D8FCF5DECC5D4220939EE35A49B63D26E1FE322529215D2B7A3B673B47F56",
+          "beforeBytes": 213247,
+          "canonicalAfterSha256": "C8BB0D5DAF1C3135B7B4048B04A2321052B1B8E3FA7603674BC3803D98463B15",
+          "canonicalAfterBytes": 213577
+        }
+      ]
+    },
+    "src/torrent.cpp": {
+      "replacements": [
+        {
+          "index": 1,
+          "before": "\n\tvoid torrent::set_upload_mode(bool b)\n\t{\n\t\tif (b == bool(m_upload_mode)) return;\n\n\t\tm_upload_mode = b;\n#ifndef TORRENT_DISABLE_LOGGING\n\t\tdebug_log(\"*** set-upload-mode: %d\", b);\n",
+          "after": "\n\tvoid torrent::set_upload_mode(bool b)\n\t{\n\t\tif (b == bool(m_upload_mode)) return;\n\n#ifndef TORRENT_DISABLE_STREAMING\n\t\tinvalidate_consumer_have_refill();\n#endif\n\n\t\tm_upload_mode = b;\n#ifndef TORRENT_DISABLE_LOGGING\n\t\tdebug_log(\"*** set-upload-mode: %d\", b);\n",
+          "pairedBeforeLine": 1046,
+          "pairedAfterLine": 1046
+        },
+        {
+          "index": 2,
+          "before": "\t\t// don't do anything\n\t\tif (should_check_files()\n\t\t\t|| m_state == torrent_status::checking_resume_data)\n\t\t\treturn;\n\n\t\tclear_error();\n\n\t\tdisconnect_all(errors::stopping_torrent, operation_t::bittorrent);\n",
+          "after": "\t\t// don't do anything\n\t\tif (should_check_files()\n\t\t\t|| m_state == torrent_status::checking_resume_data)\n\t\t\treturn;\n\n#ifndef TORRENT_DISABLE_STREAMING\n\t\tinvalidate_consumer_have_refill();\n#endif\n\n\t\tclear_error();\n\n\t\tdisconnect_all(errors::stopping_torrent, operation_t::bittorrent);\n",
+          "pairedBeforeLine": 2459,
+          "pairedAfterLine": 2463
+        },
+        {
+          "index": 3,
+          "before": "\t\tTORRENT_ASSERT(is_single_thread());\n\n\t\tif (m_abort) return;\n\n\t\tm_abort = true;\n\t\tm_paused = false;\n\n\t\t// flush the live segment into the accumulators and mark them all\n",
+          "after": "\t\tTORRENT_ASSERT(is_single_thread());\n\n\t\tif (m_abort) return;\n\n#ifndef TORRENT_DISABLE_STREAMING\n\t\tinvalidate_consumer_have_refill();\n#endif\n\t\tm_abort = true;\n\t\tm_paused = false;\n\n\t\t// flush the live segment into the accumulators and mark them all\n",
+          "pairedBeforeLine": 5236,
+          "pairedAfterLine": 5244
+        },
+        {
+          "index": 4,
+          "before": "\t\t// Never create a deadline or resurrect a completed/removed piece.\n\t\tfor (auto& entry : m_time_critical_pieces)\n\t\t\tif (entry.piece == piece)\n\t\t\t{\n\t\t\t\tentry.recovery.set(enabled, clock_type::now());\n\t\t\t\treturn;\n\t\t\t}\n\t}\n\n\tvoid torrent::reset_piece_deadline(piece_index_t piece)\n\t{\n",
+          "after": "\t\t// Never create a deadline or resurrect a completed/removed piece.\n\t\tfor (auto& entry : m_time_critical_pieces)\n\t\t\tif (entry.piece == piece)\n\t\t\t{\n\t\t\t\tif (entry.recovery.enabled != enabled)\n\t\t\t\t\tinvalidate_consumer_have_refill();\n\t\t\t\tentry.recovery.set(enabled, clock_type::now());\n\t\t\t\treturn;\n\t\t\t}\n\t}\n\n\tvoid torrent::invalidate_consumer_have_refill() noexcept\n\t{\n\t\t// Do not clear pending: its already-posted task must still drain. A\n\t\t// subsequent independently valid HAVE may refresh the pending tuple.\n\t\t++m_consumer_have_revision;\n\t\tif (m_consumer_have_revision == 0) ++m_consumer_have_revision;\n\t}\n\n\tbool torrent::consumer_have_refill_scope() const\n\t{\n\t\tTORRENT_ASSERT(is_single_thread());\n\t\tif (m_abort || !is_added() || is_paused() || m_graceful_pause_mode\n\t\t\t|| upload_mode() || has_error() || !valid_metadata()\n\t\t\t|| !are_files_checked() || !ready_for_connections() || !has_picker())\n\t\t\treturn false;\n\n\t\treturn std::any_of(m_time_critical_pieces.begin(), m_time_critical_pieces.end()\n\t\t\t, [this](time_critical_piece const& entry)\n\t\t\t{\n\t\t\t\treturn entry.recovery.enabled && entry.piece >= piece_index_t(0)\n\t\t\t\t\t&& entry.piece < m_torrent_file->end_piece()\n\t\t\t\t\t&& !have_piece(entry.piece)\n\t\t\t\t\t&& m_picker->piece_priority(entry.piece) != dont_download;\n\t\t\t});\n\t}\n\n\tbool torrent::consumer_have_refill_trigger(piece_index_t const piece) const\n\t{\n\t\tTORRENT_ASSERT(is_single_thread());\n\t\tif (!valid_metadata() || !has_picker() || piece < piece_index_t(0)\n\t\t\t|| piece >= m_torrent_file->end_piece() || have_piece(piece)\n\t\t\t|| m_picker->piece_priority(piece) == dont_download)\n\t\t\treturn false;\n\n\t\t// An overdue deadline is still live recovery work. Never create, copy,\n\t\t// move, or rebase a deadline in response to availability.\n\t\treturn std::any_of(m_time_critical_pieces.begin(), m_time_critical_pieces.end()\n\t\t\t, [piece](time_critical_piece const& entry) { return entry.piece == piece; });\n\t}\n\n\tvoid torrent::defer_consumer_have_refill(piece_index_t const piece)\n\t{\n\t\tTORRENT_ASSERT(is_single_thread());\n\t\tif (!consumer_have_refill_scope() || !consumer_have_refill_trigger(piece))\n\t\t\treturn;\n\n\t\tm_consumer_have_piece = piece;\n\t\tm_pending_consumer_have_revision = m_consumer_have_revision;\n\t\tif (m_consumer_have_pending) return;\n\t\tm_consumer_have_pending = true;\n\n\t\ttry\n\t\t{\n\t\t\tstd::weak_ptr<torrent> weak_self = shared_from_this();\n\t\t\tpost(m_ses.get_context(), [weak_self]\n\t\t\t{\n\t\t\t\tif (auto self = weak_self.lock())\n\t\t\t\t\tself->wrap(&torrent::run_consumer_have_refill);\n\t\t\t});\n\t\t}\n\t\tcatch (...)\n\t\t{\n\t\t\t// Preserve the existing caller's exception path, and allow a later\n\t\t\t// independently valid HAVE to retry after failed task submission.\n\t\t\tm_consumer_have_pending = false;\n\t\t\tm_consumer_have_piece = piece_index_t(-1);\n\t\t\tm_pending_consumer_have_revision = 0;\n\t\t\tthrow;\n\t\t}\n\t}\n\n\tvoid torrent::run_consumer_have_refill()\n\t{\n\t\tTORRENT_ASSERT(is_single_thread());\n\t\tbool const pending = m_consumer_have_pending;\n\t\tauto const piece = m_consumer_have_piece;\n\t\tauto const revision = m_pending_consumer_have_revision;\n\t\t// Clear before every guard and before the scheduler: neither a rejected\n\t\t// stale task nor a wrapped scheduler exception can leave it stuck.\n\t\tm_consumer_have_pending = false;\n\t\tm_consumer_have_piece = piece_index_t(-1);\n\t\tm_pending_consumer_have_revision = 0;\n\n\t\tif (!pending || revision != m_consumer_have_revision\n\t\t\t|| !consumer_have_refill_scope() || !consumer_have_refill_trigger(piece))\n\t\t\treturn;\n\n\t\t// Reuse exactly the tick's picker, eligibility, horizon, allowance and\n\t\t// batched commit path. No special requests or queue mutation here.\n\t\trequest_time_critical_pieces();\n\t}\n\n\tvoid torrent::reset_piece_deadline(piece_index_t piece)\n\t{\n",
+          "pairedBeforeLine": 5647,
+          "pairedAfterLine": 5658
+        },
+        {
+          "index": 5,
+          "before": "\t\t\t\talerts().emplace_alert<read_piece_alert>(\n\t\t\t\t\tget_handle(), piece, error_code(boost::system::errc::operation_canceled, generic_category()));\n\t\t\t}\n\t\t\tif (has_picker()) m_picker->set_piece_priority(piece, low_priority);\n\t\t\tm_time_critical_pieces.erase(i);\n\t\t\treturn;\n\t\t}\n\t}\n",
+          "after": "\t\t\t\talerts().emplace_alert<read_piece_alert>(\n\t\t\t\t\tget_handle(), piece, error_code(boost::system::errc::operation_canceled, generic_category()));\n\t\t\t}\n\t\t\tif (has_picker()) m_picker->set_piece_priority(piece, low_priority);\n\t\t\tinvalidate_consumer_have_refill();\n\t\t\tm_time_critical_pieces.erase(i);\n\t\t\treturn;\n\t\t}\n\t}\n",
+          "pairedBeforeLine": 5699,
+          "pairedAfterLine": 5804
+        },
+        {
+          "index": 6,
+          "before": "\t\t\t\tm_ses.alerts().emplace_alert<read_piece_alert>(\n\t\t\t\t\tget_handle(), i->piece, error_code(boost::system::errc::operation_canceled, generic_category()));\n\t\t\t}\n\t\t\tif (has_picker()) m_picker->set_piece_priority(i->piece, low_priority);\n\t\t\ti = m_time_critical_pieces.erase(i);\n\t\t}\n\t}\n\n",
+          "after": "\t\t\t\tm_ses.alerts().emplace_alert<read_piece_alert>(\n\t\t\t\t\tget_handle(), i->piece, error_code(boost::system::errc::operation_canceled, generic_category()));\n\t\t\t}\n\t\t\tif (has_picker()) m_picker->set_piece_priority(i->piece, low_priority);\n\t\t\tinvalidate_consumer_have_refill();\n\t\t\ti = m_time_critical_pieces.erase(i);\n\t\t}\n\t}\n\n",
+          "pairedBeforeLine": 5715,
+          "pairedAfterLine": 5821
+        },
+        {
+          "index": 7,
+          "before": "\t\t\t\t\t// post an empty read_piece_alert to indicate it failed\n\t\t\t\t\talerts().emplace_alert<read_piece_alert>(\n\t\t\t\t\t\tget_handle(), i->piece, error_code(boost::system::errc::operation_canceled, generic_category()));\n\t\t\t\t}\n\t\t\t\ti = m_time_critical_pieces.erase(i);\n\t\t\t\tcontinue;\n\t\t\t}\n\t\t\t++i;\n",
+          "after": "\t\t\t\t\t// post an empty read_piece_alert to indicate it failed\n\t\t\t\t\talerts().emplace_alert<read_piece_alert>(\n\t\t\t\t\t\tget_handle(), i->piece, error_code(boost::system::errc::operation_canceled, generic_category()));\n\t\t\t\t}\n\t\t\t\tinvalidate_consumer_have_refill();\n\t\t\t\ti = m_time_critical_pieces.erase(i);\n\t\t\t\tcontinue;\n\t\t\t}\n\t\t\t++i;\n",
+          "pairedBeforeLine": 5732,
+          "pairedAfterLine": 5839
+        },
+        {
+          "index": 8,
+          "before": "\t\tm_session_paused = b;\n\n\t\tif (paused_before == is_paused()) return;\n\n\t\tif (b) do_pause();\n\t\telse do_resume();\n\t}\n\n",
+          "after": "\t\tm_session_paused = b;\n\n\t\tif (paused_before == is_paused()) return;\n\n#ifndef TORRENT_DISABLE_STREAMING\n\t\t// Invalidate only when the effective torrent/session state enters pause.\n\t\tif (b) invalidate_consumer_have_refill();\n#endif\n\n\t\tif (b) do_pause();\n\t\telse do_resume();\n\t}\n\n",
+          "pairedBeforeLine": 10254,
+          "pairedAfterLine": 10362
+        },
+        {
+          "index": 9,
+          "before": "\n\t\t// the session may still be paused, in which case\n\t\t// the effective state of the torrent did not change\n\t\tif (paused_before == is_paused()) return;\n\n\t\tm_graceful_pause_mode = bool(flags & torrent_handle::graceful_pause);\n\n\t\tif (b) do_pause();\n",
+          "after": "\n\t\t// the session may still be paused, in which case\n\t\t// the effective state of the torrent did not change\n\t\tif (paused_before == is_paused()) return;\n\n#ifndef TORRENT_DISABLE_STREAMING\n\t\tif (b) invalidate_consumer_have_refill();\n#endif\n\n\t\tm_graceful_pause_mode = bool(flags & torrent_handle::graceful_pause);\n\n\t\tif (b) do_pause();\n",
+          "pairedBeforeLine": 10293,
+          "pairedAfterLine": 10406
+        },
+        {
+          "index": 10,
+          "before": "\t\t\t\t\tint index = -1;\n\t\t\t\t\tfor (auto const& block : picker->blocks_for_piece(current))\n\t\t\t\t\t{\n\t\t\t\t\t\t++index;\n\t\t\t\t\t\tif (block.state == piece_picker::block_info::state_none && block.num_peers == 0)\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\tinteresting_blocks.emplace_back(i->piece, index);\n\t\t\t\t\t\t\tbreak;\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n",
+          "after": "\t\t\t\t\t// Open pieces have no block-info allocation. Let the picker\n\t\t\t\t\t// select one free block for both open and partial pieces.\n\t\t\t\t\tpicker->add_blocks(i->piece, c.get_bitfield(), interesting_blocks\n\t\t\t\t\t\t, backup, 1, 0, c.peer_info_struct(), ignore, {});\n\t\t\t\t\tif (!interesting_blocks.empty()\n\t\t\t\t\t\t&& picker->num_peers(interesting_blocks.front()) != 0)\n\t\t\t\t\t\tinteresting_blocks.clear();\n"
+        }
+      ],
+      "variants": [
+        {
+          "profiles": [
+            "live-consumer-recovery"
+          ],
+          "beforeSha256": "401D71595947398AF1F523CE30DEEF7A2E34F065272012D9DDB7E5A443B5A37F",
+          "beforeBytes": 401986,
+          "canonicalAfterSha256": "CE88366469E256C46A74BBE6D4F53BB6C8F8FD574819111E6F5A1E5E883B8768",
+          "canonicalAfterBytes": 406191
+        },
+        {
+          "profiles": [
+            "live-have-refill-cutover"
+          ],
+          "beforeSha256": "E55F928FD3B3F0A10885EA704AB61E5E0ACC768D1289826D2C39377A40590101",
+          "beforeBytes": 406093,
+          "canonicalAfterSha256": "CE88366469E256C46A74BBE6D4F53BB6C8F8FD574819111E6F5A1E5E883B8768",
+          "canonicalAfterBytes": 406191,
+          "replacementIndexes": [
+            10
+          ]
+        }
+      ]
+    },
+    "include/libtorrent/aux_/torrent.hpp": {
+      "replacements": [
+        {
+          "index": 1,
+          "before": "\t\t// moved. Deleting the const& overload ensures that it's always moved in.\n\t\ttorrent(aux::session_interface& ses, bool session_paused, add_torrent_params&& p);\n\t\ttorrent(aux::session_interface&, bool, add_torrent_params const& p) = delete;\n\t\t~torrent() override;\n\n\t\t// This may be called from multiple threads\n\t\tinfo_hash_t const& info_hash() const { return m_info_hash; }\n\n",
+          "after": "\t\t// moved. Deleting the const& overload ensures that it's always moved in.\n\t\ttorrent(aux::session_interface& ses, bool session_paused, add_torrent_params&& p);\n\t\ttorrent(aux::session_interface&, bool, add_torrent_params const& p) = delete;\n\t\t~torrent() override;\n#ifndef TORRENT_DISABLE_STREAMING\n\t\t// Test access only; controls invoke this torrent's actual wake methods.\n\t\tfriend struct consumer_have_refill_test_access;\n#endif\n\n\t\t// This may be called from multiple threads\n\t\tinfo_hash_t const& info_hash() const { return m_info_hash; }\n\n",
+          "pairedBeforeLine": 382,
+          "pairedAfterLine": 382
+        },
+        {
+          "index": 2,
+          "before": "#ifndef TORRENT_DISABLE_STREAMING\n\t\tvoid cancel_non_critical();\n\t\tvoid set_piece_deadline(piece_index_t piece, int t, deadline_flags_t flags);\n\t\tvoid set_piece_consumer_recovery(piece_index_t piece, bool enabled);\n\t\tvoid reset_piece_deadline(piece_index_t piece);\n\t\tvoid clear_time_critical();\n#endif // TORRENT_DISABLE_STREAMING\n\n",
+          "after": "#ifndef TORRENT_DISABLE_STREAMING\n\t\tvoid cancel_non_critical();\n\t\tvoid set_piece_deadline(piece_index_t piece, int t, deadline_flags_t flags);\n\t\tvoid set_piece_consumer_recovery(piece_index_t piece, bool enabled);\n\t\t// Called only after the default handler accepted a unique HAVE and\n\t\t// completed its availability/interest/disconnect updates.\n\t\tvoid defer_consumer_have_refill(piece_index_t piece);\n\t\tvoid reset_piece_deadline(piece_index_t piece);\n\t\tvoid clear_time_critical();\n#endif // TORRENT_DISABLE_STREAMING\n\n",
+          "pairedBeforeLine": 657,
+          "pairedAfterLine": 661
+        },
+        {
+          "index": 3,
+          "before": "#ifndef TORRENT_DISABLE_STREAMING\n\t\tvoid remove_time_critical_piece(piece_index_t piece, bool finished = false);\n\t\tvoid remove_time_critical_pieces(aux::vector<download_priority_t, piece_index_t> const& priority);\n\t\tvoid request_time_critical_pieces();\n#endif // TORRENT_DISABLE_STREAMING\n\n\t\tvoid need_peer_list();\n\n",
+          "after": "#ifndef TORRENT_DISABLE_STREAMING\n\t\tvoid remove_time_critical_piece(piece_index_t piece, bool finished = false);\n\t\tvoid remove_time_critical_pieces(aux::vector<download_priority_t, piece_index_t> const& priority);\n\t\tvoid request_time_critical_pieces();\n\t\tbool consumer_have_refill_scope() const;\n\t\tbool consumer_have_refill_trigger(piece_index_t piece) const;\n\t\tvoid run_consumer_have_refill();\n\t\tvoid invalidate_consumer_have_refill() noexcept;\n#endif // TORRENT_DISABLE_STREAMING\n\n\t\tvoid need_peer_list();\n\n",
+          "pairedBeforeLine": 1425,
+          "pairedAfterLine": 1432
+        },
+        {
+          "index": 4,
+          "before": "\n#ifndef TORRENT_DISABLE_STREAMING\n\t\t// this list is sorted by time_critical_piece::deadline\n\t\tstd::vector<time_critical_piece> m_time_critical_pieces;\n#endif\n\n\t\tstd::string m_trackerid;\n#if TORRENT_ABI_VERSION == 1\n",
+          "after": "\n#ifndef TORRENT_DISABLE_STREAMING\n\t\t// this list is sorted by time_critical_piece::deadline\n\t\tstd::vector<time_critical_piece> m_time_critical_pieces;\n\t\t// One queued network-thread task per torrent, with no retained iterator,\n\t\t// peer, deadline, or strong torrent ownership. The latest qualifying\n\t\t// HAVE can refresh this scalar trigger while the same task is pending.\n\t\tbool m_consumer_have_pending = false;\n\t\tpiece_index_t m_consumer_have_piece{-1};\n\t\tstd::uint64_t m_consumer_have_revision = 1;\n\t\tstd::uint64_t m_pending_consumer_have_revision = 0;\n#endif\n\n\t\tstd::string m_trackerid;\n#if TORRENT_ABI_VERSION == 1\n",
+          "pairedBeforeLine": 1503,
+          "pairedAfterLine": 1514
+        }
+      ],
+      "variants": [
+        {
+          "profiles": [
+            "live-consumer-recovery"
+          ],
+          "beforeSha256": "BC2B1BBAA90815FB4796F8842986ACF88B3853A85195FC6BFCF0093D7B277D5B",
+          "beforeBytes": 69164,
+          "canonicalAfterSha256": "0723DC34E70B431CAC5B6C529EAABABAAA247F0DD7987F8DE955569F630971EB",
+          "canonicalAfterBytes": 70133
+        }
+      ]
+    }
+  },
+  "buildIntegrationEdge": "Recognize exact canonical before/after states through this helper and skip whole-file ConsumerRecovery on HAVE-patched inputs. The pre-bootstrap HAVE output applies only the bounded selector hunk; upstream first needs the existing ROOT and ConsumerRecovery helpers. Unknown source drift remains terminal.",
+  "writeSemantics": "All required inputs, all target files, unique anchors and all output hashes are validated and rechecked before first write. Writes are not a filesystem transaction across three files; interrupted mixed recognized states can be resumed, arbitrary byte drift is rejected."
+}

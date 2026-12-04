@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>首页</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>发现</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>库</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>日历</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>插件</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>首页</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>发现</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>库</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>日历</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>插件</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>搜索或粘贴链接</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>全屏</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>重试</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>重试</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>继续观看</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>查看全部</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>查看全部</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>查看全部</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>热门 - 电影</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>热门 - 剧集</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>电影</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>剧集</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>热门</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>精选</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>电影</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>剧集</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>按上次观看</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>按观看次数</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>已观看</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>未观看</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>已安装</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>搜索插件</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ 添加插件</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>安装</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>配置</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>界面</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>播放器</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>流媒体</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>快捷键</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>应用版本</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>构建版本</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>服务器版本</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>外壳版本</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>界面</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>播放器</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>流媒体</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>快捷键</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>扫描 QR 码或打开链接，然后登录 Stremio。</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>在浏览器中打开</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>用户界面语言</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Esc键退出全屏</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>模糊未观看剧集的图片</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>启用游戏手柄支持</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>默认字幕语言</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>第二字幕语言</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>默认字幕大小</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>音频</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>环绕声</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>控件</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>方向键控制进度</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>自动播放</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>自动播放下一集</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>原生 Xbox Torrent 引擎</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>在线</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>缓存大小</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>Torrent配置</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>快</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>流媒体诊断</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>在菜单之间导航</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>转到搜索</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>播放/暂停</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>快进 / 快退</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>切换字幕显示</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  预告片</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>标记为已观看</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>分享</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>流媒体</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>正在加载流媒体...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>错误详情</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>流派</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>全部演员</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>导演</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt自动跟踪</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>验证</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>账户设置</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>导出用户数据</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>订阅到日历</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>联系支持人员</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>源代码</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>服务条款</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>隐私政策</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>请求删除账户</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>更改密码</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>在 Discord 上显示观看动态</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>在 Xbox 上不可用</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>默认音频</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>已将该集标记为已观看。</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>已将该集标记为未观看。</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>已标记为已观看。</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>已标记为未观看。</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>标记为已观看</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>标记为未观看</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>本地 Xbox 个人资料</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>链接您的 Stremio 账户以同步库和插件。</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>链接账户</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>验证</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>退出登录</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>注销</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>帮助和反馈</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>设置已保存。</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>已保存。重启 Stremio 以应用界面语言。</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>已保存。流媒体更改将在重启 Stremio 后生效。</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>切换字幕菜单</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>选择音轨</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>调整字幕延迟</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>无字幕轨道</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>无音轨</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>字幕颜色</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>字幕背景颜色</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>字幕轮廓颜色</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>白色</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>黄色</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>透明</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>黑色</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>按住Shift键时方向键控制进度</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>在后台播放</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>高级</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>硬件解码加速</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>最小化时暂停播放</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>黑色</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>白色</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>下一个视频弹出持续时间</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 秒</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 秒</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 秒</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 秒</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 秒</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 秒</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 秒</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 秒</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 秒</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 秒</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 秒</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 秒</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 秒</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 秒</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 秒</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 秒</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 秒</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 秒</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>即将播放</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>下一集已准备就绪。</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>现在观看</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>关闭时退出应用</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>由 Xbox 管理</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>在外部播放器中播放</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Nvidia GPU 视频处理</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>视频模式</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>为 ASS 字幕应用样式</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>流媒体服务器URL：</value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>原生 Xbox 引擎</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>添加 URL</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>重新加载</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>正在重新加载</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>在线</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>正在重新加载原生 Xbox 流媒体引擎...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>原生 Xbox 流媒体引擎已重新加载。</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>流媒体重新加载失败：</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>流媒体HTTPS结点：</value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>转码配置</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>播放下一个</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>信息来源于</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>播放位置</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>分辨率</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>播放速度</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>音量</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>静音</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>缓冲</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>在历史记录中导航</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>切换全屏</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>显示快捷键</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>游戏手柄指南</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>调节音量</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>切换静音</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>调整字幕大小</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>调整播放速度</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>切换信息菜单</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>切换播放速度菜单</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>切换统计菜单</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>游戏手柄操作</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>左摇杆 / 方向键：导航
+A：选择
+B：返回
+X：游戏手柄指南
+LB / RB, LT / RT：切换页面
+
+播放器：
+X / 菜单：播放/暂停
+Y：视频缩放
+LB / RB：字幕 / 音频
+视图：播放速度
+右摇杆：调整进度 / 音量</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>选择字幕颜色</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>选择字幕背景颜色</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>选择字幕轮廓颜色</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>标记为已观看</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>启用通知</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>季</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>集</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>显示流媒体</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>更多</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>请输入有效的季数和集数。</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>此集不可用。</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>已将该季标记为已观看。</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>已将该季标记为未观看。</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>将其添加到库中，以便在可用时收到通知。</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>已禁用通知。</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>已启用通知。</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>将本季标记为未观看</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>标记为已观看</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>禁用通知</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>启用通知</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>复制流媒体链接</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>流媒体链接已复制到剪贴板。</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>复制视频下载链接</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>视频下载链接已复制到剪贴板。</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>复制Magnet链接</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>Magnet链接已复制到剪贴板。</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>没有可分享的流媒体链接。</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>喜欢</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>超喜欢</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>喜欢</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>取消喜欢</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>超喜欢</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>取消超喜欢</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>评分已保存。</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>无法加载您的评分。</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>无法保存您的评分。</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>搜索历史</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>清除历史记录</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>直接 HTTP 流</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>正在加载 HTTP 流...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>正在播放直接 HTTP 流。</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>Magnet 链接</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>正在加载 Torrent 元数据...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>Magnet 播放失败：</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>Torrent 下载尚未完成，视频已开始串流播放。</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0} 个外挂字幕已就绪。</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>Torrent 播放未能开始。请检查节点可用性后重试。</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>已停止播放。</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>无法播放粘贴的链接：</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>播放错误，请重试</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>目录仍在加载...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>没有为目录请求插件！</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>选择目录</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>此插件返回空内容。</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>内容未加载，发生错误。</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>您当前处于离线状态</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>未选择目录！</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>加载...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>正在加载插件清单</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>插件已安装！</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>添加插件时出错</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>无法访问此地址上的插件。请检查 URL 和网络连接，然后重试。</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>此地址未返回有效的插件清单。请检查 URL 后重试。</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>插件地址必须以 https:// 开头。请检查 URL 后重试。</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>卸载此插件</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>打开外部链接失败</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>无效链接</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>安装</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>加载...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>搜索失败</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>未找到结果</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>加载...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>未找到流媒体</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>加载...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>请求新链接</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>有效期剩余</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>同步插件</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>出错了！</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>播放</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>详情</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>未找到可播放的流媒体。</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>搜索建议</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>分享插件</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>插件链接已复制到剪贴板。</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>已在此 Xbox 上退出登录。</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>无法从此 Xbox 移除已保存的登录信息。请重试。</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>无法清除此 Xbox 上的账户数据。请重试。</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>从此 Xbox 移除账户</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>注册</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>电子邮箱</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>确认密码</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>我接受服务条款</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>服务条款</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>我接受隐私政策</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>隐私政策</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>向我发送 Stremio 产品资讯（可选）</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Stremio 账户</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>使用 QR 码</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>请输入有效的电子邮箱地址。</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>请输入密码。</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>两次输入的密码不一致。</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>要创建账户，请接受服务条款和隐私政策。</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>身份验证失败。请检查网络连接后重试。</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>账户已连接。库和插件已同步。</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>正在检查运行平台。</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>此版本需要 Xbox 或桌面开发模式。</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>此设备与所需的运行时不兼容。</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>就绪。</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>Torrent 缓存至少需要 {0} MiB 可用磁盘空间。</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>无法准备 Xbox 临时存储。</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>无法安全清理启动资源。</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>此 Torrent 不包含受支持的视频。</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>Torrent 元数据加载超时。请检查网络和节点可用性。</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>无法加载 Torrent 元数据。</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: 正在缓冲首尾 Torrent 分块。</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>正在等待播放位置的 Torrent 分块。</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>缓冲已就绪；正在继续播放。</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>互联网连接已断开；正在保留 Torrent 会话和当前缓冲。</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>互联网连接可用。</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>互联网连接已恢复；正在刷新 Tracker 和 DHT 节点搜索。</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>互联网连接已恢复；节点搜索已刷新。</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>互联网连接已恢复；仍在搜索节点。</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>连接已恢复，但无法刷新 Torrent 节点搜索。</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>连接已恢复，但尚未找到可用的 Torrent 节点；正在重试。</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>Torrent 节点和下载速度已恢复。</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>无法读取 Torrent 缓存状态，或无法安全停止。</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>{0} MiB 的 Torrent 缓存已满，且没有可安全移出的未固定项目。</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>已达到 Torrent 会话存储上限，流媒体播放已停止。</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>无法安全清理临时 Torrent 资源。</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>无法安全清理应用程序资源。</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>消息</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>下载</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>节点</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>已缓冲：</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>已下载</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>缓存大小</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>会话</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>倒回开始</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>倒回开始</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>正在查找视频信息…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>正在连接来源…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>正在等待视频数据…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>正在返回已保存的位置…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>正在加载所选位置…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>下载速度</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>节点（已连接 / 已知）</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>本次会话已下载</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>缓存分配 / 上限</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>缓存中已验证的数据</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>正在发送数据的节点</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>读取窗口中的就绪数据</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>播放器报告的缓冲</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>已移出缓存的分块</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>重新下载的分块</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>字幕外观</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>您的字幕将显示成这样。</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>样式</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>粗体</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>小</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>大</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>阴影</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>高对比度</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>自定义</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>插件更改已同步。</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>本地插件已更改，但账户同步失败。</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>账户已恢复。库和插件已同步。</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>已保存的会话已过期。请重新链接账户。</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>无法同步账户。您可以在此处重试。</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>已取消链接账户。</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>库和插件已同步。</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>账户同步失败。请重试。</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>已保存到本地；库将在稍后重试同步。</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>导出数据前，请先链接您的 Stremio 账户。</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>无法打开导出的数据。</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>无法导出用户数据。请重试。</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>订阅日历前，请先链接您的 Stremio 账户。</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>这一天没有新剧集</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>无法打开密码重置页面。</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>连接 Trakt 前，请先链接您的 Stremio 账户。</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>您的 Stremio 会话已过期。请重新链接账户。</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Trakt 自动跟踪已断开连接。</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>该 Stremio 账户没有有效的用户标识符。</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>无法打开 Trakt 验证页面。</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>请在浏览器中完成 Trakt 验证，然后返回此处。</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>无法更新 Trakt。请重试。</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Trakt 验证尚未完成。</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Trakt 自动跟踪已连接。</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>无法刷新 Trakt 状态。返回应用后将重试。</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>已打开 Stremio 日历订阅。</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>无法打开日历订阅。</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>未找到流媒体。请安装提供此内容的插件。</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>{0} 个可用流媒体</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{0} / {1} 个流媒体</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>播放URL/Magnet链接</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>开始观看电影或剧集后，它们会显示在这里。</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>同步账户</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>错误详情</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>简介</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>选集</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>选集</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 秒</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 秒</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  至  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>空格</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>插件</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>卸载</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>配置</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>特别篇</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>第 {0} 季</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>第 {0} 集</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>集</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>电影</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>剧集</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>频道</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>电视频道</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>打开个人资料设置</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>内容类型</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>目录</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>预告片</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>添加到库中</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>查看</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>字幕颜色</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>字幕背景颜色</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>字幕轮廓颜色</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>切换全屏</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>播放位置</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>播放或暂停</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>静音</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>音量</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>播放速度</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>音轨</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>视频缩放</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>更多播放选项</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>打开完整错误详情</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>添加到库中</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>返回选集</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>流媒体提供方</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence 在 Xbox 应用容器中不可用。</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>应用的挂起和终止由 Xbox 管理。</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>外部桌面播放器在 Xbox 应用容器中不可用。</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox 上的硬件解码由 Media Foundation 管理。</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox 应用容器中不提供 Nvidia 桌面处理控制项。</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>视频模式由 Xbox Media Foundation 选择。</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation 不支持覆盖 ASS 样式。</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>原生 Xbox 引擎不使用外部流媒体服务器 URL。</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>{0}：查看全部</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>添加到库中</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>从库中删除</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>将该集标记为已观看</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>将该集标记为未观看</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>账户已连接。同步失败；请选择“同步账户”重试。</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>匿名用户</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>清除搜索</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>剪贴板中没有有效的URL或Magnet链接。</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>社区</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>已安装</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>您的库为空。请从电影或剧集的详情页添加。</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>没有符合所选筛选条件的库项目。</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>登录 / 注册</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>无法保存播放完成状态。请重试。</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>播放信息</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>裁剪</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>适应</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>拉伸</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>请选择一集以查看流媒体。</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>统计信息</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>切换字幕显示</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>视频缩放</value>
+  </data>
+</root>

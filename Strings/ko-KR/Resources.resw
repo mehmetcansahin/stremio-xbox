@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>홈</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>발견</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>라이브러리</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>캘린더</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>애드온</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>보드</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>발견</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>라이브러리</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>캘린더</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>애드온</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>검색 또는 링크 붙여넣기</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>전체 화면</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>재시도</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>재시도</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>이어서 보기</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>모두 보기</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>모두 보기</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>모두 보기</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>인기 - 영화</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>인기 - 시리즈</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>영화</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>시리즈</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>인기</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>추천</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>장르</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>전체</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>영화</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>시리즈</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>최근 시청순</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>많이 시청한 순</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>시청함</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>시청 안 함</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>설치 완료</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>전체</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>애드온 검색</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ 애드온 추가</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>설치</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>인터페이스</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>플레이어</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>스트리밍</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>숏컷</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>앱 버전</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>빌드 버전</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>서버 버전</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>셸 버전</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>인터페이스</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>플레이어</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>스트리밍</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>숏컷</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>QR 코드를 스캔하거나 링크를 연 다음 Stremio에 로그인하세요.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>링크 열기</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>UI 언어</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Escape 키 전체 화면 종료</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>미시청 에피소드 이미지 흐리게 표시</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>게임패드 지원 활성화</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>자막</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>기본 자막 언어</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>보조 자막 언어</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>기본 자막 크기</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>오디오</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>서라운드 사운드</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>컨트롤</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>화살표 키 탐색 시간</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>자동 재생</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>다음 에피소드 자동 재생</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>Xbox 네이티브 토렌트 엔진</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>온라인</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>캐시 크기</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>토렌트 프로필</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>기본</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>고속</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>스트리밍 진단</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>메뉴 간 이동</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>검색으로 이동</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>재생 / 일시정지</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>앞으로 / 뒤로 탐색</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>자막 켜기/끄기</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>뒤로</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  예고편</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>시청함으로 표시</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>공유</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>스트림</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>스트림을 불러오는 중...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>오류 세부 정보</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>장르</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>캐스트</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>감독</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>보기</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt Scrobbling</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>인증</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>계정 설정</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>사용자 데이터 내보내기</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>일정표 구독</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>지원 문의</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>소스 코드</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>서비스 약관</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>개인정보보호 정책</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>계정 삭제 요청</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>비밀번호 변경</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Discord에 시청 활동 표시</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Xbox에서는 사용할 수 없음</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>기본 오디오 트랙</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>에피소드를 시청한 것으로 표시했습니다.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>에피소드를 시청하지 않은 것으로 표시했습니다.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>시청한 것으로 표시했습니다.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>시청하지 않은 것으로 표시했습니다.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>시청함으로 표시</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>미시청 표시</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>로컬 Xbox 프로필</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>라이브러리와 애드온을 동기화하려면 Stremio 계정을 연결하세요.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>계정 연결</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>인증</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>로그아웃</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>로그아웃</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>도움말 &amp; 피드백</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>설정이 저장되었습니다.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>저장되었습니다. 인터페이스 언어를 적용하려면 Stremio를 다시 시작하세요.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>저장되었습니다. 스트리밍 변경 사항은 Stremio를 다시 시작한 후 적용됩니다.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>자막 선택</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>오디오 트랙 선택</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>자막 지연 조정</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>끄기</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>자막 트랙 없음</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>오디오 트랙 없음</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>자막 색상</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>자막 배경색</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>자막 윤곽선 색상</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>흰색</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>노란색</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>투명</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>검은색</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Shift 키를 누른 상태에서 화살표 키로 시간을 조작할 수 있습니다.</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>백그라운드에서 재생</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>고급</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>하드웨어 가속 디코딩</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>최소화 시 재생 일시정지</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>검은색</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>흰색</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>다음 동영상 팝업 표시 시간</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>비활성</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 초</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 초</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 초</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 초</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 초</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 초</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 초</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 초</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 초</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 초</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 초</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 초</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 초</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 초</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 초</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 초</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 초</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 초</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>다음 순서</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>다음 에피소드가 준비되었습니다.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>지금 바로 시청하세요.</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>닫을 때 앱 종료</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Xbox에서 관리함</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>외부 플레이어에서 재생</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>비활성</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Nvidia GPU 비디오 처리</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>비디오 모드</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>기본</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>ASS 자막에 스타일 적용</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>스트리밍 서버 URL: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>Xbox 네이티브 엔진</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>URL 추가</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>다시 로드</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>다시 로드하는 중</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>온라인</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>오류</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>Xbox 네이티브 스트리밍 엔진을 다시 로드하는 중...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>Xbox 네이티브 스트리밍 엔진을 다시 로드했습니다.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>스트리밍 다시 로드 실패:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>스트리밍 HTTPS 엔드포인트: </value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>비활성</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>트랜스코딩 프로필</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>비활성</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>다음 재생</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>알 수 없음</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>제공:</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>재생 위치</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>해상도</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>재생속도</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>볼륨</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>음소거</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>버퍼</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>이력 앞뒤로 이동</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>전체 화면 전환</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>숏컷 표시</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>게임패드 가이드</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>볼륨 조정</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>음소거 켜기/끄기</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>자막 크기 조정</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>재생 속도 조정</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>정보 메뉴 열기/닫기</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>재생 속도 메뉴 열기/닫기</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>통계 메뉴 열기/닫기</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>게임패드 조작</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>왼쪽 스틱 / 방향 패드: 이동
+A: 선택
+B: 뒤로
+X: 게임패드 가이드
+LB / RB, LT / RT: 섹션 전환
+
+플레이어:
+X / 메뉴: 재생 / 일시정지
+Y: 화면 크기
+LB / RB: 자막 / 오디오
+보기: 재생속도
+오른쪽 스틱: 탐색 / 볼륨</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>자막 색상 선택</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>자막 배경색 선택</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>자막 윤곽선 색상 선택</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>시청함으로 표시</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>알림 활성화</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>시즌</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>에피소드</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>스트림 표시</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>더보기</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>올바른 시즌 및 에피소드 번호를 입력하세요.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>이 에피소드는 사용할 수 없습니다.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>시즌을 시청한 것으로 표시했습니다.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>시즌을 시청하지 않은 것으로 표시했습니다.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>라이브러리에 추가하여 사용 가능한 경우 알림을 받습니다.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>알림이 비활성화되었습니다.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>알림이 활성화되었습니다.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>미시청 표시</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>시청함으로 표시</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>알림 비활성화</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>알림 활성화</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>스트림링크 복사</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>스트림 링크가 클립보드에 복사되었습니다.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>동영상 다운로드 링크 복사</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>동영상 다운로드 링크가 클립보드에 복사되었습니다.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>마그넷링크 복사</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>마그넷 링크가 클립보드에 복사되었습니다.</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>공유할 수 있는 스트림 링크가 없습니다.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>좋아요</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>최고예요</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>좋아요</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>좋아요 취소</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>최고예요</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>최고예요 취소</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>평가가 저장되었습니다.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>평가를 불러오지 못했습니다.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>평가를 저장하지 못했습니다.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>검색 기록</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>이력 지우기</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>직접 HTTP 스트림</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>HTTP 스트림을 불러오는 중...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>HTTP 스트림을 직접 재생하는 중입니다.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>마그넷 링크</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>토렌트 메타데이터를 불러오는 중...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>마그넷 재생 실패:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>토렌트 다운로드가 완료되기 전에 동영상을 스트리밍하고 있습니다.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>외부 자막 {0}개가 준비되었습니다.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>토렌트 재생이 시작되지 않았습니다. 피어 사용 가능 여부를 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>재생이 중지되었습니다.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>붙여 넣은 링크를 재생할 수 없습니다:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>재생 오류입니다. 다시 시도하십시오.</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>카탈로그가 아직 로딩 중...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>카탈로그용 애드온이 요청되지 않았습니다!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>카탈로그 선택</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>이 애드온은 빈 콘텐츠를 반환했습니다.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>콘텐츠가 로드되지 않고 오류가 발생했습니다.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>현재 오프라인 상태입니다.</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>선택된 카탈로그가 없습니다!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>로딩중 ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>애드온 매니페스트를 불러오는 중</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>애드온이 설치되었습니다!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>애드온을 추가하는 동안 오류가 발생했습니다.</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>이 주소의 애드온에 연결할 수 없습니다. URL과 네트워크 연결을 확인한 후 다시 시도하십시오.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>이 주소에서 올바른 애드온 매니페스트를 받지 못했습니다. URL을 확인한 후 다시 시도하십시오.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>애드온 주소는 https://로 시작해야 합니다. URL을 확인한 후 다시 시도하십시오.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>이 애드온을 제거합니다</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>외부 링크 열기 실패</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>유효하지 않은 링크</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>설치</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>로딩중 ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>검색 실패</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>검색 결과가 없습니다.</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>로딩중...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>스트림을 찾을 수 없습니다.</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>로딩중 ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>새로운 링크 요청</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>만료까지</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>애드온 동기화</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>문제가 발생했습니다!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>재생</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>세부 정보</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>제거</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>재생 가능한 스트림을 찾을 수 없습니다.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>추천 검색어</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>애드온 공유</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>애드온 링크가 클립보드에 복사되었습니다.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>이 Xbox에서 로그아웃했습니다.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>이 Xbox에서 저장된 로그인 정보를 삭제하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>이 Xbox의 계정 데이터를 지우지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>이 Xbox에서 계정 제거</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>로그인</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>가입</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>이메일</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>비밀번호</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>비밀번호 확인</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>서비스 약관에 동의합니다</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>서비스 약관</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>개인정보보호 정책에 동의합니다</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>개인정보보호 정책</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Stremio 제품 소식 받기(선택 사항)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Stremio 계정</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>QR 코드 사용</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>올바른 이메일 주소를 입력하세요.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>비밀번호를 입력하세요.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>비밀번호가 일치하지 않습니다.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>계정을 만들려면 서비스 약관 및 개인정보보호 정책에 동의하세요.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>인증에 실패했습니다. 네트워크 연결을 확인한 후 다시 시도하세요.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>계정이 연결되었습니다. 라이브러리와 애드온이 동기화되었습니다.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>실행 플랫폼을 확인하는 중입니다.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>이 빌드를 실행하려면 Xbox 또는 데스크톱 개발 모드가 필요합니다.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>이 장치는 필요한 런타임과 호환되지 않습니다.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>준비되었습니다.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>토렌트 캐시에 최소 {0} MiB의 디스크 여유 공간이 필요합니다.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>Xbox 임시 저장소를 준비하지 못했습니다.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>시작 리소스를 안전하게 정리하지 못했습니다.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>이 토렌트에는 지원되는 동영상이 없습니다.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>토렌트 메타데이터 요청 시간이 초과되었습니다. 네트워크와 피어 사용 가능 여부를 확인하세요.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>토렌트 메타데이터를 불러오지 못했습니다.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: 첫 번째와 마지막 토렌트 조각을 버퍼링하는 중입니다.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>재생 위치의 토렌트 조각을 기다리는 중입니다.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>버퍼가 준비되었습니다. 재생을 계속합니다.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>인터넷 연결이 끊어졌습니다. 토렌트 세션과 현재 버퍼는 유지됩니다.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>인터넷에 연결되어 있습니다.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>인터넷 연결이 복구되었습니다. 트래커 및 DHT 피어 검색을 새로 고치는 중입니다.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>인터넷 연결이 복구되었습니다. 피어 검색을 새로 고쳤습니다.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>인터넷 연결이 복구되었습니다. 피어 검색이 계속 진행 중입니다.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>연결이 복구되었지만 토렌트 피어 검색을 새로 고치지 못했습니다.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>연결이 복구되었지만 사용 가능한 토렌트 피어를 아직 찾지 못했습니다. 다시 시도하는 중입니다.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>토렌트 피어 연결과 다운로드 속도가 복구되었습니다.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>토렌트 캐시 상태를 읽거나 안전하게 중지할 수 없습니다.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>{0} MiB 토렌트 캐시가 가득 찼으며 안전하게 제거할 수 있는 고정되지 않은 항목이 없습니다.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>토렌트 세션 저장 공간 한도에 도달하여 스트리밍이 중지되었습니다.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>임시 토렌트 리소스를 안전하게 정리하지 못했습니다.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>애플리케이션 리소스를 안전하게 정리하지 못했습니다.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>오류</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>메시지</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>다운로드</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>피어</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>버퍼:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>다운로드됨</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>캐시 크기</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>세션</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>처음으로 되감기</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>처음으로 되감기</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>동영상 정보를 찾는 중…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>소스에 연결하는 중…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>동영상 데이터를 기다리는 중…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>저장된 위치로 돌아가는 중…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>선택한 위치를 불러오는 중…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>다운로드 속도</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>피어 (연결됨 / 알려짐)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>이번 세션 다운로드량</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>캐시 할당 / 한도</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>캐시의 검증된 데이터</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>데이터를 보내는 피어</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>읽기 창의 준비된 데이터</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>플레이어가 보고한 버퍼</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>캐시에서 제거된 조각</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>다시 다운로드한 조각</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>자막 모양</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>자막이 이렇게 표시됩니다.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>크기</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>스타일</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>굵기</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>작게</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>보통</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>크게</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>그림자</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>어둡게</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>고대비</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>밝게</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>사용자 지정</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>애드온 변경 사항이 동기화되었습니다.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>로컬 애드온은 변경되었지만 계정 동기화에 실패했습니다.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>계정이 복원되었습니다. 라이브러리와 애드온이 동기화되었습니다.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>저장된 세션이 만료되었습니다. 계정을 다시 연결하세요.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>계정을 동기화하지 못했습니다. 여기에서 다시 시도할 수 있습니다.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>계정 연결이 취소되었습니다.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>라이브러리와 애드온이 동기화되었습니다.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>계정 동기화에 실패했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>기기에 저장했습니다. 라이브러리 동기화는 나중에 다시 시도합니다.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>데이터를 내보내기 전에 Stremio 계정을 연결하세요.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>내보낸 데이터를 열 수 없습니다.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>사용자 데이터를 내보내지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>캘린더를 구독하기 전에 Stremio 계정을 연결하세요.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>이 날에는 새 에피소드가 없습니다</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>비밀번호 재설정 페이지를 열 수 없습니다.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Trakt에 연결하기 전에 Stremio 계정을 연결하세요.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>Stremio 세션이 만료되었습니다. 계정을 다시 연결하세요.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Trakt 스크로블링 연결이 해제되었습니다.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Stremio 계정에 유효한 사용자 ID가 없습니다.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Trakt 인증 페이지를 열 수 없습니다.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>브라우저에서 Trakt 인증을 완료한 다음 여기로 돌아오세요.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Trakt를 업데이트하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Trakt 인증이 아직 완료되지 않았습니다.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Trakt 스크로블링이 연결되었습니다.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Trakt 상태를 새로 고치지 못했습니다. 앱으로 돌아오면 다시 시도합니다.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Stremio 캘린더 구독을 열었습니다.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>캘린더 구독을 열 수 없습니다.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>스트림을 찾을 수 없습니다. 이 콘텐츠를 제공하는 애드온을 설치하세요.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>스트림 {0}개 사용 가능</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>스트림 {1}개 중 {0}개</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>URL/마그넷 링크 재생</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>영화나 시리즈를 시청하기 시작하면 여기에 표시됩니다.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>계정 동기화</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>오류 세부 정보</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>요약</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>에피소드</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>에피소드</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 초</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 초</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  ～  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>스페이스</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>애드온</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>언인스톨</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>스페셜</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>시즌 {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>에피소드 {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>에피소드</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>영화</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>시리즈</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>채널</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>TV 채널</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>기타</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>프로필 설정 열기</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>콘텐츠 유형</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>카탈로그</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>예고편</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>라이브러리에 추가</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>보기</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>자막 색상</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>자막 배경색</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>자막 윤곽선 색상</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>전체 화면 전환</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>재생 위치</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>재생 또는 일시정지</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>음소거</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>볼륨</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>재생속도</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>자막</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>오디오 트랙</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>비디오 크기 조정</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>추가 재생 옵션</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>전체 오류 세부 정보 열기</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>라이브러리에 추가</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>에피소드 목록으로 돌아가기</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>스트림 제공자</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence는 Xbox 앱 컨테이너에서 사용할 수 없습니다.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>앱 일시 중단 및 종료는 Xbox에서 관리합니다.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>외부 데스크톱 플레이어는 Xbox 앱 컨테이너에서 사용할 수 없습니다.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox에서는 Media Foundation이 하드웨어 디코딩을 관리합니다.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Nvidia 데스크톱 처리 설정은 Xbox 앱 컨테이너에서 제공되지 않습니다.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>비디오 모드는 Xbox Media Foundation이 선택합니다.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation은 ASS 자막 스타일 재정의를 지원하지 않습니다.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox 네이티브 엔진은 외부 스트리밍 서버 URL을 사용하지 않습니다.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>{0} 모두 보기</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>라이브러리에 추가</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>라이브러리에서 삭제</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>에피소드를 시청한 것으로 표시</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>에피소드를 시청하지 않은 것으로 표시</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>계정이 연결되었습니다. 동기화에 실패했습니다. 다시 시도하려면 '계정 동기화'를 선택하세요.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>전체</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>전체</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>익명 사용자</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>검색어 지우기</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>클립보드에 유효한 URL 또는 마그넷 링크가 없습니다.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>커뮤니티</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>설치 완료</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>라이브러리가 비어 있습니다. 영화나 시리즈의 상세 페이지에서 추가하세요.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>선택한 필터와 일치하는 라이브러리 항목이 없습니다.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>로그인 / 가입</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>재생 완료 상태를 저장하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>재생 정보</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>자르기</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>맞춤</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>늘이기</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>스트림을 보려면 에피소드를 선택하세요.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>통계</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>자막 켜기/끄기</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>비디오 크기 조정</value>
+  </data>
+</root>

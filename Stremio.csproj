@@ -1,0 +1,256 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <ApplicationIcon>Assets\Stremio.ico</ApplicationIcon>
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
+    <Nullable>enable</Nullable>
+    <UseUwp>true</UseUwp>
+    <!-- The chosen manifest declares the family. Do not append Windows.Universal to Production. -->
+    <EnableAppxWindowsUniversalTargetDeviceFamilyItem>false</EnableAppxWindowsUniversalTargetDeviceFamilyItem>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+    <DefaultLanguage>tr-TR</DefaultLanguage>
+    <PublishAot>true</PublishAot>
+    <PublishProfile>win-$(Platform).pubxml</PublishProfile>
+    <DisableRuntimeMarshalling>true</DisableRuntimeMarshalling>
+    <DisableAsyncVoidOptimisation>true</DisableAsyncVoidOptimisation>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <RemoveNonLayoutFiles>true</RemoveNonLayoutFiles>
+    <DefaultItemExcludes>$(DefaultItemExcludes);artifacts\**;.tmp\**;AppPackages\**;NativeTorrent\.deps\**;NativeTorrent\.build\**;NativeTorrent\build\**;NativeTorrent\bin\**;NativeTorrent\test-results\**</DefaultItemExcludes>
+    <StremioBuildChannelWasExplicit Condition="'$(StremioBuildChannel)' != ''">true</StremioBuildChannelWasExplicit>
+    <StremioBuildChannel Condition="'$(StremioBuildChannel)' == ''">Production</StremioBuildChannel>
+    <StremioTorrentExperiment Condition="'$(StremioTorrentExperiment)' == ''">Control</StremioTorrentExperiment>
+    <StremioXboxTorrentCompatibilityStartup Condition="'$(StremioXboxTorrentCompatibilityStartup)' == ''">false</StremioXboxTorrentCompatibilityStartup>
+    <LibtorrentNativeDllPath Condition="'$(LibtorrentNativeDllPath)' == ''">$(MSBuildProjectDirectory)\NativeTorrent\bin\x64\$(Configuration)\Stremio.NativeTorrent.dll</LibtorrentNativeDllPath>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StremioAppxManifest Condition="'$(StremioBuildChannel)' == 'QA'">scripts\qa\Package.appxmanifest</StremioAppxManifest>
+    <StremioAppxManifest Condition="'$(StremioStoreAppxManifest)' != ''">$(StremioStoreAppxManifest)</StremioAppxManifest>
+    <StremioAppxManifest Condition="'$(StremioAppxManifest)' == ''">Package.appxmanifest</StremioAppxManifest>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(StremioBuildChannel)' == 'QA'">
+    <DefineConstants>$(DefineConstants);STREMIO_QA_CHANNEL</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(StremioXboxTorrentCompatibilityStartup)' == 'true'">
+    <DefineConstants>$(DefineConstants);STREMIO_XBOX_TORRENT_COMPATIBILITY_STARTUP</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <AppxManifest Include="$(StremioAppxManifest)" />
+    <Compile Remove="Stremio.Tests\**\*.cs" />
+    <Compile Remove="obj\**\*.cs" />
+    <Compile Remove="AppPackages\**\*.cs" />
+    <Compile Remove="artifacts\**\*.cs" />
+    <Compile Remove="scripts\probes\**\*.cs" />
+    <Compile Remove="Core\Playback\StremioDevelopmentPlaybackFixture.cs"
+             Condition="'$(StremioBuildChannel)' != 'QA'" />
+    <EmbeddedResource Remove="Stremio.Tests\**\*" />
+    <EmbeddedResource Remove="obj\**\*" />
+    <EmbeddedResource Remove="AppPackages\**\*" />
+    <EmbeddedResource Remove="scripts\probes\**\*" />
+    <None Remove="Stremio.Tests\**\*" />
+    <None Remove="obj\**\*" />
+    <None Remove="AppPackages\**\*" />
+    <None Remove="scripts\probes\**\*" />
+    <Page Remove="obj\**\*.xaml" />
+    <Page Remove="AppPackages\**\*.xaml" />
+    <Page Remove="scripts\probes\**\*.xaml" />
+    <ApplicationDefinition Remove="obj\**\*.xaml" />
+    <ApplicationDefinition Remove="AppPackages\**\*.xaml" />
+    <ApplicationDefinition Remove="scripts\probes\**\*.xaml" />
+    <Compile Remove="third_party\**\*.cs" />
+    <EmbeddedResource Remove="third_party\**\*" />
+    <None Remove="third_party\**\*" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="$(LibtorrentNativeDllPath)"
+             Link="Stremio.NativeTorrent.dll"
+             CopyToOutputDirectory="PreserveNewest"
+             CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="NativeTorrent\licenses\*"
+             Link="Licenses\NativeTorrent\%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest"
+             CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="NativeImageTransport\licenses\*" Link="Licenses\NativeImageTransport\%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="third_party\licenses\*" Link="Licenses\ThirdParty\%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="third_party\StremioReference\stremio-web\LICENSE.md" Link="Licenses\ThirdParty\stremio-web-LICENSE.md"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="third_party\third-party-asset-notices.md" Link="Licenses\third-party-asset-notices.md"
+             CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <!-- The stremio-web font without its three Greek maths mappings; scripts/generate-app-font.ps1 builds it. -->
+    <Content Include="Assets\Fonts\PlusJakartaSans.ttf"
+             CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="third_party\StremioReference\stremio-web\assets\images\stremio_symbol.png"
+             Link="Assets\StremioSymbol.png"
+             CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="NativeImageTransport\bin\x64\$(Configuration)\Stremio.NativeImage.dll"
+             Link="Stremio.NativeImage.dll"
+             CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="NativeImageTransport\vcpkg_installed\x64-uwp\debug\bin\*.dll"
+             Condition="'$(Configuration)'=='Debug'"
+             Link="%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="NativeImageTransport\vcpkg_installed\x64-uwp\bin\*.dll"
+             Condition="'$(Configuration)'!='Debug'"
+             Link="%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="artifacts\qa-fixtures\multitrack\multitrack.mp4"
+             Condition="'$(Configuration)'=='Debug' and '$(StremioBuildChannel)'=='QA'"
+             Link="QA\multitrack.mp4"
+             CopyToOutputDirectory="PreserveNewest"
+             CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="artifacts\qa-fixtures\multitrack\mkv-smoke.mkv"
+             Condition="'$(Configuration)'=='Debug' and '$(StremioBuildChannel)'=='QA'"
+             Link="QA\mkv-smoke.mkv"
+             CopyToOutputDirectory="PreserveNewest"
+             CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="artifacts\qa-fixtures\multitrack\subtitles.srt"
+             Condition="'$(Configuration)'=='Debug' and '$(StremioBuildChannel)'=='QA'"
+             Link="QA\subtitles.srt"
+             CopyToOutputDirectory="PreserveNewest"
+             CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <!-- ActiveDebugProfile is imported by Microsoft.Common targets after project
+       evaluation. Apply the selected Visual Studio profile at target time, then
+       pass the resolved channel into the nested NativeAOT publish. Explicit
+       command-line StremioBuildChannel values always win. -->
+  <Target Name="ApplyStremioVisualStudioLaunchChannel"
+          BeforeTargets="PrepareForBuild"
+          Condition="'$(DesignTimeBuild)' != 'true' and '$(StremioBuildChannelWasExplicit)' != 'true' and ('$(ActiveDebugProfile)' == 'Stremio Desktop Development' or '$(ActiveDebugProfile)' == 'Stremio Xbox')">
+    <PropertyGroup>
+      <StremioBuildChannel>QA</StremioBuildChannel>
+      <StremioAppxManifest>scripts\qa\Package.appxmanifest</StremioAppxManifest>
+      <DefineConstants>$(DefineConstants);STREMIO_QA_CHANNEL</DefineConstants>
+      <GenerateAppxPackageOnBuild>true</GenerateAppxPackageOnBuild>
+      <AppxPackageSigningEnabled>false</AppxPackageSigningEnabled>
+      <UapAppxPackageBuildMode>SideloadOnly</UapAppxPackageBuildMode>
+      <AppxBundle>Never</AppxBundle>
+    </PropertyGroup>
+    <ItemGroup>
+      <AppxManifest Remove="@(AppxManifest)" />
+      <AppxManifest Include="$(StremioAppxManifest)" />
+      <Compile Include="Core\Playback\StremioDevelopmentPlaybackFixture.cs" />
+      <Content Include="artifacts\qa-fixtures\multitrack\multitrack.mp4"
+               Condition="'$(Configuration)'=='Debug'"
+               Link="QA\multitrack.mp4"
+               CopyToOutputDirectory="PreserveNewest"
+               CopyToPublishDirectory="PreserveNewest" />
+      <Content Include="artifacts\qa-fixtures\multitrack\mkv-smoke.mkv"
+               Condition="'$(Configuration)'=='Debug'"
+               Link="QA\mkv-smoke.mkv"
+               CopyToOutputDirectory="PreserveNewest"
+               CopyToPublishDirectory="PreserveNewest" />
+      <Content Include="artifacts\qa-fixtures\multitrack\subtitles.srt"
+               Condition="'$(Configuration)'=='Debug'"
+               Link="QA\subtitles.srt"
+               CopyToOutputDirectory="PreserveNewest"
+               CopyToPublishDirectory="PreserveNewest" />
+    </ItemGroup>
+  </Target>
+  <Target Name="ValidateStremioBuildChannel"
+          BeforeTargets="PrepareForBuild"
+          DependsOnTargets="ApplyStremioVisualStudioLaunchChannel">
+    <Error Condition="'$(StremioBuildChannel)' != 'Production' and '$(StremioBuildChannel)' != 'QA'"
+           Text="StremioBuildChannel must be either Production or QA." />
+  </Target>
+  <Target Name="ValidateStremioStorePackage" BeforeTargets="PrepareForBuild" DependsOnTargets="ValidateStremioBuildChannel">
+    <PropertyGroup>
+      <_StremioStoreBuildMode Condition="'$(UapAppxPackageBuildMode)' == 'StoreOnly' or '$(UapAppxPackageBuildMode)' == 'StoreUpload' or '$(UapAppxPackageBuildMode)' == 'StoreAndSideload' or '$(UapAppxPackageBuildMode)' == 'CI'">true</_StremioStoreBuildMode>
+    </PropertyGroup>
+    <Error Condition="'$(_StremioStoreBuildMode)' == 'true' and '$(StremioStoreAppxManifest)' == ''"
+           Text="Store upload packages need the Partner Center identity. Use scripts\build-xbox-msix.ps1 -Distribution Store -StoreIdentityPath with the product's real association." />
+    <Error Condition="'$(StremioStoreAppxManifest)' != '' and ('$(_StremioStoreBuildMode)' != 'true' or '$(StremioBuildChannel)' != 'Production' or '$(Configuration)' != 'Release')"
+           Text="StremioStoreAppxManifest is only for a Release Production Store upload build." />
+  </Target>
+  <Target Name="ApplyStremioTorrentExperimentConstant"
+          BeforeTargets="PrepareForBuild"
+          DependsOnTargets="ApplyStremioVisualStudioLaunchChannel">
+    <PropertyGroup Condition="'$(StremioBuildChannel)' == 'QA'">
+      <DefineConstants Condition="'$(StremioTorrentExperiment)' == 'InboundV1'">$(DefineConstants);STREMIO_TORRENT_EXPERIMENT_INBOUND_V1</DefineConstants>
+      <DefineConstants Condition="'$(StremioTorrentExperiment)' == 'Ipv6V1'">$(DefineConstants);STREMIO_TORRENT_EXPERIMENT_IPV6_V1</DefineConstants>
+      <DefineConstants Condition="'$(StremioTorrentExperiment)' == 'UploadGuard512V1'">$(DefineConstants);STREMIO_TORRENT_EXPERIMENT_UPLOAD_GUARD_512_V1</DefineConstants>
+      <DefineConstants Condition="'$(StremioTorrentExperiment)' == 'UploadGuard1024V1'">$(DefineConstants);STREMIO_TORRENT_EXPERIMENT_UPLOAD_GUARD_1024_V1</DefineConstants>
+      <DefineConstants Condition="'$(StremioTorrentExperiment)' == 'BufferV1'">$(DefineConstants);STREMIO_TORRENT_EXPERIMENT_BUFFER_V1</DefineConstants>
+      <DefineConstants Condition="'$(StremioTorrentExperiment)' == 'Connections120V1'">$(DefineConstants);STREMIO_TORRENT_EXPERIMENT_CONNECTIONS_120_V1</DefineConstants>
+    </PropertyGroup>
+  </Target>
+  <Target Name="ValidateStremioTorrentExperiment"
+          BeforeTargets="PrepareForBuild"
+          DependsOnTargets="ValidateStremioBuildChannel;ApplyStremioTorrentExperimentConstant">
+    <ItemGroup>
+      <_StremioAllowedTorrentExperiment Include="Control;InboundV1;Ipv6V1;UploadGuard512V1;UploadGuard1024V1;BufferV1;Connections120V1" />
+    </ItemGroup>
+    <Error Condition="'$(StremioTorrentExperiment)' != 'Control' and
+                      '$(StremioTorrentExperiment)' != 'InboundV1' and
+                      '$(StremioTorrentExperiment)' != 'Ipv6V1' and
+                      '$(StremioTorrentExperiment)' != 'UploadGuard512V1' and
+                      '$(StremioTorrentExperiment)' != 'UploadGuard1024V1' and
+                      '$(StremioTorrentExperiment)' != 'BufferV1' and
+                      '$(StremioTorrentExperiment)' != 'Connections120V1'"
+           Text="StremioTorrentExperiment must be one of: @(_StremioAllowedTorrentExperiment, ', ')." />
+    <Error Condition="'$(StremioBuildChannel)' != 'QA' and '$(StremioTorrentExperiment)' != 'Control'"
+           Text="Non-Control torrent experiments are local QA-only and cannot be compiled into Production." />
+  </Target>
+  <Target Name="RemoveStaleQaFixturesFromProductionOutputs"
+          BeforeTargets="PrepareForBuild"
+          DependsOnTargets="ValidateStremioBuildChannel"
+          Condition="'$(DesignTimeBuild)' != 'true' and '$(StremioBuildChannel)' == 'Production' and ('$(StremioBuildChannelWasExplicit)' == 'true' or ('$(ActiveDebugProfile)' != 'Stremio Desktop Development' and '$(ActiveDebugProfile)' != 'Stremio Xbox'))">
+    <ItemGroup>
+      <_StremioStaleQaFixture Include="$(TargetDir)QA\multitrack.mp4;$(TargetDir)QA\mkv-smoke.mkv;$(TargetDir)QA\subtitles.srt"
+                              Condition="'$(TargetDir)' != ''" />
+      <_StremioStaleQaFixture Include="$(LayoutDir)QA\multitrack.mp4;$(LayoutDir)QA\mkv-smoke.mkv;$(LayoutDir)QA\subtitles.srt"
+                              Condition="'$(LayoutDir)' != ''" />
+      <_StremioStaleQaFixture Include="$(PublishDir)QA\multitrack.mp4;$(PublishDir)QA\mkv-smoke.mkv;$(PublishDir)QA\subtitles.srt"
+                              Condition="'$(PublishDir)' != ''" />
+    </ItemGroup>
+    <Delete Files="@(_StremioStaleQaFixture)"
+            TreatErrorsAsWarnings="false" />
+  </Target>
+  <Target Name="BuildNativeImageTransport"
+          BeforeTargets="PrepareForBuild"
+          Condition="'$(DesignTimeBuild)' != 'true' and '$(BuildingProject)' == 'true' and '$(SkipNativeImageTransportBuild)' != 'true'">
+    <MSBuild Projects="NativeImageTransport\Stremio.NativeImage.vcxproj"
+             Targets="Build"
+             BuildInParallel="false"
+             RemoveProperties="AppxPackage;WindowsAppContainer;GenerateAppxPackageOnBuild;BaseIntermediateOutputPath;MSBuildProjectExtensionsPath"
+             Properties="Configuration=$(Configuration);Platform=x64;TrackFileAccess=false" />
+  </Target>
+  <Target Name="BuildNativeTorrent"
+          BeforeTargets="PrepareForBuild"
+          DependsOnTargets="BuildNativeImageTransport"
+          Condition="'$(DesignTimeBuild)' != 'true' and '$(BuildingProject)' == 'true' and '$(SkipNativeTorrentBuild)' != 'true'">
+    <Exec Command="pwsh -NoProfile -File &quot;$(MSBuildProjectDirectory)\scripts\build-libtorrent-native.ps1&quot; -Configuration $(Configuration)" />
+    <Error Condition="!Exists('$(LibtorrentNativeDllPath)')"
+           Text="The libtorrent native engine was not produced. BuildNativeTorrent must complete before packaging." />
+  </Target>
+  <Target Name="PrepareNativeAotVisualStudioLayout"
+          BeforeTargets="_ComputeAppxPackagePayload"
+          Condition="'$(BuildingInsideVisualStudio)' == 'true' and '$(DesignTimeBuild)' != 'true' and ('$(ActiveDebugProfile)' == 'Stremio Desktop Development' or '$(ActiveDebugProfile)' == 'Stremio Xbox')">
+    <MSBuild Projects="$(MSBuildProjectFullPath)"
+             Targets="Publish"
+             BuildInParallel="false"
+             RemoveProperties="ActiveDebugProfile;BuildingInsideVisualStudio;GenerateAppxPackageOnBuild"
+             Properties="Configuration=$(Configuration);Platform=$(Platform);RuntimeIdentifier=$(RuntimeIdentifier);StremioTorrentExperiment=$(StremioTorrentExperiment);StremioBuildChannel=$(StremioBuildChannel);PublishAot=true;GenerateAppxPackageOnBuild=false;AppxPackageSigningEnabled=false;SkipNativeImageTransportBuild=true;SkipNativeTorrentBuild=true" />
+    <PropertyGroup>
+      <_VisualStudioNativeAotExecutable>$(NativeOutputPath)$(TargetName).exe</_VisualStudioNativeAotExecutable>
+    </PropertyGroup>
+    <Error Condition="!Exists('$(_VisualStudioNativeAotExecutable)')"
+           Text="NativeAOT executable was not produced for the Visual Studio packaged launch profile." />
+    <Error Condition="'$(AppHostIntermediatePath)' == ''"
+           Text="Visual Studio packaged launch did not expose an apphost payload path." />
+    <MakeDir Directories="$(LayoutDir)" />
+    <Copy SourceFiles="$(_VisualStudioNativeAotExecutable)"
+          DestinationFiles="$(AppHostIntermediatePath)" />
+    <Copy SourceFiles="$(_VisualStudioNativeAotExecutable)"
+          DestinationFiles="$(LayoutDir)\$(TargetName).exe" />
+  </Target>
+  <Target Name="VerifySingleTorrentEngineRestore"
+          AfterTargets="ResolvePackageAssets"
+          Condition="'$(DesignTimeBuild)' != 'true' and Exists('$(ProjectAssetsFile)')">
+    <Exec Command="pwsh -NoProfile -File &quot;$(MSBuildProjectDirectory)\scripts\verify-libtorrent-package.ps1&quot; -AssetsPath &quot;$(ProjectAssetsFile)&quot;" />
+  </Target>
+</Project>

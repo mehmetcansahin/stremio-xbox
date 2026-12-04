@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Hjem</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Opdag</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Bibliotek</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Kalender</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tilføjelser</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Indstillinger</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>Væg</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>Opdag</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>Bibliotek</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>Kalender</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Tilføjelser</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Indstillinger</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Søg eller indsæt link</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Søg efter</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Fuld skærm</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>Prøv igen</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Prøv igen</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>Fortsæt med at se</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>Se alle</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>Se alle</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>Se alle</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>Populær - Film</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>Populær - Serie</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>Serie</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>Populær</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>Udvalgte</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>Serie</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>sidst set</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>mest sete</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>set</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>ikke set</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>Installeret</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Søg efter tilføjelser</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ Tilføj tilføjelsesmodul</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>Installer</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>Konfigurer</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>Generelt</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>grænseflade</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>Afspiller</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>Streaming</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>Genveje</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>App-version</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>Build-version</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>Serverversion</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>Shell-version</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>Generelt</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>grænseflade</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>Afspiller</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>Streaming</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>Genveje</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>Scan QR-koden, eller åbn linket, og log derefter ind på Stremio.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>Åbn i browseren</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Annuller</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>Brugergrænsefladesprog</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Escape-tast for at afslutte fuld skærm</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>Slør billede af usete episoder</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>Aktiver gamepad-understøttelse</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>Undertekster</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Standardsprog for undertekster</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Sekundært sprog for undertekster</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>Standardstørrelse for undertekster</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>Lyd</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>Surroundlyd</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>Kontroller</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>Piletasterne søger tid</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>Automatisk afspilning</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>Afspil næste episode automatisk</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>Indbygget Xbox-torrentmotor</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>Online</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>Cachestørrelse</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>Torrent-profil</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>Hurtig</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>Streamingdiagnosticering</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>Naviger mellem menuer</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>Gå til søgning</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>Afspil / Pause</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>Spol frem / tilbage</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>Slå undertekster til/fra</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tilbage</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  Trailer</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Marker som set</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Del</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>Streams</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>Indlæser streams...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>Fejldetaljer</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>Genrer</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>Medvirkende</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>Instruktører</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>Vis</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt Scrobbling</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>Godkend</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>Kontoindstillinger</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>Eksportér brugerdata</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>Abonner på kalender</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>Kontakt support</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>Kildekode</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>Servicevilkår</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>Privatlivspolitik</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>Anmod om sletning af konto</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>Skift adgangskode</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Vis seeraktivitet på Discord</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Ikke tilgængelig på Xbox</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>Standard lydspor</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>Episoden er markeret som set.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>Episoden er markeret som uset.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>Markeret som set.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>Markeret som uset.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>Marker som set</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>Marker som uset</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>Lokal Xbox-profil</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>Tilknyt din Stremio-konto for at synkronisere dit bibliotek og dine tilføjelser.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>Tilknyt konto</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>Godkend</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>Log ud</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>Log ud</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>Hjælp &amp; Feedback</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Indstillingerne er gemt.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>Gemt. Genstart Stremio for at anvende sproget i brugerfladen.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>Gemt. Streamingændringen træder i kraft, når Stremio er genstartet.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>Slå menu for undertekster til/fra</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>Slå lydmenu til/fra</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>Juster forsinkelsen på undertekster</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Fra</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>Ingen undertekstspor</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>Ingen lydspor</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>Farve for undertekster</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>Baggrundsfarve for undertekster</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>Konturfarve for undertekster</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>Hvid</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>Gul</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>Gennemsigtig</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>Sort</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Piletasterne søger tid, når Shift-tasten holdes nede</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>Afspil i baggrunden</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>Avanceret</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>Hardwareaccelereret afkodning</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>Sæt afspilning på pause, når den er minimeret</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>Sort</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>Hvid</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>Varighed af næste popup-video</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>Slået fra</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 sekunder</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 sekunder</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 sekunder</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 sekunder</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 sekunder</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 sekunder</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 sekunder</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 sekunder</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 sekunder</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 sekunder</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 sekunder</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 sekunder</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 sekunder</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 sekunder</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 sekunder</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 sekunder</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 sekunder</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 sekunder</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>Næste</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>Næste episode er klar.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>Se nu</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>Afvis</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>Afslut ved lukning</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Administreres af Xbox</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>Afspil i ekstern afspiller</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>Slået fra</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Nvidia GPU-videobehandling</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>Videotilstand</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>Stil ASS undertekster</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>Streamingserverens URL: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>Indbygget Xbox-motor</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>Tilføj URL</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>Genindlæs</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>Genindlæser</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>Online</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>Fejl</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>Genindlæser den indbyggede Xbox-streamingmotor...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>Den indbyggede Xbox-streamingmotor er genindlæst.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>Genindlæsning af streaming mislykkedes:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>Streaming HTTPS-slutpunkt: </value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>Slået fra</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>Transcode-profil</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>Slået fra</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>Afspil næste</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>Ukendt</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>Information leveret af</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>Opløsning</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>Afspilningshastighed</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Lydstyrke</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>Lydløs</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>Buffer</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>Naviger i historik</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>Slå fuldskærm til/fra</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>Vis genveje</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>Gamepad-guide</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>Juster lydstyrke</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>Slå lydløs til/fra</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>Juster størrelsen på undertekster</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>Juster afspilningshastigheden</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>Slå infomenu til/fra</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>Slå menu for afspilningshastighed til/fra</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>Slå statistikmenu til/fra</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>Gamepad-kontroller</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>Venstre styrepind / retningsknap: Naviger
+A: Vælg
+B: Gå tilbage
+X: Gamepad-guide
+LB / RB, LT / RT: Skift sektion
+
+Afspiller:
+X / Menu: Afspil / Pause
+Y: Videoskala
+LB / RB: Undertekster / Lyd
+Vis: Afspilningshastighed
+Højre styrepind: Spol / Lydstyrke</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Luk</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Gem</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annuller</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>Vælg en farve:</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>Vælg en farve:</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>Vælg en farve:</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>Ingen</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Marker som set</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Aktiver notifikationer</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>Sæson</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>Episode</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>Vis streams</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Mere</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>Angiv et gyldigt sæson- og episodenummer.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>Denne episode er ikke tilgængelig.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>Sæsonen er markeret som set.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>Sæsonen er markeret som uset.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>Føj den til dit bibliotek for at få besked, når den er tilgængelig.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>Notifikationer er deaktiveret.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>Notifikationer er aktiveret.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>Marker som uset</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>Marker som set</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>Deaktiver notifikationer</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>Aktiver notifikationer</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>Kopier streamlink</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>Streamlinket er kopieret til udklipsholderen.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>Kopier videodownloadlink</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>Videodownloadlinket er kopieret til udklipsholderen.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>Kopier magnetlink</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>Magnetlink blev kopieret til dit udklipsholder</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>Der er intet streamlink, der kan deles.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Synes godt om</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Elsker</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>Synes godt om</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>Fjern synes godt om</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>Elsker</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>Fjern elsker</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>Bedømmelsen er gemt.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>Din bedømmelse kunne ikke indlæses.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>Din bedømmelse kunne ikke gemmes.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>Søgehistorik</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Ryd historik</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>Direkte HTTP-stream</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>Indlæser HTTP-stream...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>Afspiller direkte HTTP-stream.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>Magnetlink</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>Indlæser torrentmetadata...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>Afspilning af magnetlink mislykkedes:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>Videoen streames, før torrentdownloaden er fuldført.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0} eksterne undertekster er klar.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>Torrentafspilningen startede ikke. Kontrollér tilgængeligheden af peers, og prøv igen.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>Afspilningen er stoppet.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>Det indsatte link kunne ikke afspilles:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>Afspilningsfejl, prøv igen</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>Katalog indlæses stadig...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>Ingen tilføjelser blev anmodet om til kataloger!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>Vælg katalog</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>Tilføjelsesindholdet er tomt.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>Indholdet kunne ikke indlæses, der opstod en fejl.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>Du er i øjeblikket offline</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>Intet katalog valgt!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>Indlæser ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>Indlæser tilføjelsesmanifest</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>Tilføjelse installeret!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>Der skete en fejl under tilføjelse af tilføjelsen</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>Tilføjelsen på denne adresse kunne ikke nås. Tjek URL'en og din forbindelse, og prøv igen.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>Denne adresse returnerede ikke et gyldigt tilføjelsesmanifest. Tjek URL'en, og prøv igen.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>Tilføjelsens adresse skal begynde med https://. Tjek URL'en, og prøv igen.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>Afinstaller denne tilføjelse</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>Fejl ved åbning af ekstern link</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>Ugyldigt link</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>Installer</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>Søg efter</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>Indlæser ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>Søgningen mislykkedes</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>Der blev ikke fundet nogen resultater</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>Henter...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>Ingen tilgængelige streams</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>Indlæser ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>Anmod om et nyt link</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>Udløber om</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>Synkroniser tilføjelser</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>Noget gik galt!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>Afspil</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>Detaljer</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>Afvis</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>Fjern</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>Der blev ikke fundet nogen afspillelige streams.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>Søgeforslag</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>Del tilføjelse</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>Tilføjelseslinket er kopieret til udklipsholderen.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>Logget ud på denne Xbox.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>Det gemte login kunne ikke fjernes fra denne Xbox. Prøv igen.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>Kontodataene på denne Xbox kunne ikke ryddes. Prøv igen.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>Fjern kontoen fra denne Xbox</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>Log ind</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>Tilmeld dig</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Adgangskode</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Bekræft adgangskode</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>Jeg accepterer servicevilkårene</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>Servicevilkår</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>Jeg accepterer privatlivspolitikken</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Privatlivspolitik</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Send mig produktnyheder fra Stremio (valgfrit)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Stremio-konto</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>Brug QR-kode</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Angiv en gyldig e-mailadresse.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Angiv din adgangskode.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>Adgangskoderne stemmer ikke overens.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>Accepter servicevilkårene og privatlivspolitikken for at oprette en konto.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>Godkendelsen mislykkedes. Tjek din forbindelse, og prøv igen.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>Kontoen er tilknyttet. Bibliotek og tilføjelser er synkroniseret.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>Kontrollerer kørselsplatformen.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>Denne build kræver Xbox eller udviklertilstand på desktop.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>Denne enhed er ikke kompatibel med det påkrævede kørselsmiljø.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>Klar.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>Der kræves mindst {0} MiB ledig diskplads til torrentcachen.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>Midlertidigt Xbox-lager kunne ikke klargøres.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>Opstartsressourcerne kunne ikke ryddes sikkert op.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>Denne torrent indeholder ikke en understøttet video.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>Timeout ved hentning af torrentmetadata. Tjek netværket og tilgængeligheden af peers.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>Torrentmetadata kunne ikke indlæses.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: Bufferer de første og sidste torrentstykker.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>Venter på torrentstykker ved afspilningspositionen.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>Bufferen er klar; afspilningen fortsætter.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>Internetforbindelsen blev afbrudt; torrentsessionen og den aktuelle buffer bevares.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>Internetforbindelsen er tilgængelig.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>Internetforbindelsen er tilbage; søgningen efter peers via tracker og DHT opdateres.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>Internetforbindelsen er tilbage; søgningen efter peers er opdateret.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>Internetforbindelsen er tilbage; søgningen efter peers kører stadig.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>Forbindelsen er tilbage, men søgningen efter torrent-peers kunne ikke opdateres.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>Forbindelsen er tilbage, men der er endnu ikke fundet brugbare torrent-peers; prøver igen.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>Torrent-peers og downloadhastighed er tilgængelige igen.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>Torrentcachens status kunne ikke læses eller stoppes sikkert.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>Torrentcachen på {0} MiB er fuld, og intet ufastgjort element kan fjernes sikkert.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>Streamingen stoppede, fordi lagergrænsen for torrentsessionen blev nået.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>Midlertidige torrentressourcer kunne ikke ryddes sikkert op.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>Appens ressourcer kunne ikke ryddes sikkert op.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>Fejl</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>Besked</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>Downloads</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>Peers</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>Bufferet:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>Downloadet</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>Cachestørrelse</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>Sessioner</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>Spol tilbage til starten</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>Spol tilbage til starten</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>Finder videooplysninger…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>Opretter forbindelse til kilder…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>Venter på videodata…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>Vender tilbage til din gemte position…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>Indlæser den valgte position…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>Downloadhastighed</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>Peers (forbundne / kendte)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>Downloadet i denne session</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>Cachetildeling / grænse</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>Verificerede data i cache</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>Peers, der sender data</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>Klare data i læsevindue</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>Buffer rapporteret af afspilleren</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>Fjernede stykker</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>Gendownloadede stykker</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>Underteksternes udseende</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>Sådan kommer dine undertekster til at se ud.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>Størrelse</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>Stil</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>Fed</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>Lille</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>Mellem</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>Stor</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>Skygge</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>Mørk</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>Kontrast</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>Lys</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>Brugerdefineret</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>Ændringer i tilføjelser er synkroniseret.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>Den lokale tilføjelse blev ændret, men synkroniseringen af kontoen mislykkedes.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>Kontoen er gendannet. Bibliotek og tilføjelser er synkroniseret.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>Din gemte session er udløbet. Tilknyt kontoen igen.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>Kontoen kunne ikke synkroniseres. Du kan prøve igen herfra.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>Tilknytningen af kontoen blev annulleret.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>Bibliotek og tilføjelser er synkroniseret.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>Synkroniseringen af kontoen mislykkedes. Prøv igen.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>Gemt lokalt; synkroniseringen af biblioteket forsøges igen senere.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>Tilknyt din Stremio-konto, før du eksporterer data.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>De eksporterede data kunne ikke åbnes.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>Brugerdata kunne ikke eksporteres. Prøv igen.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>Tilknyt din Stremio-konto, før du abonnerer på kalenderen.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>Ingen nye episoder for denne dag</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>Siden til nulstilling af adgangskoden kunne ikke åbnes.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Tilknyt din Stremio-konto, før du forbinder Trakt.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>Din Stremio-session er udløbet. Tilknyt kontoen igen.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Trakt-scrobbling blev afbrudt.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Stremio-kontoen har ikke et gyldigt bruger-id.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Trakt-godkendelsessiden kunne ikke åbnes.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>Fuldfør Trakt-godkendelsen i browseren, og vend derefter tilbage hertil.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Trakt kunne ikke opdateres. Prøv igen.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Trakt-godkendelsen er ikke fuldført endnu.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Trakt-scrobbling er forbundet.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Trakt-status kunne ikke opdateres. Vend tilbage for at prøve igen.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Stremio-kalenderabonnementet blev åbnet.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>Kalenderabonnementet kunne ikke åbnes.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>Ingen streams fundet. Installer en tilføjelse, der leverer denne titel.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>{0} streams tilgængelige</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{0} af {1} streams</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>Afspil URL/Magnetlink</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>Begynd at se en film eller serie, så vises den her.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>Synkroniser konto</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>Fejldetaljer</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>Opsummering</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>Episoder</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>Episoder</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 sekund</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 sekunder</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  til  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Tilbage</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>Mellemrum</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Skift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Indstillinger</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>Tilføjelser</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>Afinstaller</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>Konfigurer</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>Speciel</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>Sæson {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>Episode {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>Episode</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>Serie</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>Andet</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Åbn profilindstillinger</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Indholdstype</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Katalog</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Trailer</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tilføj til Bibliotek</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Vis</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Farve for undertekster</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Baggrundsfarve for undertekster</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Konturfarve for undertekster</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Slå fuldskærm til/fra</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Afspilningsposition</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Afspil eller sæt på pause</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Lydløs</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Lydstyrke</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Afspilningshastighed</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Undertekster</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Lydspor</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Videoskala</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Flere afspilningsindstillinger</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Åbn alle fejldetaljer</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tilføj til Bibliotek</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tilbage til episoder</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Streamudbyder</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence er ikke tilgængelig i Xbox-appens container.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox administrerer, hvornår appen sættes i dvale og lukkes.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Eksterne desktopafspillere er ikke tilgængelige i Xbox-appens container.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Media Foundation styrer hardwareafkodning på Xbox.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Nvidias desktopindstillinger til videobehandling er ikke tilgængelige i Xbox-appens container.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation vælger videotilstanden.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation understøtter ikke tilsidesættelse af ASS-typografier.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Den indbyggede Xbox-motor bruger ikke en URL til en ekstern streamingserver.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>Se alle: {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>Tilføj til Bibliotek</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>Fjern fra Bibliotek</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>Marker episode som set</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>Marker episode som uset</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>Kontoen er tilknyttet. Synkroniseringen mislykkedes; vælg »Synkroniser konto« for at prøve igen.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>Alle</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>Anonym bruger</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Ryd søgning</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>Udklipsholderen indeholder ikke en gyldig URL eller et gyldigt magnetlink.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>Fællesskab</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>Installeret</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>Dit bibliotek er tomt. Tilføj en film eller serie fra dens detaljeside.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>Ingen elementer i biblioteket matcher de valgte filtre.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>Log ind / Tilmeld dig</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>Afslutningen af afspilningen kunne ikke gemmes. Prøv igen.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>Afspilningsinfo</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>Beskær</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>Tilpasning</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>Stræk</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Søg efter</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>Vælg en episode for at se streams.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>Statistik</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>Slå undertekster til/fra</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>Videoskala</value>
+  </data>
+</root>

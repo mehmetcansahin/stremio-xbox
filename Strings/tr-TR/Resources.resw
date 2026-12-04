@@ -1,0 +1,788 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType><xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" /></xsd:sequence><xsd:attribute name="name" use="required" type="xsd:string" /><xsd:attribute name="type" type="xsd:string" /><xsd:attribute name="mimetype" type="xsd:string" /><xsd:attribute ref="xml:space" /></xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly"><xsd:complexType><xsd:attribute name="alias" type="xsd:string" /><xsd:attribute name="name" type="xsd:string" /></xsd:complexType></xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType><xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /><xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" /></xsd:sequence><xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" /><xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" /><xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" /><xsd:attribute ref="xml:space" /></xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader"><xsd:complexType><xsd:sequence><xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" /></xsd:sequence><xsd:attribute name="name" type="xsd:string" use="required" /></xsd:complexType></xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve"><value>Ana sayfa</value></data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve"><value>Keşfet</value></data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve"><value>Kitaplık</value></data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve"><value>Takvim</value></data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve"><value>Eklentiler</value></data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve"><value>Ayarlar</value></data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve"><value>Pano</value></data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve"><value>Keşfet</value></data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve"><value>Kitaplık</value></data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve"><value>Takvim</value></data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve"><value>Eklentiler</value></data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve"><value>Ayarlar</value></data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve"><value>Ara veya bağlantı yapıştır</value></data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve"><value>Ara</value></data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve"><value>Tam ekran</value></data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve"><value>Yeniden dene</value></data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve"><value>Resmî katalogları yeniden yükle</value></data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve"><value>İzlemeye devam et</value></data>
+  <data name="SeeAllText.Text" xml:space="preserve"><value>Tümünü Gör</value></data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve"><value>Tümünü Gör</value></data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve"><value>Tümünü Gör</value></data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve"><value>Popüler - Film</value></data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve"><value>Popüler - Dizi</value></data>
+  <data name="MovieFilterItem.Content" xml:space="preserve"><value>Film</value></data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve"><value>Dizi</value></data>
+  <data name="PopularFilterItem.Content" xml:space="preserve"><value>Popüler</value></data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve"><value>Öne Çıkan</value></data>
+  <data name="GenreFilterItem.Content" xml:space="preserve"><value>Tür</value></data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve"><value>Tümü</value></data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve"><value>Film</value></data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve"><value>Dizi</value></data>
+  <data name="LastWatchedButton.Content" xml:space="preserve"><value>Son İzlenen</value></data>
+  <data name="MostWatchedButton.Content" xml:space="preserve"><value>En Çok İzlenen</value></data>
+  <data name="WatchedButton.Content" xml:space="preserve"><value>İzlenen</value></data>
+  <data name="NotWatchedButton.Content" xml:space="preserve"><value>İzlenmeyen</value></data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve"><value>Yüklü</value></data>
+  <data name="AllAddonsButton.Content" xml:space="preserve"><value>Tümü</value></data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve"><value>Eklenti ara</value></data>
+  <data name="AddAddonButton.Content" xml:space="preserve"><value>+ Eklenti ekle</value></data>
+  <data name="InstallAddonButton.Content" xml:space="preserve"><value>Yükle</value></data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve"><value>Yapılandır</value></data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve"><value>Genel</value></data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve"><value>Arayüz</value></data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve"><value>Oynatıcı</value></data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve"><value>Akış</value></data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve"><value>Kısayollar</value></data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve"><value>Uygulama Sürümü</value></data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve"><value>Yapı Sürümü</value></data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve"><value>Sunucu Sürümü</value></data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve"><value>Kabuk Sürümü</value></data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve"><value>Genel</value></data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve"><value>Arayüz</value></data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve"><value>Oynatıcı</value></data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve"><value>Akış</value></data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve"><value>Kısayollar</value></data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve"><value>QR kodunu tarayın veya bağlantıyı açın, ardından Stremio hesabınızla oturum açın.</value></data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve"><value>Bağlantıyı aç</value></data>
+  <data name="CancelButton.Content" xml:space="preserve"><value>İptal</value></data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve"><value>Kullanıcı Arayüzü Dili</value></data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve"><value>Esc tuşuyla tam ekrandan çık</value></data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve"><value>İzlenmemiş bölümlerin resmini bulanıklaştır</value></data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve"><value>Oyun kumandası desteğini etkinleştir</value></data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve"><value>Altyazılar</value></data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve"><value>Varsayılan altyazı dili</value></data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve"><value>İkincil altyazı dili</value></data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve"><value>Varsayılan altyazı boyutu</value></data>
+  <data name="AudioHeading.Text" xml:space="preserve"><value>Ses</value></data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve"><value>Çevresel ses</value></data>
+  <data name="ControlsHeading.Text" xml:space="preserve"><value>Kontroller</value></data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve"><value>Ok tuşlarıyla atlanacak süre</value></data>
+  <data name="AutoplayHeading.Text" xml:space="preserve"><value>Otomatik Oynatma</value></data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve"><value>Sonraki bölümü otomatik oynat</value></data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve"><value>Yerel Xbox torrent motoru</value></data>
+  <data name="OnlineStatusText.Text" xml:space="preserve"><value>Çevrimiçi</value></data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve"><value>Önbellek boyutu</value></data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve"><value>Torrent profili</value></data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve"><value>Varsayılan</value></data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve"><value>Hızlı</value></data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve"><value>Akış tanılaması</value></data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve"><value>Menüler arasında gezin</value></data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve"><value>Aramaya git</value></data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve"><value>Oynat / Duraklat</value></data>
+  <data name="SeekLabel.Text" xml:space="preserve"><value>İleri / geri atla</value></data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve"><value>Altyazıları aç / kapat</value></data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve"><value>Geri</value></data>
+  <data name="TrailerButton.Content" xml:space="preserve"><value>▶  Fragman</value></data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve"><value>İzlendi olarak işaretle</value></data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve"><value>Paylaş</value></data>
+  <data name="StreamsHeading.Text" xml:space="preserve"><value>Akışlar</value></data>
+  <data name="StreamsStatusText.Text" xml:space="preserve"><value>Akışlar yükleniyor...</value></data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve"><value>Hata ayrıntıları</value></data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve"><value>TÜRLER</value></data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve"><value>OYUNCULAR</value></data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve"><value>YÖNETMENLER</value></data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve"><value>Göster</value></data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve"><value>Trakt İzleme Kaydı</value></data>
+  <data name="TraktActionButton.Content" xml:space="preserve"><value>Yetkilendir</value></data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve"><value>Hesap ayarları</value></data>
+  <data name="DataExportButton.Content" xml:space="preserve"><value>Kullanıcı verilerini dışa aktar</value></data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve"><value>Takvime abone ol</value></data>
+  <data name="ContactSupportLink.Content" xml:space="preserve"><value>Destek ekibiyle iletişime geç</value></data>
+  <data name="SourceCodeLink.Content" xml:space="preserve"><value>Kaynak kodu</value></data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve"><value>Hizmet Şartları</value></data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve"><value>Gizlilik Politikası</value></data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve"><value>Hesap silme talebi</value></data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve"><value>Parolayı değiştir</value></data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve"><value>Discord'da izleme etkinliğini göster</value></data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve"><value>Xbox'ta kullanılamaz</value></data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve"><value>Varsayılan ses parçası</value></data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve"><value>Bölüm izlendi olarak işaretlendi.</value></data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve"><value>Bölüm izlenmedi olarak işaretlendi.</value></data>
+  <data name="MarkedWatched" xml:space="preserve"><value>İzlendi olarak işaretlendi.</value></data>
+  <data name="MarkedUnwatched" xml:space="preserve"><value>İzlenmedi olarak işaretlendi.</value></data>
+  <data name="MarkWatched" xml:space="preserve"><value>İzlendi olarak işaretle</value></data>
+  <data name="MarkUnwatched" xml:space="preserve"><value>İzlenmedi olarak işaretle</value></data>
+  <data name="LocalXboxProfile" xml:space="preserve"><value>Yerel Xbox profili</value></data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve"><value>Kitaplığı ve eklentileri eşitlemek için Stremio hesabınızı bağlayın.</value></data>
+  <data name="LinkAccount" xml:space="preserve"><value>Hesabı bağla</value></data>
+  <data name="Authenticate" xml:space="preserve"><value>Yetkilendir</value></data>
+  <data name="SignOut" xml:space="preserve"><value>Oturumu kapat</value></data>
+  <data name="LogOut" xml:space="preserve"><value>Oturumu kapat</value></data>
+  <data name="HelpFeedback" xml:space="preserve"><value>Yardım ve Geri Bildirim</value></data>
+  <data name="SettingsSaved" xml:space="preserve"><value>Ayarlar kaydedildi.</value></data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve"><value>Kaydedildi. Arayüz dilini uygulamak için Stremio'yu yeniden başlatın.</value></data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve"><value>Kaydedildi. Akış değişikliği Stremio yeniden başlatıldığında uygulanır.</value></data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve"><value>Altyazı seç</value></data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve"><value>Ses parçası seç</value></data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve"><value>Altyazı gecikmesini ayarla</value></data>
+  <data name="Off" xml:space="preserve"><value>Kapalı</value></data>
+  <data name="NoSubtitleTracks" xml:space="preserve"><value>Altyazı yok</value></data>
+  <data name="NoAudioTracks" xml:space="preserve"><value>Ses parçası yok</value></data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve"><value>Altyazı rengi</value></data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve"><value>Altyazı arka plan rengi</value></data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve"><value>Altyazı dış çizgi rengi</value></data>
+  <data name="WhiteColorItem.Content" xml:space="preserve"><value>Beyaz</value></data>
+  <data name="YellowColorItem.Content" xml:space="preserve"><value>Sarı</value></data>
+  <data name="TransparentColorItem.Content" xml:space="preserve"><value>Saydam</value></data>
+  <data name="BlackColorItem.Content" xml:space="preserve"><value>Siyah</value></data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve"><value>Shift basılıyken ok tuşlarıyla atlanacak süre</value></data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve"><value>Arka planda oynat</value></data>
+  <data name="AdvancedHeading.Text" xml:space="preserve"><value>Gelişmiş</value></data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve"><value>Donanım hızlandırmalı kod çözme</value></data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve"><value>Küçültüldüğünde oynatmayı duraklat</value></data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve"><value>Siyah</value></data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve"><value>Beyaz</value></data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve"><value>Sonraki video bildirimi süresi</value></data>
+  <data name="DisabledItem.Content" xml:space="preserve"><value>Kapalı</value></data>
+  <data name="Seconds5Item.Content" xml:space="preserve"><value>5 saniye</value></data>
+  <data name="Seconds10Item.Content" xml:space="preserve"><value>10 saniye</value></data>
+  <data name="Seconds15Item.Content" xml:space="preserve"><value>15 saniye</value></data>
+  <data name="Seconds20Item.Content" xml:space="preserve"><value>20 saniye</value></data>
+  <data name="Seconds25Item.Content" xml:space="preserve"><value>25 saniye</value></data>
+  <data name="Seconds30Item.Content" xml:space="preserve"><value>30 saniye</value></data>
+  <data name="Seconds35Item.Content" xml:space="preserve"><value>35 saniye</value></data>
+  <data name="Seconds40Item.Content" xml:space="preserve"><value>40 saniye</value></data>
+  <data name="Seconds45Item.Content" xml:space="preserve"><value>45 saniye</value></data>
+  <data name="Seconds50Item.Content" xml:space="preserve"><value>50 saniye</value></data>
+  <data name="Seconds55Item.Content" xml:space="preserve"><value>55 saniye</value></data>
+  <data name="Seconds60Item.Content" xml:space="preserve"><value>60 saniye</value></data>
+  <data name="Seconds65Item.Content" xml:space="preserve"><value>65 saniye</value></data>
+  <data name="Seconds70Item.Content" xml:space="preserve"><value>70 saniye</value></data>
+  <data name="Seconds75Item.Content" xml:space="preserve"><value>75 saniye</value></data>
+  <data name="Seconds80Item.Content" xml:space="preserve"><value>80 saniye</value></data>
+  <data name="Seconds85Item.Content" xml:space="preserve"><value>85 saniye</value></data>
+  <data name="Seconds90Item.Content" xml:space="preserve"><value>90 saniye</value></data>
+  <data name="NextVideoPopupTitle" xml:space="preserve"><value>Sırada</value></data>
+  <data name="NextVideoPopupDescription" xml:space="preserve"><value>Sonraki bölüm hazır.</value></data>
+  <data name="WatchNextVideo" xml:space="preserve"><value>Şimdi izle</value></data>
+  <data name="DismissNextVideo" xml:space="preserve"><value>Kapat</value></data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve"><value>Kapatınca uygulamadan çık</value></data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve"><value>Xbox tarafından yönetilir</value></data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve"><value>Harici oynatıcıda oynat</value></data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve"><value>Kapalı</value></data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve"><value>Nvidia GPU Video İşleme</value></data>
+  <data name="VideoModeLabel.Text" xml:space="preserve"><value>Video modu</value></data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve"><value>Varsayılan</value></data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve"><value>ASS altyazılarını biçimlendir</value></data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve"><value>URL</value></data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve"><value>Yerel Xbox motoru</value></data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve"><value>Durum</value></data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve"><value>URL ekle</value></data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve"><value>Yeniden yükle</value></data>
+  <data name="StreamingStatusReloading" xml:space="preserve"><value>Yeniden yükleniyor</value></data>
+  <data name="StreamingStatusOnline" xml:space="preserve"><value>Çevrimiçi</value></data>
+  <data name="StreamingStatusError" xml:space="preserve"><value>Hata</value></data>
+  <data name="StreamingReloading" xml:space="preserve"><value>Yerel Xbox akış motoru yeniden yükleniyor...</value></data>
+  <data name="StreamingReloaded" xml:space="preserve"><value>Yerel Xbox akış motoru yeniden yüklendi.</value></data>
+  <data name="StreamingReloadFailed" xml:space="preserve"><value>Akış motoru yeniden yüklenemedi:</value></data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve"><value>Akış HTTPS uç noktası</value></data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve"><value>Kapalı</value></data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve"><value>Dönüştürme profili</value></data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve"><value>Kapalı</value></data>
+  <data name="PlayNextLabel.Text" xml:space="preserve"><value>Sonrakini oynat</value></data>
+  <data name="UnknownTitle" xml:space="preserve"><value>Bilinmeyen başlık</value></data>
+  <data name="ProvidedBy" xml:space="preserve"><value>Sağlayan:</value></data>
+  <data name="PlaybackPosition" xml:space="preserve"><value>Konum</value></data>
+  <data name="VideoResolution" xml:space="preserve"><value>Çözünürlük</value></data>
+  <data name="PlaybackSpeed" xml:space="preserve"><value>Oynatma hızı</value></data>
+  <data name="Volume" xml:space="preserve"><value>Ses</value></data>
+  <data name="Muted" xml:space="preserve"><value>Sessiz</value></data>
+  <data name="Buffer" xml:space="preserve"><value>Arabellek</value></data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve"><value>Geçmişte gezin</value></data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve"><value>Tam ekranı aç / kapat</value></data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve"><value>Kısayolları göster</value></data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve"><value>Oyun kumandası kılavuzu</value></data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve"><value>Sesi ayarla</value></data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve"><value>Sesi aç / kapat</value></data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve"><value>Altyazı boyutunu ayarla</value></data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve"><value>Oynatma hızını ayarla</value></data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve"><value>Bilgi menüsünü aç / kapat</value></data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve"><value>Oynatma hızı menüsünü aç / kapat</value></data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve"><value>İstatistik menüsünü aç / kapat</value></data>
+  <data name="GamepadGuideTitle" xml:space="preserve"><value>Oyun kumandası denetimleri</value></data>
+  <data name="GamepadGuideBody" xml:space="preserve"><value>Sol çubuk / Yön pedi: Gezin&#xA;A: Seç&#xA;B: Geri dön&#xA;X: Oyun kumandası kılavuzu&#xA;LB / RB, LT / RT: Sayfa değiştir&#xA;&#xA;Oynatıcı:&#xA;X / Menü: Oynat / Duraklat&#xA;Y: Görüntü ölçeği&#xA;LB / RB: Altyazı / Ses&#xA;Görünüm: Oynatma hızı&#xA;Sağ çubuk: İleri-geri sar / Ses düzeyi</value></data>
+  <data name="Close" xml:space="preserve"><value>Kapat</value></data>
+  <data name="Save" xml:space="preserve"><value>Kaydet</value></data>
+  <data name="Cancel" xml:space="preserve"><value>İptal</value></data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve"><value>Altyazı rengini seç</value></data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve"><value>Altyazı arka plan rengini seç</value></data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve"><value>Altyazı dış çizgi rengini seç</value></data>
+  <data name="NoneOption" xml:space="preserve"><value>Yok</value></data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve"><value>Sezonu izlendi olarak işaretle</value></data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve"><value>Bildirimleri etkinleştir</value></data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve"><value>Sezon</value></data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve"><value>Bölüm</value></data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve"><value>Akışları göster</value></data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve"><value>Daha fazla</value></data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve"><value>Geçerli bir sezon ve bölüm numarası girin.</value></data>
+  <data name="EpisodeNotFound" xml:space="preserve"><value>Bu bölüm kullanılamıyor.</value></data>
+  <data name="SeasonMarkedWatched" xml:space="preserve"><value>Sezon izlendi olarak işaretlendi.</value></data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve"><value>Sezon izlenmedi olarak işaretlendi.</value></data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve"><value>Bildirim almak için bu diziyi kitaplığınıza ekleyin.</value></data>
+  <data name="NotificationsDisabled" xml:space="preserve"><value>Bildirimler devre dışı bırakıldı.</value></data>
+  <data name="NotificationsEnabled" xml:space="preserve"><value>Bildirimler etkinleştirildi.</value></data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve"><value>Sezonu izlenmedi olarak işaretle</value></data>
+  <data name="MarkSeasonWatched" xml:space="preserve"><value>Sezonu izlendi olarak işaretle</value></data>
+  <data name="DisableNotifications" xml:space="preserve"><value>Bildirimleri devre dışı bırak</value></data>
+  <data name="EnableNotifications" xml:space="preserve"><value>Bildirimleri etkinleştir</value></data>
+  <data name="CopyStreamLink" xml:space="preserve"><value>Akış bağlantısını kopyala</value></data>
+  <data name="StreamLinkCopied" xml:space="preserve"><value>Akış bağlantısı panoya kopyalandı.</value></data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve"><value>Video indirme bağlantısını kopyala</value></data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve"><value>Video indirme bağlantısı panoya kopyalandı.</value></data>
+  <data name="CopyMagnetLink" xml:space="preserve"><value>Magnet bağlantısını kopyala</value></data>
+  <data name="MagnetLinkCopied" xml:space="preserve"><value>Magnet bağlantısı panoya kopyalandı.</value></data>
+  <data name="NoShareableStreamLink" xml:space="preserve"><value>Paylaşılabilir bağlantı yok.</value></data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve"><value>Beğen</value></data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve"><value>Sevdim</value></data>
+  <data name="Like" xml:space="preserve"><value>Beğen</value></data>
+  <data name="Unlike" xml:space="preserve"><value>Beğeniyi kaldır</value></data>
+  <data name="Love" xml:space="preserve"><value>Sevdim</value></data>
+  <data name="Unlove" xml:space="preserve"><value>Sevdim işaretini kaldır</value></data>
+  <data name="RatingSaved" xml:space="preserve"><value>Değerlendirme kaydedildi.</value></data>
+  <data name="RatingLoadFailed" xml:space="preserve"><value>Değerlendirmeniz yüklenemedi.</value></data>
+  <data name="RatingSaveFailed" xml:space="preserve"><value>Değerlendirmeniz kaydedilemedi.</value></data>
+  <data name="SearchHistoryTitle" xml:space="preserve"><value>Arama geçmişi</value></data>
+  <data name="ClearHistory" xml:space="preserve"><value>Geçmişi temizle</value></data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve"><value>Doğrudan HTTP akışı</value></data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve"><value>HTTP akışı yükleniyor...</value></data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve"><value>Doğrudan HTTP akışı oynatılıyor.</value></data>
+  <data name="MagnetLinkTitle" xml:space="preserve"><value>Magnet bağlantısı</value></data>
+  <data name="MagnetMetadataLoading" xml:space="preserve"><value>Torrent meta verisi yükleniyor...</value></data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve"><value>Magnet bağlantısı oynatılamadı:</value></data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve"><value>Torrent indirmesi tamamlanmadan video oynatılıyor.</value></data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve"><value>{0} harici altyazı hazır.</value></data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve"><value>Torrent oynatma başlamadı. Kullanılabilir eş olup olmadığını kontrol edip yeniden deneyin.</value></data>
+  <data name="PlaybackStopped" xml:space="preserve"><value>Oynatma durduruldu.</value></data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve"><value>Yapıştırılan bağlantı oynatılamadı:</value></data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve"><value>Oynatma hatası, lütfen tekrar deneyin</value></data>
+  <data name="CatalogLoadingStatus" xml:space="preserve"><value>Katalog hâlâ yükleniyor...</value></data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve"><value>Kataloglar için herhangi bir eklenti istenmedi!</value></data>
+  <data name="SelectCatalogStatus" xml:space="preserve"><value>Katalog seçin</value></data>
+  <data name="CatalogEmptyStatus" xml:space="preserve"><value>Bu eklenti boş içerik döndürdü.</value></data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve"><value>İçerik yüklenemedi, bir hata oluştu.</value></data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve"><value>Şu anda çevrimdışısınız</value></data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve"><value>Seçilen katalog yok!</value></data>
+  <data name="AddonsLoadingStatus" xml:space="preserve"><value>Yükleniyor ...</value></data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve"><value>Eklenti bildirisi yükleniyor</value></data>
+  <data name="AddonInstalledStatus" xml:space="preserve"><value>Eklenti yüklendi!</value></data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve"><value>Eklenti eklenirken hata meydana geldi</value></data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve"><value>Bu adresteki eklentiye ulaşılamadı. URL'yi ve bağlantınızı kontrol edip tekrar deneyin.</value></data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve"><value>Bu adres geçerli bir eklenti bildirisi döndürmedi. URL'yi kontrol edip tekrar deneyin.</value></data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve"><value>Eklenti adresi https:// ile başlamalıdır. URL'yi kontrol edip tekrar deneyin.</value></data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve"><value>Bu eklentiyi kaldır</value></data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve"><value>Harici bağlantı açılamadı</value></data>
+  <data name="InvalidLinkStatus" xml:space="preserve"><value>Geçersiz bağlantı</value></data>
+  <data name="InstallAction" xml:space="preserve"><value>Yükle</value></data>
+  <data name="SearchResultsLabel" xml:space="preserve"><value>Arama</value></data>
+  <data name="SearchLoadingStatus" xml:space="preserve"><value>Yükleniyor ...</value></data>
+  <data name="SearchFailedStatus" xml:space="preserve"><value>Arama başarısız oldu</value></data>
+  <data name="SearchNoResultsStatus" xml:space="preserve"><value>Sonuç bulunamadı</value></data>
+  <data name="StreamsLoadingStatus" xml:space="preserve"><value>yükleniyor...</value></data>
+  <data name="NoStreamsStatus" xml:space="preserve"><value>Akış bulunamadı</value></data>
+  <data name="AccountLoadingStatus" xml:space="preserve"><value>Yükleniyor ...</value></data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve"><value>Yeni bağlantı iste</value></data>
+  <data name="LoginExpiresInStatus" xml:space="preserve"><value>Kalan süre:</value></data>
+  <data name="SyncAddonsStatus" xml:space="preserve"><value>Eklentileri Eşitle</value></data>
+  <data name="GenericErrorStatus" xml:space="preserve"><value>Bir şeyler yanlış gitti!</value></data>
+  <data name="LibraryPlay" xml:space="preserve"><value>Oynat</value></data>
+  <data name="LibraryDetails" xml:space="preserve"><value>Ayrıntılar</value></data>
+  <data name="LibraryDismiss" xml:space="preserve"><value>Listeden kaldır</value></data>
+  <data name="LibraryRemove" xml:space="preserve"><value>Kitaplıktan kaldır</value></data>
+  <data name="NoPlayableStreams" xml:space="preserve"><value>Oynatılabilir akış bulunamadı.</value></data>
+  <data name="SearchSuggestions" xml:space="preserve"><value>Arama önerileri</value></data>
+  <data name="ShareAddonButton.Content" xml:space="preserve"><value>Eklentiyi paylaş</value></data>
+  <data name="AddonLinkCopied" xml:space="preserve"><value>Eklenti bağlantısı panoya kopyalandı.</value></data>
+  <data name="SignedOutOnXbox" xml:space="preserve"><value>Bu Xbox'taki oturum kapatıldı.</value></data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve"><value>Kayıtlı oturum açma bilgisi bu Xbox'tan kaldırılamadı. Tekrar deneyin.</value></data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve"><value>Bu Xbox'taki hesap verileri temizlenemedi. Tekrar deneyin.</value></data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve"><value>Hesabı bu Xbox'tan kaldır</value></data>
+  <data name="LogIn" xml:space="preserve"><value>Oturum aç</value></data>
+  <data name="SignUp" xml:space="preserve"><value>Kaydol</value></data>
+  <data name="Email" xml:space="preserve"><value>E-posta</value></data>
+  <data name="Password" xml:space="preserve"><value>Parola</value></data>
+  <data name="ConfirmPassword" xml:space="preserve"><value>Parolayı doğrula</value></data>
+  <data name="AcceptTerms" xml:space="preserve"><value>Hizmet Şartları'nı kabul ediyorum</value></data>
+  <data name="TermsOfService" xml:space="preserve"><value>Hizmet Şartları</value></data>
+  <data name="AcceptPrivacy" xml:space="preserve"><value>Gizlilik Politikası'nı kabul ediyorum</value></data>
+  <data name="PrivacyPolicy" xml:space="preserve"><value>Gizlilik Politikası</value></data>
+  <data name="MarketingConsent" xml:space="preserve"><value>Stremio ürün haberlerini almak istiyorum (isteğe bağlı)</value></data>
+  <data name="AccountAuthentication" xml:space="preserve"><value>Stremio hesabı</value></data>
+  <data name="UseQrCode" xml:space="preserve"><value>QR kod kullan</value></data>
+  <data name="InvalidEmail" xml:space="preserve"><value>Geçerli bir e-posta adresi girin.</value></data>
+  <data name="InvalidPassword" xml:space="preserve"><value>Parolanızı girin.</value></data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve"><value>Parolalar eşleşmiyor.</value></data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve"><value>Hesap oluşturmak için Hizmet Şartları'nı ve Gizlilik Politikası'nı kabul edin.</value></data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve"><value>Kimlik doğrulama başarısız. Bağlantınızı kontrol edip tekrar deneyin.</value></data>
+  <data name="AccountAuthenticated" xml:space="preserve"><value>Hesap bağlandı. Kitaplık ve eklentiler eşitlendi.</value></data>
+  <data name="PlatformCheckingStatus" xml:space="preserve"><value>Çalışma platformu denetleniyor.</value></data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve"><value>Bu derleme Xbox veya Masaüstü Geliştirme modunu gerektirir.</value></data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve"><value>Bu cihaz gerekli çalışma zamanıyla uyumlu değil.</value></data>
+  <data name="PlatformReadyStatus" xml:space="preserve"><value>Hazır.</value></data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve"><value>Torrent önbelleği için en az {0} MiB boş disk alanı gerekir.</value></data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve"><value>Geçici Xbox depolaması hazırlanamadı.</value></data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve"><value>Başlangıç kaynakları güvenli biçimde temizlenemedi.</value></data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve"><value>Bu torrent desteklenen bir video içermiyor.</value></data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve"><value>Torrent meta verisi zaman aşımına uğradı. Ağ bağlantısını ve kullanılabilir eş olup olmadığını denetleyin.</value></data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve"><value>Torrent meta verisi yüklenemedi.</value></data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve"><value>{0}{1}: İlk ve son torrent parçaları arabelleğe alınıyor.</value></data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve"><value>Oynatma konumundaki torrent parçaları bekleniyor.</value></data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve"><value>Arabellek hazır; oynatma sürüyor.</value></data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve"><value>İnternet bağlantısı kesildi; torrent oturumu ve mevcut arabellek korunuyor.</value></data>
+  <data name="NetworkAvailableStatus" xml:space="preserve"><value>İnternet bağlantısı kullanılabilir.</value></data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve"><value>İnternet bağlantısı geri geldi; tracker ve DHT eş araması yenileniyor.</value></data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve"><value>İnternet bağlantısı geri geldi; eş araması yenilendi.</value></data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve"><value>İnternet bağlantısı geri geldi; eş araması sürüyor.</value></data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve"><value>Bağlantı geri geldi ancak torrent eş araması yenilenemedi.</value></data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve"><value>Bağlantı geri geldi ancak henüz kullanılabilir torrent eşi bulunamadı; yeniden deneniyor.</value></data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve"><value>Torrent eşleri ve indirme hızı yeniden kullanılabilir.</value></data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve"><value>Torrent önbellek durumu okunamadı veya güvenli biçimde durdurulamadı.</value></data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve"><value>{0} MiB torrent önbelleği dolu ve güvenle çıkarılabilecek sabitlenmemiş öğe yok.</value></data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve"><value>Torrent oturumu depolama sınırına ulaştığı için akış durduruldu.</value></data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve"><value>Geçici torrent kaynakları güvenli biçimde temizlenemedi.</value></data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve"><value>Uygulama kaynakları güvenli biçimde temizlenemedi.</value></data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve"><value>Hata</value></data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve"><value>Durum</value></data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve"><value>Mesaj</value></data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve"><value>İndirmeler</value></data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve"><value>Eşler</value></data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve"><value>Arabelleğe alınan</value></data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve"><value>İndirilen</value></data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve"><value>Önbellek boyutu</value></data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve"><value>Oturumlar</value></data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>En Başa Al</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>En Başa Al</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>Video bilgileri alınıyor…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>Kaynaklara bağlanılıyor…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>Video verisi bekleniyor…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>Kaldığınız konuma dönülüyor…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>Seçilen konum yükleniyor…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>İndirme hızı</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>Eşler (bağlı / bilinen)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>Oturumda indirilen</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>Ayrılmış önbellek / sınır</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>Önbellekte doğrulanmış veri</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>Veri gönderen eşler</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>Okuma penceresindeki hazır veri</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>Oynatıcının bildirdiği arabellek</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>Önbellekten çıkarılan parçalar</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>Yeniden indirilen parçalar</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>Altyazı görünümü</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>Altyazılarınız böyle görünecek.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>Boyut</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>Stil</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>Kalın</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>Küçük</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>Orta</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>Büyük</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>Gölgeli</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>Koyu</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>Kontrast</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>Özel</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>Eklenti değişiklikleri eşitlendi.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>Yerel eklenti değişti ancak hesap eşitlemesi başarısız oldu.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>Hesap geri yüklendi. Kitaplık ve eklentiler eşitlendi.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>Kayıtlı oturumunuzun süresi doldu. Hesabı yeniden bağlayın.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>Hesap eşitlenemedi. Buradan yeniden deneyebilirsiniz.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>Hesap bağlama iptal edildi.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>Kitaplık ve eklentiler eşitlendi.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>Hesap eşitlemesi başarısız oldu. Tekrar deneyin.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>Yerel olarak kaydedildi; kitaplık eşitlemesi daha sonra yeniden denenecek.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>Verileri dışa aktarmadan önce Stremio hesabınızı bağlayın.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>Dışa aktarılan veriler açılamadı.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>Kullanıcı verileri dışa aktarılamadı. Tekrar deneyin.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>Takvime abone olmadan önce Stremio hesabınızı bağlayın.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>Bu gün için yeni bölümler yok</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>Parola sıfırlama sayfası açılamadı.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Trakt'ı bağlamadan önce Stremio hesabınızı bağlayın.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>Stremio oturumunuzun süresi doldu. Hesabı yeniden bağlayın.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Trakt izleme kaydının bağlantısı kesildi.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Stremio hesabında geçerli bir kullanıcı kimliği yok.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Trakt kimlik doğrulama sayfası açılamadı.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>Trakt kimlik doğrulamasını tarayıcıda tamamlayın, ardından buraya dönün.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Trakt güncellenemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Trakt kimlik doğrulaması henüz tamamlanmadı.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Trakt izleme kaydı bağlandı.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Trakt durumu yenilenemedi. Yeniden denemek için geri dönün.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Stremio takvim aboneliği açıldı.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>Takvim aboneliği açılamadı.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>Akış bulunamadı. Bu içeriği sağlayan bir eklenti yükleyin.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>{0} akış kullanılabilir</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{0} / {1} akış</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>URL/Magnet bağlantısını oynat</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>Bir film veya dizi izlemeye başlayın, burada görünecek.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>Hesabı eşitle</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>Hata ayrıntıları</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>ÖZET</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>Bölümler</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>Bölümler</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 saniye</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 saniye</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  –  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>Boşluk</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>Eklentiler</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>Kaldır</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>Yapılandır</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>Özel bölümler</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>Sezon {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>Bölüm {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>Bölüm</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>Dizi</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>TV kanalı</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>Diğer</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Profil ayarlarını aç</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>İçerik türü</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Katalog</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Fragman</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Kitaplığa ekle</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Göster</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Altyazı rengi</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Altyazı arka plan rengi</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Altyazı dış çizgi rengi</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tam ekranı aç / kapat</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Oynatma konumu</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Oynat veya duraklat</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Sesi kapat</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Ses düzeyi</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Oynatma hızı</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Altyazılar</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Ses parçaları</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Görüntü ölçeği</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Diğer oynatma seçenekleri</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tüm hata ayrıntılarını aç</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Kitaplığa ekle</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Bölümlere dön</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Akış sağlayıcısı</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence, Xbox uygulama kapsayıcısında kullanılamaz.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Uygulamanın askıya alınmasını ve sonlandırılmasını Xbox yönetir.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Harici masaüstü oynatıcıları Xbox uygulama kapsayıcısında kullanılamaz.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox'ta donanımla kod çözmeyi Media Foundation yönetir.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Nvidia masaüstü işleme denetimleri Xbox uygulama kapsayıcısında sunulmaz.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Video modunu Xbox Media Foundation seçer.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation, ASS stil geçersiz kılmalarını desteklemez.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Yerel Xbox motoru harici bir akış sunucusu URL'si kullanmaz.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>Tümünü gör: {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>Kitaplığa ekle</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>Kitaplıktan kaldır</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>Bölümü izlendi olarak işaretle</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>Bölümü izlenmedi olarak işaretle</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>Hesap bağlandı. Eşitleme başarısız oldu; yeniden denemek için Hesabı eşitle'yi seçin.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tümü</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>Tümü</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>İsimsiz kullanıcı</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Aramayı temizle</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>Panoda geçerli bir URL veya magnet bağlantısı yok.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>Topluluk</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>Yüklü</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>Kitaplığınız boş. Bir filmi veya diziyi ayrıntılar sayfasından ekleyin.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>Seçili filtrelerle eşleşen kitaplık öğesi yok.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>Oturum aç / Kaydol</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>Oynatmanın tamamlandığı kaydedilemedi. Tekrar deneyin.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>Oynatma bilgisi</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>Kırp</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>Sığdır</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>Uzat</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Ara</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>Akışları görmek için bir bölüm seçin.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>İstatistikler</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>Altyazıları aç / kapat</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>Görüntü ölçeği</value>
+  </data>
+</root>

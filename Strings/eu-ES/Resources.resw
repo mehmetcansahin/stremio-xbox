@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Hasiera</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Ezagutu</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Liburutegia</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Egutegia</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Gehigarriak</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Ezarpenak</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>Arbela</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>Ezagutu</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>Liburutegia</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>Egutegia</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Gehigarriak</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Ezarpenak</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Bilatu edo itsatsi esteka</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>bilatu</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pantaila osoa</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>Saiatu berriro</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Saiatu berriro</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>Jarraitu ikusten</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>Dena ikusi</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>Dena ikusi</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>Dena ikusi</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>Herrikoia - Filma</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>Herrikoia - Telesaila</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>Filma</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>Telesaila</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>Ezagunak</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>Nabarmendua</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>Generoa</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>Guztiak</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>Filma</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>Telesaila</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>Azkenik ikusitakoaren arabera</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>Zenbat aldiz ikusitaren arabera</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>ikusita</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>ikusi gabe</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>Instalatuta</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>Guztiak</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Bilatu gehigarriak</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ Gehitu gehigarria</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>Instalatu</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>Konfiguratu</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>Orokorra</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>interfazea</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>Erreproduktorea</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>Streaminga</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>Laburbideak</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>Aplikazioaren bertsioa</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>Konpilazioaren bertsioa</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>Zerbitzariaren bertsioa</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>Shellaren bertsioa</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>Orokorra</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>interfazea</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>Erreproduktorea</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>Streaminga</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>Laburbideak</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>Eskaneatu QR kodea edo ireki esteka, eta hasi saioa Stremion.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>Nabegadorean ireki</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Utzi</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>UI hizkuntza</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Esc teklarekin irten pantaila osotik</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>Lausotu ikusi gabeko atalen irudiak</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>Gaitu gamepad laguntza</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>Azpitituluak</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Azpitituluen hizkuntza lehenetsia</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Azpitituluen bigarren hizkuntza</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>Azpitituluen tamaina lehenetsia</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>Audioa</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>Soinu inguratzailea</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>Kontrolak</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>Geziek denbora bilatzen dute</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>Erreprodukzio automatikoa</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>Erreproduzitu automatikoki hurrengo atala</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>Xbox torrent motor natiboa</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>Linean</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>Cache tamaina</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>Torrent profila</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>Lehenetsia</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>Azkarra</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>Streaming diagnostikoa</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>Menuen Artean Nabigatu</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>Bilaketara Joan</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>Erreproduzitu / Pausatu</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>Aurrera / atzera egin</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>Erakutsi/ezkutatu azpitituluak</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Atzera</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  Trailerra</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Markatu ikusitako moduan</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Partekatu</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>Stream-ak</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>Stream-ak kargatzen...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>Errorearen xehetasunak</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>Generoak</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>Aktoreak</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>Zuzendariak</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>Erakutsi</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt Scrobbling</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>Autentifikatu</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>Kontuaren ezarpenak</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>Esportatu erabiltzaileen datuak</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>Egutegira harpidetu</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>Jarri harremanetan laguntza zerbitzuarekin</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>Iturburu-kodea</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>Zerbitzu-baldintzak</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>Pribatutasun-politika</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>Kontua ezabatzeko eskatu</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>Pasahitza aldatu</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Erakutsi ikustaldiaren jarduera Discorden</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Ez dago erabilgarri Xboxen</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>Audio pista lehenetsia</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>Atala ikusitako moduan markatu da.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>Atala ikusi gabeko moduan markatu da.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>Ikusitako moduan markatu da.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>Ikusi gabeko moduan markatu da.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>Markatu ikusitako moduan</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>Markatu ikusi gabeko moduan</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>Xbox profil lokala</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>Lotu zure Stremio kontua liburutegia eta gehigarriak sinkronizatzeko.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>Lotu kontua</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>Autentifikatu</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>Saioa amaitu</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>Saioa amaitu</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>Laguntza eta oharrak</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Ezarpenak gorde dira.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>Gorde da. Berrabiarazi Stremio interfazearen hizkuntza aplikatzeko.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>Gorde da. Streaming aldaketa Stremio berrabiarazi ondoren aplikatuko da.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>Azpitituluen menua aldatu</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>Audioaren menua aldatu</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>Doitu azpitituluen atzerapena</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Desaktibatuta</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>Ez dago azpititulu pistarik</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>Ez dago audio pistarik</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>Azpitituluen kolorea</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>Azpitituluen atzeko kolorea</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>Azpitituluen ertzaren kolorea</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>Zuria</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>Horia</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>Gardena</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>Beltza</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Gezien teklek Shift tekla sakatuta dagoenean denbora bilatzen dute</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>Erreproduzitu atzeko planoan</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>Aurreratua</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>Hardwarea azeleratutako deskodetzea</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>Pausatu erreprodukzioa minimizatutakoan</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>Beltza</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>Zuria</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>Hurrengo bideoaren laster-leihoaren iraupena</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>Desgaituta</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 segundu</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 segundu</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 segundu</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 segundu</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 segundu</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 segundu</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 segundu</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 segundu</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 segundu</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 segundu</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 segundu</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 segundu</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 segundu</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 segundu</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 segundu</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 segundu</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 segundu</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 segundu</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>Hurrengoa</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>Hurrengo atala prest dago.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>Orain ikusi</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>Baztertu</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>Irten ixtean</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Xboxek kudeatzen du</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>Erreproduzitu kanpoko erreproduzitzailean</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>Desgaituta</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Nvidia GPU bideo-prozesamendua</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>Bideo modua</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>Lehenetsia</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>Eman estiloa ASS azpitituluei</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>Streaming zerbitzariaren URLa:</value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>Xbox motor natiboa</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>Egoera</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>URLa gehitu</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>Eguneratu</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>Birkargatzen</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>Linean</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>Errorea</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>Xbox streaming motor natiboa birkargatzen...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>Xbox streaming motor natiboa birkargatu da.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>Streaminga birkargatzeak huts egin du:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>Streaming HTTPS amaiera-puntua:</value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>Desgaituta</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>Transkodetze-profila</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>Desgaituta</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>Erreproduzitu hurrengoa</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>Ezezaguna</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>Hornitzailea:</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>Posizioa</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>Bereizmena</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>Erreprodukzio abiadura</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Bolumena</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>Mutututa</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>Bufferra</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>Nabigatu historian</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>Pantaila osora aldatu</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>Erakutsi laburbideak</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>Gamepadaren gida</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>Doitu bolumena</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>Aktibatu/desaktibatu soinua</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>Doitu azpitituluen tamaina</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>Doitu erreprodukzio-abiadura</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>informazioaren menua aldatu</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>Erreprodukzio abiadura aldatu</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>Erakutsi/ezkutatu estatistiken menua</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>Gamepadaren kontrolak</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>Ezkerreko palanka / Norabide-gurutzea: Nabigatu
+A: Hautatu
+B: Atzera
+X: Gamepadaren gida
+LB / RB, LT / RT: Aldatu sekzioa
+
+Erreproduktorea:
+X / Menua: Erreproduzitu / Pausatu
+Y: Bideoaren eskala
+LB / RB: Azpitituluak / Audioa
+Ikuspegia: Erreprodukzio abiadura
+Eskuineko palanka: Aurrera-atzera / Bolumena</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Itxi</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Gorde</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Utzi</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>Hautatu azpitituluen kolorea</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>Hautatu azpitituluen atzeko kolorea</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>Hautatu azpitituluen ertzaren kolorea</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>Bat ere ez</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Markatu ikusitako moduan</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Gaitu jakinarazpenak</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>Denboraldia</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>Atala</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>Erakutsi stream-ak</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Gehiago</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>Idatzi baliozko denboraldi- eta atal-zenbaki bat.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>Atal hau ez dago erabilgarri.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>Denboraldia ikusitako moduan markatu da.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>Denboraldia ikusi gabeko moduan markatu da.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>Gehitu liburutegian erabilgarri dagoenean jakinarazpenak jasotzeko.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>Jakinarazpenak desgaitu dira.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>Jakinarazpenak gaitu dira.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>Markatu denboraldia ikusi gabeko moduan</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>Markatu ikusitako moduan</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>Desgaitu jakinarazpenak</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>Gaitu jakinarazpenak</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>Kopiatu stream-aren esteka</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>Stream-aren esteka arbelean kopiatu da.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>Kopiatu bideoaren deskarga-esteka</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>Bideoaren deskarga-esteka arbelean kopiatu da.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>Kopiatu magnet esteka</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>Magnet esteka arbelean kopiatu da.</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>Ez dago parteka daitekeen stream estekarik.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Gustatzen zait</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Maite dut</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>Gustatzen zait</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>Jada ez zait gustatzen</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>Maite dut</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>Jada ez dut maite</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>Balorazioa gorde da.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>Ezin izan da zure balorazioa kargatu.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>Ezin izan da zure balorazioa gorde.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>Bilaketa-historia</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Garbitu historia</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>HTTP stream zuzena</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>HTTP stream-a kargatzen...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>HTTP stream zuzena erreproduzitzen.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>Magnet esteka</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>Torrentaren metadatuak kargatzen...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>Magnet erreprodukzioak huts egin du:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>Torrentaren deskarga amaitu aurretik ari da bideoa erreproduzitzen.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0} kanpoko azpititulu prest daude.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>Torrentaren erreprodukzioa ez da hasi. Egiaztatu pareen erabilgarritasuna eta saiatu berriro.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>Erreprodukzioa gelditu da.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>Ezin izan da itsatsitako esteka erreproduzitu:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>Erreprodukzioaren errorea. Saiatu berriro</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>Katalogoa kargatzen ari da oraindik...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>Ez da gehigarririk eskatu katalogoetarako!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>Katalogoa aukeratu</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>Gehigarri honek eduki hutsa itzuli du.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>Edukia ez da kargatu, errorea gertatu da.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>Une honetan lineaz kanpo zaude</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>Ez da katalogorik hautatu!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>Kargatzen ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>Gehigarriaren manifestua kargatzen</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>Gehigarria instalatuta!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>Errore bat gertatu da gehigarria gehitzean</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>Ezin izan da helbide honetako gehigarrira iritsi. Egiaztatu URLa eta konexioa, eta saiatu berriro.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>Helbide honek ez du gehigarri-manifestu baliodunik itzuli. Egiaztatu URLa eta saiatu berriro.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>Gehigarriaren helbideak https:// aurrizkiarekin hasi behar du. Egiaztatu URLa eta saiatu berriro.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>Desinstalatu gehigarri hau</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>Ezin izan da kanpoko esteka ireki</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>Esteka baliogabea</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>Instalatu</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>bilatu</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>Kargatzen ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>Bilaketak huts egin du</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>Ez da emaitzarik aurkitu</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>kargatzen...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>Ez da stream-ik aurkitu</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>Kargatzen ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>Eskatu esteka berri bat</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>Iraungitzeko denbora</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>Sinkronizatu gehigarriak</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>Zerbait gaizki joan da!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>Erreproduzitu</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>Xehetasunak</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>Baztertu</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>Ezabatu</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>Ez da erreproduzi daitekeen stream-ik aurkitu.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>Bilaketa-iradokizunak</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>Partekatu gehigarria</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>Gehigarriaren esteka arbelean kopiatu da.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>Saioa amaitu da Xbox honetan.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>Ezin izan da gordetako saio-hasiera Xbox honetatik kendu. Saiatu berriro.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>Ezin izan dira Xbox honetako kontuaren datuak garbitu. Saiatu berriro.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>Kendu kontua Xbox honetatik</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>Saioa hasi</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>Izena eman</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Posta elektronikoa</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Pasahitza</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Pasahitza baieztatu</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>Zerbitzu-baldintzak onartzen ditut</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>Zerbitzu-baldintzak</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>Pribatutasun-politika onartzen dut</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Pribatutasun-politika</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Bidali Stremioren produktu-berriak (aukerakoa)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Stremio kontua</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>Erabili QR kodea</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Idatzi baliozko helbide elektroniko bat.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Idatzi pasahitza.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>Pasahitzak ez datoz bat.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>Onartu Zerbitzu-baldintzak eta Pribatutasun-politika kontua sortzeko.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>Autentifikazioak huts egin du. Egiaztatu konexioa eta saiatu berriro.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>Kontua konektatuta. Liburutegia eta gehigarriak sinkronizatuta daude.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>Exekuzio-plataforma egiaztatzen.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>Konpilazio honek Xbox edo mahaigaineko garapen modua behar du.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>Gailu hau ez da bateragarria behar den exekuzio-ingurunearekin.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>Prest.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>Gutxienez {0} MiB libre behar dira diskoan torrentaren cacherako.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>Ezin izan da Xboxen aldi baterako biltegia prestatu.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>Ezin izan dira abioko baliabideak modu seguruan garbitu.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>Torrent honek ez du bideo bateragarririk.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>Torrentaren metadatuen denbora-muga gainditu da. Egiaztatu sarea eta pareen erabilgarritasuna.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>Ezin izan dira torrentaren metadatuak kargatu.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: torrentaren lehen eta azken zatiak bufferrean kargatzen.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>Erreprodukzio-posizioko torrent zatien zain.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>Bufferra prest dago; erreprodukzioak jarraitzen du.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>Interneteko konexioa galdu da; torrent saioa eta uneko bufferra gordetzen ari dira.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>Interneteko konexioa erabilgarri dago.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>Interneteko konexioa itzuli da; tracker eta DHT bidezko pareen bilaketa freskatzen ari da.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>Interneteko konexioa itzuli da; pareen bilaketa freskatu da.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>Interneteko konexioa itzuli da; pareen bilaketak martxan jarraitzen du.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>Konexioa itzuli da, baina ezin izan da torrentaren pareen bilaketa freskatu.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>Konexioa itzuli da, baina oraindik ez da torrent pare erabilgarririk aurkitu; berriro saiatzen.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>Torrentaren pareak eta deskarga-abiadura berriro erabilgarri daude.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>Ezin izan da torrent cachearen egoera irakurri edo modu seguruan gelditu.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>{0} MiB-eko torrent cachea beteta dago, eta ezin da finkatu gabeko elementurik modu seguruan kanporatu.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>Streaminga gelditu egin da, torrent saioaren biltegiratze-mugara iritsi delako.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>Ezin izan dira torrentaren aldi baterako baliabideak modu seguruan garbitu.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>Ezin izan dira aplikazioaren baliabideak modu seguruan garbitu.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>Errorea</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>Egoera</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>Mezua</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>Deskargak</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>Pareak</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>Bufferrean:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>Deskargatuta</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>Cache tamaina</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>Saioak</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>Itzuli hasierara</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>Itzuli hasierara</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>Bideoaren informazioa bilatzen…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>Iturrietara konektatzen…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>Bideo-datuen zain…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>Gordetako posiziora itzultzen…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>Hautatutako posizioa kargatzen…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>Deskarga-abiadura</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>Pareak (konektatuta / ezagunak)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>Saio honetan deskargatua</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>Esleitutako cachea / muga</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>Cachean egiaztatutako datuak</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>Datuak bidaltzen ari diren pareak</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>Irakurketa-leihoko datu prestak</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>Erreproduzitzaileak jakinarazitako bufferra</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>Kanporatutako zatiak</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>Berriro deskargatutako zatiak</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>Azpitituluen itxura</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>Zure azpitituluek itxura hau izango dute.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>Tamaina</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>Estiloa</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>Lodia</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>Txikia</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>Ertaina</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>Handia</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>Itzala</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>Iluna</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>Kontrastea</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>Argia</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>Pertsonalizatua</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>Gehigarrien aldaketak sinkronizatu dira.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>Gehigarri lokala aldatu da, baina kontuaren sinkronizazioak huts egin du.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>Kontua leheneratu da. Liburutegia eta gehigarriak sinkronizatuta daude.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>Gordetako saioa iraungi egin da. Lotu berriro kontua.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>Ezin izan da kontua sinkronizatu. Hemendik saia zaitezke berriro.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>Kontua lotzea bertan behera utzi da.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>Liburutegia eta gehigarriak sinkronizatu dira.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>Kontuaren sinkronizazioak huts egin du. Saiatu berriro.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>Lokalean gorde da; geroago saiatuko da berriro liburutegia sinkronizatzen.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>Lotu zure Stremio kontua datuak esportatu aurretik.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>Ezin izan dira esportatutako datuak ireki.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>Ezin izan dira erabiltzailearen datuak esportatu. Saiatu berriro.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>Lotu zure Stremio kontua egutegira harpidetu aurretik.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>Ez dago atal berririk egun honetarako</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>Ezin izan da pasahitza berrezartzeko orria ireki.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Lotu zure Stremio kontua Trakt konektatu aurretik.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>Zure Stremio saioa iraungi egin da. Lotu berriro kontua.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Trakt scrobblinga deskonektatu da.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Stremio kontuak ez du baliozko erabiltzaile-identifikatzailerik.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Ezin izan da Trakt autentifikazio-orria ireki.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>Osatu Trakt autentifikazioa nabigatzailean, eta itzuli hona.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Ezin izan da Trakt eguneratu. Saiatu berriro.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Trakt autentifikazioa ez da oraindik osatu.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Trakt scrobblinga konektatuta dago.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Ezin izan da Trakt-en egoera freskatu. Itzuli hona berriro saiatzeko.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Stremio egutegiaren harpidetza ireki da.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>Ezin izan da egutegiaren harpidetza ireki.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>Ez da stream-ik aurkitu. Instalatu titulu hau eskaintzen duen gehigarri bat.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>{0} stream erabilgarri</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{1} stream-etatik {0}</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>Erreproduzitu URL/Magnet esteka</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>Hasi film edo telesail bat ikusten, eta hemen agertuko da.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>Sinkronizatu kontua</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>Errorearen xehetasunak</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>Laburpena</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>Atalak</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>Atalak</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 segundu</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 segundu</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  –  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>Zuriunea</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Ezarpenak</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>Gehigarriak</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>Desinstalatu</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>Konfiguratu</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>Berezia</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>{0}. denboraldia</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>{0}. atala</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>Atala</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>Filma</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>Telesaila</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>Kanala</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>Telebista katea</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>Beste batzuk</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Ireki profilaren ezarpenak</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Eduki mota</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Katalogoa</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Trailerra</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Gehitu liburutegian</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Erakutsi</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Azpitituluen kolorea</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Azpitituluen atzeko kolorea</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Azpitituluen ertzaren kolorea</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pantaila osora aldatu</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Erreprodukzioaren posizioa</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Erreproduzitu edo pausatu</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Mututu</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Bolumena</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Erreprodukzio abiadura</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Azpitituluak</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Audio Pistak</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Bideoaren eskala</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Erreprodukzio-aukera gehiago</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Ireki errorearen xehetasun guztiak</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Gehitu liburutegian</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Itzuli ataletara</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Stream-en hornitzailea</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence ez dago erabilgarri Xbox aplikazioaren edukiontzian.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xboxek kudeatzen ditu aplikazioaren etetea eta amaitzea.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Mahaigaineko kanpoko erreproduzitzaileak ez daude erabilgarri Xbox aplikazioaren edukiontzian.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Media Foundation-ek kudeatzen du hardware bidezko deskodetzea Xboxen.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Nvidiaren mahaigaineko prozesamendu-kontrolak ez daude erabilgarri Xbox aplikazioaren edukiontzian.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation-ek hautatzen du bideo modua.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation-ek ez du ASS estiloak gainidazteko aukerarik ematen.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox motor natiboak ez du kanpoko streaming-zerbitzari baten URLrik erabiltzen.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>Dena ikusi: {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>Gehitu liburutegian</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>Kendu liburutegitik</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>Markatu atala ikusitako moduan</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>Markatu atala ikusi gabeko moduan</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>Kontua konektatuta. Sinkronizazioak huts egin du; berriro saiatzeko, hautatu «Sinkronizatu kontua».</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Denak</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>Guztiak</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>Erabiltzaile anonimoa</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Garbitu bilaketa</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>Arbelean ez dago baliozko URL edo magnet estekarik.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>Komunitatea</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>Instalatuta</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>Zure liburutegia hutsik dago. Gehitu film edo telesail bat haren xehetasunen orritik.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>Liburutegian ez dago hautatutako iragazkiekin bat datorren elementurik.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>Saioa hasi / Izena eman</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>Ezin izan da erreprodukzioaren amaiera gorde. Saiatu berriro.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>Erreprodukzioaren informazioa</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>Moztu</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>Egokitu</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>Luzatu</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>bilatu</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>Hautatu atal bat stream-ak ikusteko.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>Estatistikak</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>Erakutsi/ezkutatu azpitituluak</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>Bideoaren eskala</value>
+  </data>
+</root>

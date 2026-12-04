@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>صفحه اصلی</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>کاوش</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>کتابخانه</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>تقویم</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>افزونه ها</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>تنظیمات</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>تابلو</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>کاوش</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>کتابخانه</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>تقویم</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>افزونه ها</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>تنظیمات</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>جستجو یا جایگذاری پیوند</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>جستجو</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>تمام صفحه</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>امتحان دوباره</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>امتحان دوباره</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>ادامه تماشا</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>مشاهده همه</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>مشاهده همه</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>مشاهده همه</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>محبوب - فیلم</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>محبوب - سریال</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>فیلم</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>سریال</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>محبوب</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>برجسته</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>ژانر</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>همه</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>فیلم</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>سریال</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>آخرین تماشا</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>بیشترین تماشا شده</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>تماشا شده</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>تماشا نشده</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>نصب شده است</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>همه</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>جست‌وجو افزونه ها</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ افزودن افزونه</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>نصب</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>پیکربندی</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>عمومی</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>رابط</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>پخش کننده</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>استریم کردن</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>میانبرها</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>نسخه برنامه</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>نسخه ساخت</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>نسخه سرور</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>نسخه شِل</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>عمومی</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>رابط</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>پخش کننده</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>استریم کردن</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>میانبرها</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>کد QR را اسکن کنید یا لینک را باز کنید، سپس وارد Stremio شوید.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>باز کردن در مرورگر</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>لغو</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>زبان رابط کاربری</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>خروج از تمام صفحه با کلید Escape</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>تار کردن تصویر قسمت‌های دیده نشده</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>فعالسازی پشتیبانی از گیم پد</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>زیرنویس</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>زبان پیش‌فرض زیرنویس</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>زبان زیرنویس ثانویه</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>اندازه پیش‌فرض زیرنویس</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>صوتی</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>صدای فراگیر</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>کنترل ها</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>زمان جابجایی کلیدهای جهت دار</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>پخش خودکار</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>پخش خودکار قسمت بعدی</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>موتور تورنت داخلی Xbox</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>آنلاین</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>اندازه کش</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>پروفایل تورنت</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>پیش فرض</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>سریع</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>عیب‌یابی استریم</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>حرکت بین منوها</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>رفتن به جستجو</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>پخش / توقف</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>جلو / عقب بردن</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>تغییر زیرنویس</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>برگشت</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  تریلر</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>علامت گذاری به عنوان تماشا شده</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>اشتراک گذاری</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>استریم‌ها</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>در حال بارگذاری استریم‌ها...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>جزئیات خطا</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>ژانرها</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>بازیگران</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>کارگردانان</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>نمایش</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>ثبت و پیگیری Trakt</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>تأیید اعتبار</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>تنظیمات حساب</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>صادر کردن داده های کاربر</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>مشترک شدن در تقویم</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>با پشتیبانی تماس بگیرید</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>کد منبع</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>شرایط خدمات</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>سیاست حفظ حریم خصوصی</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>درخواست حذف اکانت</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>تغییر رمز عبور</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>نمایش فعالیت تماشا در Discord</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>در Xbox در دسترس نیست</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>ترک صوتی پیش‌فرض</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>قسمت به‌عنوان تماشاشده علامت‌گذاری شد.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>قسمت به‌عنوان تماشانشده علامت‌گذاری شد.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>به‌عنوان تماشاشده علامت‌گذاری شد.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>به‌عنوان تماشانشده علامت‌گذاری شد.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>علامت گذاری به عنوان تماشا شده</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>علامت گذاری به عنوان تماشا نشده</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>پروفایل محلی Xbox</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>برای همگام‌سازی کتابخانه و افزونه‌ها، حساب Stremio خود را متصل کنید.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>پیوند حساب</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>تأیید اعتبار</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>خروج از حساب</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>خروج از سیستم</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>راهنما و بازخورد</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>تنظیمات ذخیره شد.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>ذخیره شد. برای اعمال زبان رابط کاربری، Stremio را دوباره راه‌اندازی کنید.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>ذخیره شد. تغییر استریم پس از راه‌اندازی دوباره Stremio اعمال می‌شود.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>تغییر وضعیت منوی زیرنویس ها</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>تغییر منو صدا</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>تنظیم تاخیر زیرنویس</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>خاموش</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>ترک زیرنویس وجود ندارد</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>ترک صوتی وجود ندارد</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>رنگ زیرنویس</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>رنگ پس زمینه زیرنویس</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>رنگ حاشیه زیرنویس</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>سفید</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>زرد</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>شفاف</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>مشکی</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>هنگامی که کلید Shift نگه داشته شده است، کلیدهای جهت دار زمان را جابه‌جا می کنند</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>پخش در پس زمینه</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>پیشرفته</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>رمزگشایی با شتاب سخت افزاری</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>توقف پخش هنگام کوچک کردن</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>مشکی</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>سفید</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>مدت زمان نمایش پنجره ویدیوی بعدی</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>غیر فعال</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 ثانیه</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 ثانیه</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 ثانیه</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 ثانیه</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 ثانیه</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 ثانیه</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 ثانیه</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 ثانیه</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 ثانیه</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 ثانیه</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 ثانیه</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 ثانیه</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 ثانیه</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 ثانیه</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 ثانیه</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 ثانیه</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 ثانیه</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 ثانیه</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>در ادامه</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>قسمت بعدی آماده است.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>اکنون تماشا کنید</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>رد کردن</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>خروج پس از بستن</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>توسط Xbox مدیریت می‌شود</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>پخش در پخش کننده خارجی</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>غیر فعال</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>پردازش ویدیو با Nvidia GPU</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>حالت ویدئو</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>پیش فرض</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>استایل زیرنویس‌های ASS</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>URL سرور استریم: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>موتور داخلی Xbox</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>وضعیت</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>افزودن URL</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>بارگذاری مجدد</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>در حال بارگذاری مجدد</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>آنلاین</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>خطا</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>در حال بارگذاری مجدد موتور استریم داخلی Xbox...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>موتور استریم داخلی Xbox دوباره بارگذاری شد.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>بارگذاری مجدد استریم ناموفق بود:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>نقطه پایانی استریم HTTPS: </value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>غیر فعال</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>پروفایل رمزگذاری</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>غیر فعال</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>پخش بعدی</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>ناشناخته</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>اطلاعات ارائه شده توسط</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>موقعیت</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>وضوح</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>سرعت پخش</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>میزان صدا</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>بی‌صدا</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>بافر</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>حرکت در تاریخچه</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>تغییر حالت تمام صفحه</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>نمایش میانبرها</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>راهنمای گیم پد</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>تنظیم صدا</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>قطع/وصل صدا</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>تنظیم اندازه زیرنویس</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>تنظیم سرعت پخش</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>تغییر وضعیت منوی اطلاعات</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>تغییر منوی سرعت پخش</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>تغییر منوی آمار</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>کنترل‌های گیم پد</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>استیک چپ / دکمه‌های جهت: ناوبری
+A: انتخاب
+B: برگشت
+X: راهنمای گیم پد
+LB / RB, LT / RT: تغییر بخش
+
+پخش کننده:
+X / منو: پخش / توقف
+Y: مقیاس ویدیو
+LB / RB: زیرنویس / صوتی
+نما: سرعت پخش
+استیک راست: جلو و عقب بردن / میزان صدا</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>بستن</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>ذخیره</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>لغو</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>یک رنگ انتخاب کنید:</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>یک رنگ انتخاب کنید:</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>یک رنگ انتخاب کنید:</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>هیچ کدام</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>علامت گذاری به عنوان تماشا شده</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>فعال کردن اعلان ها</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>فصل</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>قسمت</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>نمایش استریم‌ها</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>بیشتر</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>شماره فصل و قسمت معتبر وارد کنید.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>این قسمت در دسترس نیست.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>فصل به‌عنوان تماشاشده علامت‌گذاری شد.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>فصل به‌عنوان تماشانشده علامت‌گذاری شد.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>آن را به کتابخانه خود اضافه کنید تا پس از در دسترس قرار گرفتن از آن مطلع شوید.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>اعلان‌ها غیرفعال شدند.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>اعلان‌ها فعال شدند.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>علامت گذاری به عنوان تماشا نشده</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>علامت گذاری به عنوان تماشا شده</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>غیرفعال کردن اعلان ها</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>فعال کردن اعلان ها</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>کپی کردن لینک استریم</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>لینک استریم در کلیپ‌بورد کپی شد.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>کپی کردن لینک دانلود</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>لینک دانلود ویدیو در کلیپ‌بورد کپی شد.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>کپی کردن لینک مگنت</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>لینک مگنت در کلیپ بورد شما کپی شد</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>لینک استریم قابل‌اشتراک‌گذاری در دسترس نیست.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>پسندیدم</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>عاشقش شدم</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>پسندیدم</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>لغو پسند</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>عاشقش شدم</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>لغو علاقه</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>امتیاز ذخیره شد.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>امتیاز شما بارگیری نشد.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>امتیاز شما ذخیره نشد.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>تاریخچه جستجو</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>پاک کردن تاریخچه</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>استریم مستقیم HTTP</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>در حال بارگذاری استریم HTTP...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>در حال پخش استریم مستقیم HTTP.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>لینک مگنت</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>در حال بارگذاری فراداده تورنت...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>پخش مگنت ناموفق بود:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>ویدئو پیش از کامل شدن دانلود تورنت در حال پخش جریانی است.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0} زیرنویس خارجی آماده است.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>پخش تورنت شروع نشد. در دسترس بودن همتاها را بررسی کنید و دوباره تلاش کنید.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>پخش متوقف شد.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>لینک جای‌گذاری‌شده پخش نشد:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>خطای پخش، لطفا دوباره امتحان کنید</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>کاتالوگ هنوز در حال بارگیری است...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>هیچ افزونه ای برای کاتالوگ ها درخواست نشد!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>انتخاب کاتالوگ</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>این افزونه محتوای خالی را برگرداند.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>محتوا بارگیری نشد، خطایی رخ داد.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>شما در حال حاضر آفلاین هستید</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>هیچ کاتالوگی انتخاب نشده است!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>در حال بارگذاری...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>در حال بارگذاری مانیفست افزونه</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>افزونه نصب شد!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>هنگام افزودن افزونه خطایی رخ داد</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>دسترسی به افزونه در این نشانی ممکن نشد. نشانی و اتصال خود را بررسی کنید و دوباره تلاش کنید.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>این نشانی مانیفست معتبری برای افزونه برنگرداند. نشانی را بررسی کنید و دوباره تلاش کنید.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>نشانی افزونه باید با https:// شروع شود. نشانی را بررسی کنید و دوباره تلاش کنید.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>حذف کردن این افزونه</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>پیوند خارجی باز نشد</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>پیوند نامعتبر</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>نصب</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>جستجو</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>در حال بارگذاری...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>جستجو ناموفق بود</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>هیچ نتیجه ای یافت نشد</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>در حال بارگذاری...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>هیچ استریمی یافت نشد</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>در حال بارگذاری...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>درخواست لینک جدید</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>منقضی می شود در</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>همگام سازی افزونه ها</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>مشکلی پیش آمد!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>پخش</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>جزئیات</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>رد کردن</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>هیچ استریم قابل‌پخشی پیدا نشد.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>پیشنهادات جستجو</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>اشتراک‌گذاری افزونه</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>لینک افزونه در کلیپ‌بورد کپی شد.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>از حساب در این Xbox خارج شدید.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>ورود ذخیره‌شده از این Xbox حذف نشد. دوباره تلاش کنید.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>داده‌های حساب در این Xbox پاک نشد. دوباره تلاش کنید.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>حذف حساب از این Xbox</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>وارد شوید</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>ثبت نام</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>ایمیل</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>رمز عبور</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>تأیید رمز عبور</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>شرایط خدمات را می‌پذیرم</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>شرایط خدمات</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>سیاست حفظ حریم خصوصی را می‌پذیرم</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>سیاست حفظ حریم خصوصی</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>اخبار محصولات Stremio را برایم بفرستید (اختیاری)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>حساب Stremio</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>استفاده از کد QR</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>یک نشانی ایمیل معتبر وارد کنید.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>رمز عبور خود را وارد کنید.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>رمزهای عبور مطابقت ندارند.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>برای ساخت حساب، شرایط خدمات و سیاست حفظ حریم خصوصی را بپذیرید.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>احراز هویت ناموفق بود. اتصال خود را بررسی کنید و دوباره تلاش کنید.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>حساب متصل شد. کتابخانه و افزونه‌ها همگام‌سازی شدند.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>در حال بررسی پلتفرم اجرا.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>این نسخه به Xbox یا حالت توسعه دسکتاپ نیاز دارد.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>این دستگاه با محیط اجرای مورد نیاز سازگار نیست.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>آماده.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>برای کش تورنت دست‌کم {0} MiB فضای خالی دیسک لازم است.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>فضای ذخیره‌سازی موقت Xbox آماده نشد.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>منابع راه‌اندازی به‌طور ایمن پاک‌سازی نشد.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>این تورنت ویدیوی پشتیبانی‌شده‌ای ندارد.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>مهلت دریافت فراداده تورنت به پایان رسید. شبکه و در دسترس بودن همتاها را بررسی کنید.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>فراداده تورنت بارگیری نشد.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: در حال بافر کردن نخستین و آخرین قطعه‌های تورنت.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>در انتظار قطعه‌های تورنت در موقعیت پخش.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>بافر آماده است؛ پخش ادامه دارد.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>اتصال اینترنت قطع شد؛ نشست تورنت و بافر فعلی حفظ می‌شوند.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>اتصال اینترنت برقرار است.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>اتصال اینترنت برقرار شد؛ جست‌وجوی همتاها از طریق ترکر و DHT در حال به‌روزرسانی است.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>اتصال اینترنت برقرار شد؛ جست‌وجوی همتاها به‌روزرسانی شد.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>اتصال اینترنت برقرار شد؛ جست‌وجوی همتاها همچنان ادامه دارد.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>اتصال برقرار شد، اما جست‌وجوی همتاهای تورنت به‌روزرسانی نشد.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>اتصال برقرار شد، اما هنوز همتای قابل‌استفاده‌ای برای تورنت پیدا نشده است؛ در حال تلاش دوباره.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>همتاهای تورنت و سرعت دانلود دوباره در دسترس‌اند.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>وضعیت کش تورنت خوانده نشد یا به‌طور ایمن متوقف نشد.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>کش {0} MiB تورنت پر است و هیچ مورد سنجاق‌نشده‌ای برای حذف ایمن وجود ندارد.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>استریم متوقف شد، زیرا فضای ذخیره‌سازی نشست تورنت به حد مجاز رسید.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>منابع موقت تورنت به‌طور ایمن پاک‌سازی نشد.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>منابع برنامه به‌طور ایمن پاک‌سازی نشد.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>خطا</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>وضعیت</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>پیام</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>دانلودها</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>همتاها</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>بافر شده:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>دانلودشده</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>اندازه کش</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>نشست‌ها</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>شروع از اول</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>شروع از اول</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>در حال یافتن اطلاعات ویدیو…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>در حال اتصال به منابع…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>در انتظار داده‌های ویدیو…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>در حال بازگشت به موقعیت ذخیره‌شده…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>در حال بارگذاری موقعیت انتخاب‌شده…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>سرعت دانلود</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>همتاها (متصل / شناخته‌شده)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>دانلودشده در این نشست</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>کش تخصیص‌یافته / حد</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>داده تأییدشده در کش</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>همتاهای در حال ارسال داده</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>داده آماده در پنجره خواندن</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>بافر گزارش‌شده توسط پخش‌کننده</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>قطعه‌های حذف‌شده از کش</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>قطعه‌های دوباره دانلودشده</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>ظاهر زیرنویس</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>زیرنویس‌های شما این‌گونه نمایش داده می‌شوند.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>اندازه</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>سبک</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>پررنگ</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>کوچک</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>متوسط</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>بزرگ</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>سایه</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>تیره</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>کنتراست</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>روشن</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>سفارشی</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>تغییرات افزونه‌ها همگام‌سازی شد.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>افزونه محلی تغییر کرد، اما همگام‌سازی حساب ناموفق بود.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>حساب بازیابی شد. کتابخانه و افزونه‌ها همگام‌سازی شدند.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>نشست ذخیره‌شده شما منقضی شد. حساب را دوباره متصل کنید.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>حساب همگام‌سازی نشد. می‌توانید از همین‌جا دوباره تلاش کنید.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>اتصال حساب لغو شد.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>کتابخانه و افزونه‌ها همگام‌سازی شدند.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>همگام‌سازی حساب ناموفق بود. دوباره تلاش کنید.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>به‌صورت محلی ذخیره شد؛ همگام‌سازی کتابخانه بعداً دوباره انجام می‌شود.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>پیش از صادر کردن داده‌ها، حساب Stremio خود را متصل کنید.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>داده‌های صادرشده باز نشد.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>داده‌های کاربر صادر نشد. دوباره تلاش کنید.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>پیش از مشترک شدن در تقویم، حساب Stremio خود را متصل کنید.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>قسمت جدیدی برای این روز وجود ندارد</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>صفحه بازنشانی رمز عبور باز نشد.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>پیش از اتصال Trakt، حساب Stremio خود را متصل کنید.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>نشست Stremio شما منقضی شده است. حساب را دوباره متصل کنید.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>ثبت و پیگیری Trakt قطع شد.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>حساب Stremio شناسه کاربری معتبری ندارد.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>صفحه تأیید اعتبار Trakt باز نشد.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>تأیید اعتبار Trakt را در مرورگر کامل کنید، سپس به اینجا برگردید.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Trakt به‌روزرسانی نشد. دوباره تلاش کنید.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>تأیید اعتبار Trakt هنوز کامل نشده است.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>ثبت و پیگیری Trakt متصل است.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>وضعیت Trakt به‌روزرسانی نشد. برای تلاش دوباره برگردید.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>اشتراک تقویم Stremio باز شد.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>اشتراک تقویم باز نشد.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>هیچ استریمی یافت نشد. افزونه‌ای نصب کنید که این عنوان را ارائه می‌دهد.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>{0} استریم در دسترس است</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{0} از {1} استریم</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>پخش کردن لینک URL/Magnet</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>تماشای یک فیلم یا سریال را شروع کنید تا اینجا نمایش داده شود.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>همگام‌سازی حساب</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>جزئیات خطا</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>خلاصه</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>قسمت‌ها</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>قسمت‌ها</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 ثانیه</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 ثانیه</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  به  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>فاصله</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>شیفت + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>تنظیمات</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>افزونه ها</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>پیکربندی</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>ویژه</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>فصل {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>قسمت {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>قسمت</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>فیلم</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>سریال</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>کانال</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>کانال تلویزیونی</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>دیگر</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>باز کردن تنظیمات پروفایل</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>نوع محتوا</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>کاتالوگ</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>تریلر</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>افزودن به کتابخانه</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>نمایش</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>رنگ زیرنویس</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>رنگ پس زمینه زیرنویس</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>رنگ حاشیه زیرنویس</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>تغییر حالت تمام صفحه</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>موقعیت پخش</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>پخش یا توقف</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>بی صدا</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>میزان صدا</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>سرعت پخش</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>زیرنویس</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ترک‌های صوتی</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>مقیاس ویدیو</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>گزینه‌های بیشتر پخش</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>باز کردن جزئیات کامل خطا</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>افزودن به کتابخانه</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>برگشت به قسمت‌ها</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>ارائه‌دهنده استریم</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence در کانتینر برنامه Xbox در دسترس نیست.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox تعلیق و خاتمه برنامه را مدیریت می‌کند.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>پخش‌کننده‌های خارجی دسکتاپ در کانتینر برنامه Xbox در دسترس نیستند.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Media Foundation رمزگشایی سخت‌افزاری را در Xbox مدیریت می‌کند.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>کنترل‌های پردازش دسکتاپ Nvidia در کانتینر برنامه Xbox در دسترس نیستند.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation حالت ویدئو را انتخاب می‌کند.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation امکان تغییر استایل زیرنویس‌های ASS را نمی‌دهد.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>موتور داخلی Xbox از URL سرور استریم خارجی استفاده نمی‌کند.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>مشاهده همه: {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>افزودن به کتابخانه</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>حذف از کتابخانه</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>علامت‌گذاری قسمت به‌عنوان تماشاشده</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>علامت‌گذاری قسمت به‌عنوان تماشانشده</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>حساب متصل شد. همگام‌سازی ناموفق بود؛ برای تلاش دوباره، «همگام‌سازی حساب» را انتخاب کنید.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>همه</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>همه</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>کاربر ناشناس</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>پاک کردن جستجو</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>کلیپ‌بورد حاوی URL یا لینک مگنت معتبر نیست.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>جامعه</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>نصب شده است</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>کتابخانه شما خالی است. فیلم یا سریال را از صفحه جزئیات آن اضافه کنید.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>هیچ موردی از کتابخانه با فیلترهای انتخاب‌شده مطابقت ندارد.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>وارد شوید / ثبت نام</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>وضعیت اتمام پخش ذخیره نشد. دوباره تلاش کنید.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>اطلاعات پخش</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>برش</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>متناسب</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>کشیدن</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>جستجو</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>برای دیدن استریم‌ها، یک قسمت را انتخاب کنید.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>آمار</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>تغییر زیرنویس</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>مقیاس ویدیو</value>
+  </data>
+</root>

@@ -1,0 +1,29 @@
+.vs/
+bin/
+obj/
+/.dotnet/
+TestResults/
+AppPackages/
+.worktrees/
+*.csproj.user
+*.user
+/Properties/launchSettings.json
+
+# Local QA evidence, build staging, and downloaded reference checkouts.
+# The QA fixtures are build inputs and stay visible; other evidence that is
+# tracked was added deliberately with `git add -f`.
+/.tmp/
+/docs/
+/artifacts/*
+!/artifacts/qa-fixtures/
+/LooseRuntime*/
+/third_party/StremioReference/
+__pycache__/
+*.py[cod]
+
+# Native torrent dependency sources and build intermediates.
+/NativeTorrent/.deps/
+/NativeTorrent/build/
+
+# Local Codex scratch data.
+/.codex-series-top.json

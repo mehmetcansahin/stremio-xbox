@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pagrindinis</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Atrasti</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Biblioteka</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Kalendorius</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Priedai</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Nustatymai</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>Skydelis</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>Atrasti</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>Biblioteka</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>Kalendorius</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Priedai</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Nustatymai</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Ieškoti arba įklijuoti nuorodą</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ieškoti</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pilnas ekranas</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>Bandyti dar kartą</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Bandyti dar kartą</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>Tęsti žiūrėjimą</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>Žiūrėti visus</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>Žiūrėti visus</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>Žiūrėti visus</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>Populiarūs - Filmas</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>Populiarūs - Serialai</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>Filmas</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>Serialai</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>Populiarūs</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>Išskirtiniai</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>Žanras</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>Visi</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>Filmas</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>Serialai</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>paskutinis žiūrėtas</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>dažniausiai žiūrėtas</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>peržiūrėti</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>nežiūrėtas</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>Įdiegta</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>Visi</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Ieškoti priedų</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ Pridėti priedą</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>Įdiegti</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>Konfigūruoti</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>Bendra</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>sąsaja</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>Grotuvas</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>Transliavimas</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>Trumpiniai</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>Programos versija</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>Sukompiliuota (Build) versija</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>Serverio versija</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>Apvalkalo (Shell) versija</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>Bendra</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>sąsaja</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>Grotuvas</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>Transliavimas</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>Trumpiniai</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>Nuskaitykite QR kodą arba atidarykite nuorodą, tada prisijunkite prie Stremio.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>Atidaryti naršyklėje</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Atšaukti</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>UI kalba</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Escape klavišas išeina iš viso ekrano</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>Sulieti nežiūrėtų serijų paveikslėlius</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>Įjungti žaidimų pulto palaikymą</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>Subtitrai</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Numatytoji subtitrų kalba</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Antrinė subtitrų kalba</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>Numatytas subtitrų dydis</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>Garsas</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>Erdvinis garsas</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>Valdikliai</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>Rodyklių klavišų šuolio trukmė</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>Automatinis paleidimas</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>Automatiškai leisti kitą seriją</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>Integruotas Xbox torentų variklis</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>Prisijungęs</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>Talpyklos (Cache) dydis</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>Torentų profilis</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>Numatytasis</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>Greitas</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>Transliavimo diagnostika</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>Naršyti Tarp Meniu</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>Eiti į Paiešką</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>Leisti / Sustabdyti</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>Persukti pirmyn / atgal</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>Perjungti subtitrus</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Atgal</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  Anonsas</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pažymėti kaip peržiūrėtą</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Bendrinti</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>Transliacijos</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>Įkeliamos transliacijos...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>Klaidos informacija</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>Žanrai</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>Aktorai</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>Režisieriai</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>Rodyti</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt sekimas</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>Autentifikuoti</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>Paskyros nustatymai</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>Eksportuoti naudotojo duomenis</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>Prenumeruoti kalendorių</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>Susisiekti su pagalba</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>Šaltinio kodas</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>Paslaugų teikimo sąlygos</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>Privatumo Politika</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>Prašyti paskyros ištrynimo</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>Keisti slaptažodį</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Rodyti žiūrėjimo veiklą Discord</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Nepasiekiama Xbox konsolėje</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>Numatytasis garso takelis</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>Serija pažymėta kaip peržiūrėta.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>Serija pažymėta kaip nežiūrėta.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>Pažymėta kaip peržiūrėta.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>Pažymėta kaip nežiūrėta.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>Pažymėti kaip peržiūrėtą</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>Pažymėti kaip nežiūrėtą</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>Vietinis Xbox profilis</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>Susiekite Stremio paskyrą, kad sinchronizuotumėte biblioteką ir priedus.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>Susieti Paskyrą</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>Autentifikuoti</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>Atsijungti</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>Atsijungti</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>Pagalba ir Atsiliepimai</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Nustatymai išsaugoti.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>Išsaugota. Iš naujo paleiskite Stremio, kad būtų pritaikyta sąsajos kalba.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>Išsaugota. Transliavimo pakeitimas įsigalios iš naujo paleidus Stremio.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>Perjungti Subtitrų Meniu</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>Perjungti Garso Meniu</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>Reguliuoti Subtitrų Delsimą</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Išjungta</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>Nėra subtitrų takelių</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>Nėra garso takelių</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>Subtitrų spalva</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>Subtitrų fono spalva</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>Subtitrų kontūro spalva</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>Balta</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>Geltona</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>Permatomas</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>Juoda</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Rodyklių šuolio trukmė laikant Shift</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>Leisti fone</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>Išplėstiniai</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>Aparatiškai spartinamas dekodavimas</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>Sumažinus langą - pristabdyti atkūrimą</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>Juoda</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>Balta</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>Kito vaizdo pranešimo trukmė</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>Išjungta</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 sekundės</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 sekundžių</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 sekundžių</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 sekundžių</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 sekundės</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 sekundžių</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 sekundės</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 sekundžių</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 sekundės</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 sekundžių</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 sekundės</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 sekundžių</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 sekundės</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 sekundžių</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 sekundės</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 sekundžių</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 sekundės</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 sekundžių</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>Kita serija</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>Kita serija paruošta.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>Žiūrėti dabar</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>Ignoruoti</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>Išeiti uždarius</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Valdo Xbox</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>Leisti išoriniame grotuve</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>Išjungta</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Nvidia GPU vaizdo apdorojimas</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>Vaizdo režimas</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>Numatytasis</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>Taikyti ASS subtitrų stilių</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>Transliavimo serverio URL nuoroda: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>Integruotas Xbox variklis</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>Būsena</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>Pridėti URL nuorodą</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>Perkrauti</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>Įkeliama iš naujo</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>Prisijungęs</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>Klaida</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>Iš naujo įkeliamas integruotas Xbox transliavimo variklis...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>Integruotas Xbox transliavimo variklis įkeltas iš naujo.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>Nepavyko iš naujo įkelti transliavimo:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>Transliavimo HTTPS galinis taškas: </value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>Išjungta</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>Perkodavimo profilis</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>Išjungta</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>Leisti kitą</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>Nežinoma</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>Informaciją teikia</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>Padėtis</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>Raiška</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>Peržiūros greitis</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Garsumas</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>Nutildyta</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>Buferis</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>Naršyti istoriją</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>Perjungti Pilno Ekrano Režimą</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>Rodyti Trumpinius</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>Žaidimų pulto vadovas</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>Reguliuoti garsumą</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>Perjungti Nutildymą</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>Reguliuoti Subtitrų dydį</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>Reguliuoti peržiūros greitį</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>Perjungti Informacijos Meniu</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>Perjungti Peržiūros Greičio Meniu</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>Perjungti statistikos meniu</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>Žaidimų pulto valdymas</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>Kairioji svirtis / Kryptinis valdiklis: Naršymas
+A: Pasirinkti
+B: Atgal
+X: Žaidimų pulto vadovas
+LB / RB, LT / RT: Keisti skiltį
+
+Grotuvas:
+X / Meniu: Leisti / Sustabdyti
+Y: Vaizdo mastelis
+LB / RB: Subtitrai / Garsas
+Rodinys: Peržiūros greitis
+Dešinioji svirtis: Persukimas / Garsumas</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Uždaryti</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Išsaugoti</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Atšaukti</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>Pasirinkite spalvą:</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>Pasirinkite spalvą:</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>Pasirinkite spalvą:</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>Nėra</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pažymėti kaip peržiūrėtą</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Įjungti pranešimus</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>Sezonas</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>Serija</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>Rodyti transliacijas</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Daugiau</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>Įveskite galiojantį sezono ir serijos numerį.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>Ši serija nepasiekiama.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>Sezonas pažymėtas kaip peržiūrėtas.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>Sezonas pažymėtas kaip nežiūrėtas.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>Pridėkite į biblioteką, kad gautumėte pranešimą, kai bus pasiekiama.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>Pranešimai išjungti.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>Pranešimai įjungti.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>Pažymėti kaip nežiūrėtą</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>Pažymėti kaip peržiūrėtą</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>Išjungti pranešimus</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>Įjungti pranešimus</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>Kopijuoti transliacijos nuorodą</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>Transliacijos nuoroda nukopijuota į iškarpinę.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>Kopijuoti vaizdo atsisiuntimo nuorodą</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>Vaizdo atsisiuntimo nuoroda nukopijuota į iškarpinę.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>Kopijuoti magnet nuorodą</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>Magnet nuoroda nukopijuota į iškarpinę.</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>Nėra bendrinamos transliacijos nuorodos.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Patinka</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Labai patinka</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>Patinka</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>Atšaukti „Patinka“</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>Labai patinka</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>Atšaukti „Labai patinka“</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>Įvertinimas išsaugotas.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>Nepavyko įkelti jūsų įvertinimo.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>Nepavyko išsaugoti jūsų įvertinimo.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>Paieškos Istorija</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Išvalyti istoriją</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>Tiesioginė HTTP transliacija</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>Įkeliama HTTP transliacija...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>Leidžiama tiesioginė HTTP transliacija.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>Magnet nuoroda</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>Įkeliami torento metaduomenys...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>Nepavyko atkurti magnet nuorodos:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>Vaizdo įrašas transliuojamas dar nebaigus atsisiųsti torento.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>Paruošta išorinių subtitrų: {0}.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>Torento atkūrimas neprasidėjo. Patikrinkite lygiaverčių mazgų pasiekiamumą ir bandykite dar kartą.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>Atkūrimas sustabdytas.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>Įklijuotos nuorodos paleisti nepavyko:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>Peržiūros klaida, pabandykite dar kartą</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>Katalogas vis dar įkeliamas...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>Katalogams nebuvo prašoma jokių priedų!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>Pasirinkti katalogą</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>Šis priedas grąžino tuščią turinį.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>Turinio įkelti nepavyko, įvyko klaida.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>Jūs esate atsijungęs</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>Nėra pasirinkto katalogo!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>Įkeliama ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>Kraunamas priedo aprašas</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>Priedas įdiegtas!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>Klaida įkeliant priedą</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>Nepavyko pasiekti priedo šiuo adresu. Patikrinkite URL ir ryšį, tada bandykite dar kartą.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>Šis adresas negrąžino tinkamo priedo aprašo. Patikrinkite URL ir bandykite dar kartą.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>Priedo adresas turi prasidėti https://. Patikrinkite URL ir bandykite dar kartą.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>Pašalinti šį priedą</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>Nepavyko atidaryti išorinės nuorodos</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>Negaliojanti nuoroda</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>Įdiegti</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>ieškoti</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>Įkeliama ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>Paieška nepavyko</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>Nieko nerasta</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>įkeliama...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>Nerasta transliacijų</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>Įkeliama ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>Gauti naują nuorodą</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>Baigs galioti po</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>Sinchronizuoti Priedus</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>Kažkas nutiko ne taip!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>Leisti</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>Išsamiau</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>Ignoruoti</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>Pašalinti</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>Nerasta paleidžiamų transliacijų.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>Paieškos pasiūlymai</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>Bendrinti priedą</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>Priedo nuoroda nukopijuota į iškarpinę.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>Atsijungta šioje Xbox konsolėje.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>Nepavyko pašalinti išsaugoto prisijungimo iš šios Xbox konsolės. Bandykite dar kartą.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>Nepavyko išvalyti paskyros duomenų šioje Xbox konsolėje. Bandykite dar kartą.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>Pašalinti paskyrą iš šios Xbox konsolės</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>Prisijungti</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>Registruotis</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>El. paštas</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Slaptažodis</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Patvirtinkite slaptažodį</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>Sutinku su Paslaugų teikimo sąlygomis</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>Paslaugų teikimo sąlygos</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>Sutinku su Privatumo Politika</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Privatumo Politika</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Siųsti man Stremio produktų naujienas (neprivaloma)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Stremio paskyra</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>Naudoti QR kodą</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Įveskite galiojantį el. pašto adresą.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Įveskite slaptažodį.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>Slaptažodžiai nesutampa.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>Norėdami sukurti paskyrą, sutikite su Paslaugų teikimo sąlygomis ir Privatumo Politika.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>Autentifikuoti nepavyko. Patikrinkite ryšį ir bandykite dar kartą.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>Paskyra prijungta. Biblioteka ir priedai sinchronizuoti.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>Tikrinama vykdymo platforma.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>Šiai versijai reikia Xbox arba darbalaukio kūrėjo režimo.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>Šis įrenginys nesuderinamas su reikiama vykdymo aplinka.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>Paruošta.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>Torentų talpyklai reikia bent {0} MiB laisvos vietos diske.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>Nepavyko paruošti laikinosios Xbox saugyklos.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>Nepavyko saugiai išvalyti paleisties išteklių.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>Šiame torente nėra palaikomo vaizdo įrašo.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>Baigėsi torento metaduomenų laukimo laikas. Patikrinkite tinklą ir lygiaverčių mazgų pasiekiamumą.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>Nepavyko įkelti torento metaduomenų.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: Buferizuojamos pirmosios ir paskutinės torento dalys.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>Laukiama torento dalių atkūrimo vietoje.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>Buferis paruoštas; atkūrimas tęsiamas.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>Interneto ryšys nutrūko; torento seansas ir dabartinis buferis išsaugomi.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>Interneto ryšys pasiekiamas.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>Interneto ryšys atkurtas; atnaujinama lygiaverčių mazgų paieška per trackerius ir DHT.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>Interneto ryšys atkurtas; lygiaverčių mazgų paieška atnaujinta.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>Interneto ryšys atkurtas; lygiaverčių mazgų paieška vis dar vykdoma.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>Ryšys atkurtas, tačiau torento lygiaverčių mazgų paieškos atnaujinti nepavyko.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>Ryšys atkurtas, tačiau tinkamų torento lygiaverčių mazgų dar nerasta; bandoma iš naujo.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>Torento lygiaverčiai mazgai ir atsisiuntimo greitis vėl pasiekiami.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>Nepavyko nuskaityti torentų talpyklos būsenos arba saugiai jos sustabdyti.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>{0} MiB torentų talpykla pilna ir nėra neprisegto elemento, kurį būtų galima saugiai pašalinti.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>Transliavimas sustabdytas, nes pasiekta torento seanso saugyklos riba.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>Nepavyko saugiai išvalyti laikinųjų torento išteklių.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>Nepavyko saugiai išvalyti programos išteklių.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>Klaida</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>Būsena</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>Žinutė</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>Atsisiuntimai</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>Siuntėjai</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>Buferiuota:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>Atsisiųsta</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>Talpyklos (Cache) dydis</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>Seansai</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>Peršokti į Pradžią</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>Peršokti į Pradžią</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>Ieškoma vaizdo įrašo informacijos…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>Jungiamasi prie šaltinių…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>Laukiama vaizdo duomenų…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>Grįžtama į išsaugotą vietą…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>Įkeliama pasirinkta vieta…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>Atsisiuntimo greitis</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>Mazgai (prijungti / žinomi)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>Atsisiųsta per šį seansą</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>Skirta talpykla / riba</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>Patikrinti duomenys talpykloje</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>Duomenis siunčiantys mazgai</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>Paruošti duomenys skaitymo lange</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>Grotuvo pateiktas buferis</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>Pašalintos dalys</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>Iš naujo atsisiųstos dalys</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>Subtitrų išvaizda</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>Taip atrodys jūsų subtitrai.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>Dydis</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>Stilius</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>Paryškinti</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>Maži</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>Vidutiniai</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>Dideli</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>Šešėlis</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>Tamsus</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>Kontrastingas</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>Šviesus</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>Pasirinktinis</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>Priedų pakeitimai sinchronizuoti.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>Vietinis priedas pakeistas, tačiau paskyros sinchronizuoti nepavyko.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>Paskyra atkurta. Biblioteka ir priedai sinchronizuoti.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>Išsaugotos sesijos galiojimas baigėsi. Susiekite paskyrą dar kartą.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>Paskyros sinchronizuoti nepavyko. Galite bandyti dar kartą iš čia.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>Paskyros susiejimas atšauktas.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>Biblioteka ir priedai sinchronizuoti.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>Paskyros sinchronizuoti nepavyko. Bandykite dar kartą.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>Išsaugota vietoje; bibliotekos sinchronizavimas bus pakartotas vėliau.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>Prieš eksportuodami duomenis susiekite Stremio paskyrą.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>Nepavyko atidaryti eksportuotų duomenų.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>Nepavyko eksportuoti naudotojo duomenų. Bandykite dar kartą.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>Prieš prenumeruodami kalendorių susiekite Stremio paskyrą.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>Šiai dienai naujų serijų nėra</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>Nepavyko atidaryti slaptažodžio atkūrimo puslapio.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Prieš prijungdami Trakt susiekite Stremio paskyrą.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>Jūsų Stremio sesijos galiojimas baigėsi. Susiekite paskyrą dar kartą.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Trakt sekimas atjungtas.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Stremio paskyra neturi galiojančio naudotojo identifikatoriaus.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Nepavyko atidaryti Trakt autentifikavimo puslapio.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>Užbaikite Trakt autentifikavimą naršyklėje, tada grįžkite čia.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Nepavyko atnaujinti Trakt. Bandykite dar kartą.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Trakt autentifikavimas dar nebaigtas.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Trakt sekimas prijungtas.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Nepavyko atnaujinti Trakt būsenos. Grįžkite, kad bandytumėte dar kartą.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Stremio kalendoriaus prenumerata atidaryta.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>Nepavyko atidaryti kalendoriaus prenumeratos.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>Transliacijų nerasta. Įdiekite priedą, teikiantį šį turinį.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>Galimos transliacijos: {0}</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{0} iš {1} transliacijų</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>Leisti URL/Magnet nuorodą</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>Pradėkite žiūrėti filmą ar serialą ir jis atsiras čia.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>Sinchronizuoti paskyrą</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>Klaidos informacija</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>Aprašymas</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>Serijos</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>Serijos</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 sekundė</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 sekundės</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  iki  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>Tarpas</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Nustatymai</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>Priedai</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>Pašalinti</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>Konfigūruoti</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>Specialūs</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>{0} sezonas</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>{0} serija</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>Serija</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>Filmas</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>Serialai</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>Kanalas</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>TV kanalas</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>Kitas</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Atidaryti profilio nustatymus</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Turinio tipas</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Katalogas</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Anonsas</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pridėti į Biblioteką</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Rodyti</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Subtitrų spalva</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Subtitrų fono spalva</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Subtitrų kontūro spalva</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Perjungti Pilno Ekrano Režimą</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Peržiūros padėtis</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Leisti arba pristabdyti</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Nutildyti</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Garsumas</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Peržiūros greitis</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Subtitrai</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Garso Takeliai</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Vaizdo mastelis</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Daugiau peržiūros parinkčių</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Atidaryti visą klaidos informaciją</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pridėti į Biblioteką</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Grįžti į serijų sąrašą</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Transliacijos teikėjas</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Funkcija Discord Rich Presence nepasiekiama Xbox programėlės konteineryje.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Programėlės pristabdymą ir uždarymą valdo Xbox.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Išoriniai darbalaukio grotuvai nepasiekiami Xbox programėlės konteineryje.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox konsolėje aparatinį dekodavimą valdo Media Foundation.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Nvidia darbalaukio apdorojimo valdikliai Xbox programėlės konteineryje nepasiekiami.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Vaizdo režimą parenka Xbox Media Foundation.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation neleidžia perrašyti ASS subtitrų stiliaus.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Integruotas Xbox variklis nenaudoja išorinio srautinio perdavimo serverio URL.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>Žiūrėti visus: {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>Pridėti į Biblioteką</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>Šalinti iš Bibliotekos</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>Pažymėti seriją kaip peržiūrėtą</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>Pažymėti seriją kaip nežiūrėtą</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>Paskyra prijungta. Sinchronizuoti nepavyko; pasirinkite „Sinchronizuoti paskyrą“, kad bandytumėte dar kartą.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Visi</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>Visi</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>Anoniminis naudotojas</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Išvalyti paiešką</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>Iškarpinėje nėra tinkamo URL arba Magnet nuorodos.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>Bendruomenė</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>Įdiegta</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>Jūsų biblioteka tuščia. Pridėkite filmą ar serialą iš jo informacijos puslapio.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>Nė vienas bibliotekos elementas neatitinka pasirinktų filtrų.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>Prisijungti / Registruotis</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>Nepavyko išsaugoti peržiūros užbaigimo. Bandykite dar kartą.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>Peržiūros informacija</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>Apkirpti</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>Talpinti</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>Ištempti</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>ieškoti</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>Pasirinkite seriją, kad matytumėte transliacijas.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>Statistikos</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>Perjungti subtitrus</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>Vaizdo mastelis</value>
+  </data>
+</root>

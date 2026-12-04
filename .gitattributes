@@ -1,0 +1,8 @@
+# Keep the hashed QA subtitle fixture identical on every checkout.
+/artifacts/qa-fixtures/multitrack/subtitles.srt text eol=lf
+
+# These patch assets are verified byte-for-byte; preserve their source bytes.
+NativeTorrent/patches/Apply-LibtorrentConsumerRecovery.ps1 -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NativeTorrent/patches/LibtorrentConsumerRecoveryPatch.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NativeTorrent/patches/Apply-LibtorrentConsumerHaveRefill.ps1 -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+NativeTorrent/patches/LibtorrentConsumerHaveRefillPatch.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

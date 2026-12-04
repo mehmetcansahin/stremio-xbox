@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Domov</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Objaviť</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Knižnica</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Kalendár</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Doplnky</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Nastavenia</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>Nástenka</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>Objaviť</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>Knižnica</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>Kalendár</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Doplnky</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Nastavenia</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Vyhľadať alebo vložiť odkaz</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>hľadať</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Celá obrazovka</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>Skúsiť znova</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Skúsiť znova</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>Pokračovať v sledovaní</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>Zobraziť všetko</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>Zobraziť všetko</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>Zobraziť všetko</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>Populárne - Film</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>Populárne - Seriál</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>Seriál</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>Populárne</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>Odporúčané</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>Žáner</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>Všetko</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>Seriál</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>naposledy sledované</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>najviac sledované</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>sledované</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>nesledované</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>Nainštalované</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>Všetko</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Hľadať doplnky</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ Pridať doplnok</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>Inštalovať</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>Nastaviť</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>Všeobecné</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>rozhranie</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>Prehrávač</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>Streamovanie</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>Klávesové skratky</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>Verzia aplikácie</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>Verzia zostavy</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>Verzia servera</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>Verzia shellu</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>Všeobecné</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>rozhranie</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>Prehrávač</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>Streamovanie</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>Klávesové skratky</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>Naskenujte QR kód alebo otvorte odkaz a potom sa prihláste do svojho účtu Stremio.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>Otvoriť v prehliadači</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Zrušiť</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>Jazyk rozhrania</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Ukončiť režim celej obrazovky klávesou Esc</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>Rozmazať obrázok nepozretých epizód</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>Povoliť podporu gamepadu</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>Titulky</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Predvolený jazyk titulkov</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Druhý jazyk titulkov</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>Veľkosť titulkov</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>Zvuk</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>Priestorový zvuk</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>Ovládanie</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>Dĺžka posunu šípkami</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>Automatické prehrávanie</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>Automaticky prehrať ďalšiu epizódu</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>Natívne torrentové jadro Xbox</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>Online</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>Veľkosť vyrovnávacej pamäte</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>Profil torrentu</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>Predvolené</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>Rýchle</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>Diagnostika streamovania</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>Navigovať medzi ponukami</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>Prejsť na vyhľadávanie</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>Prehrať / Pozastaviť</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>Posun dopredu / dozadu</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>Zapnúť/vypnúť titulky</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Späť</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  Upútavka</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Označiť ako pozreté</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Zdieľať</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>Streamy</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>Načítavajú sa streamy...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>Podrobnosti o chybe</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>Žánre</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>Obsadenie</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>Režiséri</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>Zobraziť</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt Scrobbling</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>Autentifikovať</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>Nastavenia účtu</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>Export používateľských údajov</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>Prihlásiť sa na odber kalendára</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>Kontaktovať podporu</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>Zdrojový kód</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>Podmienky používania</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>Zásady ochrany osobných údajov</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>Požiadať o zmazanie účtu</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>Zmeniť heslo</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Zobrazovať aktivitu sledovania na Discorde</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Na Xboxe nie je k dispozícii</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>Predvolená zvuková stopa</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>Epizóda bola označená ako pozretá.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>Epizóda bola označená ako nepozretá.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>Označené ako pozreté.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>Označené ako nepozreté.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>Označiť ako pozreté</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>Odznačiť ako pozreté</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>Miestny profil Xbox</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>Prepojte svoj účet Stremio a synchronizujte knižnicu a doplnky.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>Prepojiť účet</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>Autentifikovať</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>Odhlásiť sa</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>Odhlásiť sa</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>Pomoc a spätná väzba</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Nastavenia boli uložené.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>Uložené. Ak chcete použiť jazyk rozhrania, reštartujte aplikáciu Stremio.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>Uložené. Zmena streamovania sa prejaví po reštartovaní aplikácie Stremio.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>Zobraziť menu titulkov</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>Zobraziť menu audia</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>Upraviť oneskorenie titulkov</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Vypnuté</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>Žiadne stopy titulkov</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>Žiadne zvukové stopy</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>Farba titulkov</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>Farba pozadia titulkov</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>Farba obrysu titulkov</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>Biela</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>Žltá</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>Priehľadné</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>Čierna</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Dĺžka posunu so Shiftom</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>Prehrávať na pozadí</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>Pokročilé</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>Hardvérové dekódovanie</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>Pozastaviť pri minimalizácii</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>Čierna</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>Biela</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>Dĺžka trvania vyskakovacieho okna</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>Vypnuté</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 sekúnd</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 sekúnd</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 sekúnd</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 sekúnd</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 sekúnd</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 sekúnd</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 sekúnd</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 sekúnd</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 sekúnd</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 sekúnd</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 sekúnd</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 sekúnd</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 sekúnd</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 sekúnd</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 sekúnd</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 sekúnd</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 sekúnd</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 sekúnd</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>Ďalej</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>Ďalšia epizóda je pripravená.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>Pozerať teraz</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>Zavrieť</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>Ukončiť po zatvorení</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Spravované systémom Xbox</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>Prehrať v externom prehrávači</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>Vypnuté</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Spracovanie videa na GPU Nvidia</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>Režim videa</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>Predvolené</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>Štýlovať titulky ASS</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>URL stream servera: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>Natívne jadro Xbox</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>Stav</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>Pridať URL</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>Znova načítať</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>Znova sa načítava</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>Online</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>Chyba</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>Znova sa načítava natívne streamovacie jadro Xbox...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>Natívne streamovacie jadro Xbox bolo znova načítané.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>Opätovné načítanie streamovania zlyhalo:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>HTTPS endpoint pre streamovanie: </value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>Vypnuté</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>Profil transkódovania</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>Vypnuté</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>Prehrať nasledujúce</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>Neznámy</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>Informácie poskytol</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>Pozícia</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>Rozlíšenie</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>Rýchlosť prehrávania</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Hlasitosť</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>Stlmené</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>Vyrovnávacia pamäť</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>Navigovať v histórii</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>Prepnúť režim celej obrazovky</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>Zobraziť skratky</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>Pomocník pre gamepad</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>Upraviť hlasitosť</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>Zapnúť/vypnúť stlmenie</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>Upraviť veľkosť titulkov</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>Upraviť rýchlosť prehrávania</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>Zobraziť informačné menu</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>Zobraziť menu rýchlosti prehrávania</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>Zobraziť menu štatistík</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>Ovládanie gamepadu</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>Ľavá páčka / Smerový ovládač: Navigácia
+A: Vybrať
+B: Späť
+X: Pomocník pre gamepad
+LB / RB, LT / RT: Zmeniť sekciu
+
+Prehrávač:
+X / Ponuka: Prehrať / Pozastaviť
+Y: Mierka videa
+LB / RB: Titulky / Zvuk
+Zobraziť: Rýchlosť prehrávania
+Pravá páčka: Posun / Hlasitosť</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Zavrieť</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Uložiť</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Zrušiť</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>Vyberte farbu titulkov</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>Vyberte farbu pozadia titulkov</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>Vyberte farbu obrysu titulkov</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>Žiadne</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Označiť ako pozreté</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Povoliť upozornenia</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>Séria</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>Epizóda</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>Zobraziť streamy</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Viac</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>Zadajte platné číslo série a epizódy.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>Táto epizóda nie je dostupná.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>Séria bola označená ako pozretá.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>Séria bola označená ako nepozretá.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>Pridajte si ho do knižnice a dostanete upozornenie, keď bude k dispozícii.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>Upozornenia sú zakázané.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>Upozornenia sú povolené.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>Odznačiť ako pozreté</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>Označiť ako pozreté</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>Zakázať upozornenia</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>Povoliť upozornenia</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>Kopírovať odkaz na stream</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>Odkaz na stream bol skopírovaný do schránky.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>Kopírovať odkaz na stiahnutie videa</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>Odkaz na stiahnutie videa bol skopírovaný do schránky.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>Kopírovať magnetický odkaz</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>Magnetický odkaz bol skopírovaný do schránky.</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>Nie je k dispozícii žiadny odkaz na stream na zdieľanie.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Páči sa mi</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Milujem</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>Páči sa mi</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>Zrušiť „Páči sa mi“</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>Milujem</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>Zrušiť „Milujem“</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>Hodnotenie bolo uložené.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>Vaše hodnotenie sa nepodarilo načítať.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>Vaše hodnotenie sa nepodarilo uložiť.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>História hľadania</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Vymazať históriu</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>Priamy HTTP stream</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>Načítava sa HTTP stream...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>Prehráva sa priamy HTTP stream.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>Magnetický odkaz</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>Načítavajú sa metadáta torrentu...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>Prehrávanie magnetického odkazu zlyhalo:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>Video sa streamuje ešte pred dokončením sťahovania torrentu.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0} externých titulkov je pripravených.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>Prehrávanie torrentu sa nespustilo. Skontrolujte dostupnosť peerov a skúste to znova.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>Prehrávanie bolo zastavené.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>Vložený odkaz sa nepodarilo prehrať:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>Chyba prehrávania, skúste znova</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>Katalóg sa ešte načítava...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>Pre katalógy neboli vyžiadané žiadne doplnky!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>Vybrať katalóg</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>Tento doplnok nevrátil žiadny obsah.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>Obsah sa nepodarilo načítať, vyskytla sa chyba.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>Momentálne ste offline</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>Nebol vybraný žiadny katalóg!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>Načítava sa ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>Načítava sa manifest doplnku</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>Doplnok nainštalovaný!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>Počas pridávania doplnku došlo k chybe</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>Doplnok na tejto adrese nie je dostupný. Skontrolujte URL a pripojenie a skúste to znova.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>Táto adresa nevrátila platný manifest doplnku. Skontrolujte URL a skúste to znova.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>Adresa doplnku musí začínať https://. Skontrolujte URL a skúste to znova.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>Odinštalovať tento doplnok</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>Nepodarilo sa otvoriť externý odkaz</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>Neplatný odkaz</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>Inštalovať</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>hľadať</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>Načítava sa ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>Vyhľadávanie zlyhalo</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>Neboli nájdené žiadne výsledky</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>načítava sa...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>Neboli nájdené žiadne streamy</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>Načítava sa ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>Vyžiadať nový odkaz</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>Platnosť vyprší o</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>Synchronizovať doplnky</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>Niečo sa pokazilo!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>Prehrať</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>Detaily</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>Zavrieť</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>Odstrániť</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>Nenašli sa žiadne prehrateľné streamy.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>Návrhy vyhľadávania</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>Zdieľať doplnok</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>Odkaz na doplnok bol skopírovaný do schránky.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>Na tomto Xboxe ste boli odhlásení.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>Uložené prihlásenie sa z tohto Xboxu nepodarilo odstrániť. Skúste to znova.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>Údaje účtu na tomto Xboxe sa nepodarilo vymazať. Skúste to znova.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>Odstrániť účet z tohto Xboxu</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>Prihlásiť sa</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>Registrácia</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Heslo</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Potvrďte heslo</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>Súhlasím s Podmienkami používania</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>Podmienky používania</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>Súhlasím so Zásadami ochrany osobných údajov</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Zásady ochrany osobných údajov</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Posielať mi novinky o produktoch Stremio (voliteľné)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Účet Stremio</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>Použiť QR kód</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Zadajte platnú e-mailovú adresu.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Zadajte heslo.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>Heslá sa nezhodujú.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>Ak chcete vytvoriť účet, prijmite Podmienky používania a Zásady ochrany osobných údajov.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>Overenie zlyhalo. Skontrolujte pripojenie a skúste to znova.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>Účet je pripojený. Knižnica a doplnky sú synchronizované.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>Kontroluje sa platforma behového prostredia.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>Táto zostava vyžaduje Xbox alebo vývojársky režim na počítači.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>Toto zariadenie nie je kompatibilné s požadovaným behovým prostredím.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>Pripravené.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>Vyrovnávacia pamäť torrentov vyžaduje aspoň {0} MiB voľného miesta na disku.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>Dočasné úložisko Xbox sa nepodarilo pripraviť.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>Prostriedky spúšťania sa nepodarilo bezpečne vyčistiť.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>Tento torrent neobsahuje podporované video.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>Časový limit načítania metadát torrentu vypršal. Skontrolujte sieť a dostupnosť peerov.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>Metadáta torrentu sa nepodarilo načítať.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: Do vyrovnávacej pamäte sa načítavajú prvé a posledné časti torrentu.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>Čaká sa na časti torrentu v mieste prehrávania.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>Vyrovnávacia pamäť je pripravená; prehrávanie pokračuje.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>Internetové pripojenie sa prerušilo; relácia torrentu a aktuálna vyrovnávacia pamäť zostávajú zachované.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>Internetové pripojenie je dostupné.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>Internetové pripojenie je obnovené; aktualizuje sa vyhľadávanie peerov cez trackery a DHT.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>Internetové pripojenie je obnovené; vyhľadávanie peerov bolo aktualizované.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>Internetové pripojenie je obnovené; vyhľadávanie peerov stále prebieha.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>Pripojenie je obnovené, ale vyhľadávanie peerov torrentu sa nepodarilo aktualizovať.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>Pripojenie je obnovené, ale zatiaľ sa nenašli žiadne použiteľné peery torrentu; skúša sa to znova.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>Peery torrentu a rýchlosť sťahovania sú opäť dostupné.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>Stav vyrovnávacej pamäte torrentov sa nepodarilo prečítať ani bezpečne zastaviť.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>Vyrovnávacia pamäť torrentov s veľkosťou {0} MiB je plná a žiadnu nepripnutú položku nemožno bezpečne vyradiť.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>Streamovanie sa zastavilo, pretože sa dosiahol limit úložiska relácie torrentu.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>Dočasné prostriedky torrentu sa nepodarilo bezpečne vyčistiť.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>Prostriedky aplikácie sa nepodarilo bezpečne vyčistiť.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>Chyba</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>Stav</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>Správa</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>Sťahovanie</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>Peery</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>Vyrovnávacia pamäť:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>Stiahnuté</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>Veľkosť vyrovnávacej pamäte</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>Relácie</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>Pretočiť na začiatok</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>Pretočiť na začiatok</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>Zisťujú sa informácie o videu…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>Pripája sa k zdrojom…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>Čaká sa na dáta videa…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>Návrat na uloženú pozíciu…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>Načítava sa vybraná pozícia…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>Rýchlosť sťahovania</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>Peery (pripojené / známe)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>Stiahnuté v tejto relácii</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>Pridelená vyrovnávacia pamäť / limit</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>Overené dáta vo vyrovnávacej pamäti</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>Peery odosielajúce dáta</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>Pripravené dáta v okne čítania</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>Vyrovnávacia pamäť hlásená prehrávačom</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>Vyradené časti</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>Znova stiahnuté časti</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>Vzhľad titulkov</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>Takto budú vyzerať vaše titulky.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>Veľkosť</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>Štýl</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>Tučné</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>Malé</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>Stredné</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>Veľké</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>Tieň</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>Tmavý</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>Kontrastný</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>Svetlý</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>Vlastný</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>Zmeny doplnkov boli synchronizované.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>Lokálny doplnok sa zmenil, ale synchronizácia účtu zlyhala.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>Účet bol obnovený. Knižnica a doplnky sú synchronizované.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>Uložená relácia vypršala. Prepojte účet znova.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>Účet sa nepodarilo synchronizovať. Môžete to skúsiť znova tu.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>Prepojenie účtu bolo zrušené.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>Knižnica a doplnky boli synchronizované.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>Synchronizácia účtu zlyhala. Skúste to znova.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>Uložené lokálne; synchronizácia knižnice sa zopakuje neskôr.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>Pred exportom údajov prepojte svoj účet Stremio.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>Exportované údaje sa nepodarilo otvoriť.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>Používateľské údaje sa nepodarilo exportovať. Skúste to znova.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>Pred prihlásením na odber kalendára prepojte svoj účet Stremio.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>Pre tento deň nie sú žiadne nové epizódy</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>Stránku na obnovenie hesla sa nepodarilo otvoriť.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Pred pripojením Trakt prepojte svoj účet Stremio.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>Vaša relácia Stremio vypršala. Prepojte účet znova.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Scrobbling Trakt bol odpojený.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Účet Stremio nemá platný identifikátor používateľa.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Stránku na overenie Trakt sa nepodarilo otvoriť.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>Dokončite overenie Trakt v prehliadači a potom sa vráťte sem.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Trakt sa nepodarilo aktualizovať. Skúste to znova.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Overenie Trakt ešte nebolo dokončené.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Scrobbling Trakt je pripojený.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Stav Trakt sa nepodarilo obnoviť. Vráťte sa a skúste to znova.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Odber kalendára Stremio bol otvorený.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>Odber kalendára sa nepodarilo otvoriť.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>Neboli nájdené žiadne streamy. Nainštalujte doplnok, ktorý poskytuje tento titul.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>Dostupné streamy: {0}</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{0} z {1} streamov</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>Prehrať URL/Magnet odkaz</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>Začnite pozerať film alebo seriál a zobrazí sa tu.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>Synchronizovať účet</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>Podrobnosti o chybe</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>Zhrnutie</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>Epizódy</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>Epizódy</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 sekunda</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 sekundy</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  do  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>Medzerník</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Nastavenia</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>Doplnky</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>Odinštalovať</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>Nastaviť</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>Špeciál</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>Séria {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>Epizóda {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>Epizóda</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>Seriál</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>Kanál</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>Televízny kanál</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>Iné</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Otvoriť nastavenia profilu</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Typ obsahu</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Katalóg</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Upútavka</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pridať do knižnice</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Zobraziť</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Farba titulkov</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Farba pozadia titulkov</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Farba obrysu titulkov</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Prepnúť režim celej obrazovky</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Pozícia prehrávania</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Prehrať alebo pozastaviť</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Stlmiť</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Hlasitosť</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Rýchlosť prehrávania</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Titulky</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Zvukové stopy</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Mierka videa</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Ďalšie možnosti prehrávania</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Otvoriť úplné podrobnosti o chybe</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pridať do knižnice</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Späť na epizódy</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Poskytovateľ streamov</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence nie je v kontajneri aplikácie Xbox k dispozícii.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Pozastavenie a ukončenie aplikácie spravuje Xbox.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Externé prehrávače pre počítač nie sú v kontajneri aplikácie Xbox k dispozícii.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Hardvérové dekódovanie na Xboxe spravuje Media Foundation.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Ovládacie prvky spracovania Nvidia pre počítač nie sú v kontajneri aplikácie Xbox k dispozícii.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Režim videa vyberá Xbox Media Foundation.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation neumožňuje prepísať štýly ASS.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Natívne jadro Xbox nepoužíva URL externého streamovacieho servera.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>Zobraziť všetko: {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>Pridať do knižnice</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>Odstrániť z knižnice</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>Označiť epizódu ako pozretú</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>Označiť epizódu ako nepozretú</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>Účet je pripojený. Synchronizácia zlyhala; ak to chcete skúsiť znova, vyberte „Synchronizovať účet“.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Všetky</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>Všetko</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>Anonymný používateľ</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Vymazať hľadanie</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>Schránka neobsahuje platnú adresu URL ani magnetický odkaz.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>Komunita</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>Nainštalované</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>Vaša knižnica je prázdna. Pridajte film alebo seriál z jeho stránky s podrobnosťami.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>Vybraným filtrom nezodpovedajú žiadne položky knižnice.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>Prihlásiť sa / Registrácia</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>Dokončenie prehrávania sa nepodarilo uložiť. Skúste to znova.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>Informácie o prehrávaní</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>Orezať</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>Prispôsobiť</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>Roztiahnuť</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>hľadať</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>Vyberte epizódu na zobrazenie streamov.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>Štatistiky</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>Zapnúť/vypnúť titulky</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>Mierka videa</value>
+  </data>
+</root>

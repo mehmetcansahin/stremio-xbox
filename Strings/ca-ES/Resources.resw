@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Inici</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Descobrir</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Biblioteca</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Calendari</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Complements</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Configuració</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>Panell</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>Descobrir</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>Biblioteca</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>Calendari</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Complements</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Configuració</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Cerca o enganxa l'enllaç</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>cerca</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pantalla completa</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>Reintentar</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Reintentar</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>Continua mirant</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>Mirar Tot</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>Mirar Tot</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>Mirar Tot</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>Popular - Pel·lícula</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>Popular - Sèries</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>Pel·lícula</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>Sèries</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>Popular</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>Destacat</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>Gènere</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>Tot</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>Pel·lícula</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>Sèries</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>Últim vist</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>més vist</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>vist</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>no vist</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>Instal·lat</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>Tot</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Cerca de complements</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ Afegir complement</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>Instal·lar</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>Configura</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>interfície</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>Reproductor</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>Streaming</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>Dreceres</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>Versió de l'Aplicació</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>Versió de Compilació</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>Versió del Servidor</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>Versió de la Shell</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>interfície</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>Reproductor</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>Streaming</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>Dreceres</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>Escanegeu el codi QR o obriu l'enllaç i, després, inicieu la sessió a Stremio.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>Obre al navegador</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Cancel·lar</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>Idioma de la interfície</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Tecla per sortir de la pantalla completa</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>Desenfoca la imatge dels episodis no vistos</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>Activa la compatibilitat amb el gamepad</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>Subtítols</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Idioma Predeterminat dels Subtítols</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Idioma Secundari dels Subtítols</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>Mida Predeterminada dels Subtítols</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>Àudio</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>So envoltant</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>Controls</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>Les tecles de fletxa et mouen en el temps</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>Reproducció automàtica</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>Reprodueix automàticament el pròxim episodi</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>Motor de torrent natiu de l'Xbox</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>En línia</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>Mida de la memòria cau</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>Perfil de Torrent</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>Per defecte</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>Ràpid</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>Diagnòstic del streaming</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>Navega entre menús</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>Vés a Cerca</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>Reproduir / Pausa</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>Avança / retrocedeix</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>Commuta els Subtítols</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Enrere</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  Tràiler</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Marca com a vist</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Comparteix</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>Streams</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>S'estan carregant els streams...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>Detalls de l'error</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>Gèneres</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>Elenc</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>Directors</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>Mirar</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt Scrobbling</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>Autenticar</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>Configuració del compte</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>Exporta dades d'usuari</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>Subscriu-te al calendari</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>Contactar suport</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>Codi font</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>Termes del servei</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>Política de Privacitat</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>Sol·licitar eliminació del compte</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>Canvia la contrasenya</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Mostra l'activitat de visualització a Discord</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>No disponible a l'Xbox</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>Pista d'Àudio Predeterminada</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>Episodi marcat com a vist.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>Episodi marcat com a no vist.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>Marcat com a vist.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>Marcat com a no vist.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>Marca com a vist</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>Marca com sense mirar</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>Perfil local de l'Xbox</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>Enllaceu el vostre compte de Stremio per sincronitzar la biblioteca i els complements.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>Enllaçar el compte</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>Autenticar</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>Tanca la sessió</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>Tanca sessió</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>Ajuda i comentaris</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>S'ha desat la configuració.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>S'ha desat. Reinicieu Stremio per aplicar l'idioma de la interfície.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>S'ha desat. El canvi de streaming s'aplicarà quan reinicieu Stremio.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>Commuta el Menú de Subtítols</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>Commuta el Menú d'Àudio</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>Ajustar el Retard dels Subtítols</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Apagat</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>No hi ha pistes de subtítols</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>No hi ha pistes d'àudio</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>Color dels subtítols</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>Color de fons dels subtítols</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>Color del contorn dels subtítols</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>Blanc</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>Groc</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>Transparent</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>Negre</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Les tecles de fletxa et mouen en el temps quan es manté premuda la tecla Shift</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>Reprodueix en segon pla</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>Avançat</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>Descodificació accelerada per maquinari</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>Aturar la reproducció quan es minimitzi</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>Negre</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>Blanc</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>Durada de la finestra emergent del següent vídeo</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>Desactivat</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 segons</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 segons</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 segons</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 segons</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 segons</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 segons</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 segons</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 segons</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 segons</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 segons</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 segons</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 segons</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 segons</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 segons</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 segons</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 segons</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 segons</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 segons</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>A continuació</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>El següent episodi està a punt.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>Mira ara</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>Descartar</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>Surt al tancar</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Gestionat per l'Xbox</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>Reprodueix en un reproductor extern</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>Desactivat</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Processament de vídeo amb GPU Nvidia</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>Mode de vídeo</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>Per defecte</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>Estil dels subtítols ASS</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>URL del servidor de transmissió: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>Motor natiu de l'Xbox</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>Estat</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>Afegir URL</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>Recarrega</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>S'està recarregant</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>En línia</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>S'està recarregant el motor de streaming natiu de l'Xbox...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>S'ha recarregat el motor de streaming natiu de l'Xbox.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>Ha fallat la recàrrega del streaming:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>Endpoint de transmissió HTTPS: </value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>Desactivat</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>Perfil de transcodificació</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>Desactivat</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>Reproduir Següent</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>Desconegut</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>Informació proporcionada per</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>Posició</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>Resolució</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>Velocitat de reproducció</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Volum</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>Silenciat</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>Memòria intermèdia</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>Navega per l'historial</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>Commuta la Pantalla Completa</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>Mostrar Dreceres</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>Guia del gamepad</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>Ajusta el volum</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>Commuta el Silenci</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>Ajustar la Mida dels Subtítols</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>Ajusta la velocitat de reproducció</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>Commuta el Menú d'informació</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>Commuta el Menú de Velocitat de Reproducció</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>Commuta el Menú d'Estadístiques</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>Controls del gamepad</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>Palanca esquerra / Creueta: Navega
+A: Selecciona
+B: Enrere
+X: Guia del gamepad
+LB / RB, LT / RT: Canvia de secció
+
+Reproductor:
+X / Menú: Reproduir / Pausa
+Y: Escala del vídeo
+LB / RB: Subtítols / Àudio
+Visualització: Velocitat de reproducció
+Palanca dreta: Avança-retrocedeix / Volum</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Tanca</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Desa</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel·lar</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>Tria un color:</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>Tria un color:</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>Tria un color:</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>Cap</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Marca com a vist</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Activa les notificacions</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>Temporada</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>Episodi</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>Mostra streams</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Més</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>Introduïu un número de temporada i d'episodi vàlid.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>Aquest episodi no està disponible.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>Temporada marcada com a vista.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>Temporada marcada com a no vista.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>Afegiu-lo a la vostra Biblioteca per rebre una notificació un cop estigui disponible.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>S'han desactivat les notificacions.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>S'han activat les notificacions.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>Marca com sense mirar</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>Marca com a vist</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>Desactiva les notificacions</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>Activa les notificacions</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>Copia enllaç de l'stream</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>S'ha copiat l'enllaç de l'stream al porta-retalls.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>Copia l'enllaç de descàrrega del vídeo</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>S'ha copiat l'enllaç de descàrrega del vídeo al porta-retalls.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>Copia enllaç magnètic</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>L'enllaç magnètic s'ha copiat al porta-retalls</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>No hi ha cap enllaç d'stream per compartir.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>M'agrada</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>M'encanta</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>M'agrada</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>Ja no m'agrada</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>M'encanta</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>Ja no m'encanta</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>S'ha desat la valoració.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>No s'ha pogut carregar la vostra valoració.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>No s'ha pogut desar la vostra valoració.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>Historial de cerques</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Neteja l’historial</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>Stream HTTP directe</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>S'està carregant l'stream HTTP...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>S'està reproduint l'stream HTTP directe.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>Enllaç magnètic</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>S'estan carregant les metadades del torrent...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>Ha fallat la reproducció de l'enllaç magnètic:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>El vídeo es reprodueix en temps real abans que es completi la baixada del torrent.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>Hi ha {0} subtítols externs preparats.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>La reproducció del torrent no s’ha iniciat. Comprova la disponibilitat de parells i torna-ho a provar.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>La reproducció s’ha aturat.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>No s'ha pogut reproduir l'enllaç enganxat:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>Error de reproducció, torneu-ho a provar</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>El catàleg encara s'està carregant...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>No s'han demanat complements per als catàlegs!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>Selecciona catàleg</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>Aquest complement ha retornat un contingut buit.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>El contingut no s'ha carregat, s'ha produït un error.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>Ara esteu fora de línia</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>Cap catàleg seleccionat!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>Carregant ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>Carregant manifest del complement</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>Complement instal·lat!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>S'ha produït un error en afegir un complement</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>No s'ha pogut accedir al complement d'aquesta adreça. Comproveu l'URL i la connexió i torneu-ho a provar.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>Aquesta adreça no ha retornat un manifest de complement vàlid. Comproveu l'URL i torneu-ho a provar.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>L'adreça del complement ha de començar per https://. Comproveu l'URL i torneu-ho a provar.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>Desinstal·la aquest complement</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>No s'ha pogut obrir l'enllaç extern</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>Enllaç invàlid</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>Instal·lar</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>cerca</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>Carregant ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>La cerca ha fallat</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>No s'han trobat resultats</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>carregant ...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>No s'ha trobat cap stream</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>Carregant ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>Demana un enllaç nou</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>Caduca en</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>Sincronitza complements</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>Alguna cosa ha anat malament!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>Reprodueix</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>Detalls</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>Descartar</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>Elimina</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>No s'ha trobat cap stream reproduïble.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>Suggeriments de cerca</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>Comparteix el complement</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>S'ha copiat l'enllaç del complement al porta-retalls.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>S'ha tancat la sessió en aquesta Xbox.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>No s'ha pogut eliminar l'inici de sessió desat d'aquesta Xbox. Torna-ho a provar.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>No s'han pogut esborrar les dades del compte d'aquesta Xbox. Torna-ho a provar.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>Elimina el compte d'aquesta Xbox</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>Inicia sessió</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>Registra't</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Correu electrònic</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Contrasenya</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Confirma la contrasenya</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>Accepto els Termes del servei</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>Termes del servei</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>Accepto la Política de Privacitat</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Política de Privacitat</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Vull rebre les novetats dels productes de Stremio (opcional)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Compte de Stremio</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>Utilitza el codi QR</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Introduïu una adreça electrònica vàlida.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Introduïu la contrasenya.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>Les contrasenyes no coincideixen.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>Accepteu els Termes del servei i la Política de Privacitat per crear un compte.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>Ha fallat l'autenticació. Comproveu la connexió i torneu-ho a provar.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>Compte connectat. La biblioteca i els complements estan sincronitzats.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>S'està comprovant la plataforma d'execució.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>Aquesta compilació requereix l'Xbox o el mode de desenvolupament d'escriptori.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>Aquest dispositiu no és compatible amb l'entorn d'execució necessari.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>A punt.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>Calen almenys {0} MiB d'espai lliure al disc per a la memòria cau del torrent.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>No s'ha pogut preparar l'emmagatzematge temporal de l'Xbox.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>No s'han pogut netejar de manera segura els recursos d'inici.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>Aquest torrent no conté cap vídeo compatible.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>S'ha esgotat el temps d'espera de les metadades del torrent. Comproveu la xarxa i la disponibilitat de parells.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>No s'han pogut carregar les metadades del torrent.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: s'estan emmagatzemant a la memòria intermèdia les primeres i les últimes peces del torrent.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>S'estan esperant les peces del torrent a la posició de reproducció.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>La memòria intermèdia està a punt; la reproducció continua.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>S'ha perdut la connexió a Internet; es conserven la sessió del torrent i la memòria intermèdia actual.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>La connexió a Internet està disponible.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>La connexió a Internet s'ha restablert; s'està actualitzant la cerca de parells per tracker i DHT.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>La connexió a Internet s'ha restablert; s'ha actualitzat la cerca de parells.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>La connexió a Internet s'ha restablert; la cerca de parells continua.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>La connexió s'ha restablert, però no s'ha pogut actualitzar la cerca de parells del torrent.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>La connexió s'ha restablert, però encara no s'han trobat parells del torrent utilitzables; s'està tornant a provar.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>Els parells del torrent i la velocitat de baixada tornen a estar disponibles.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>No s'ha pogut llegir ni aturar de manera segura l'estat de la memòria cau del torrent.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>La memòria cau del torrent de {0} MiB és plena i no es pot descartar de manera segura cap element no fixat.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>S'ha aturat el streaming perquè s'ha arribat al límit d'emmagatzematge de la sessió del torrent.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>No s'han pogut netejar de manera segura els recursos temporals del torrent.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>No s'han pogut netejar de manera segura els recursos de l'aplicació.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>Estat</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>Missatge</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>Baixades</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>Usuaris connectats</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>Emmagatzemat:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>Baixat</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>Mida de la memòria cau</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>Sessions</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>Rebobina al principi</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>Rebobina al principi</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>S'està cercant la informació del vídeo…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>S'està connectant a les fonts…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>S'estan esperant les dades del vídeo…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>S'està tornant a la posició desada…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>S'està carregant la posició seleccionada…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>Velocitat de baixada</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>Parells (connectats / coneguts)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>Baixat en aquesta sessió</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>Memòria cau assignada / límit</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>Dades verificades a la memòria cau</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>Parells que envien dades</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>Dades a punt a la finestra de lectura</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>Memòria intermèdia segons el reproductor</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>Peces descartades</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>Peces baixades de nou</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>Aparença dels subtítols</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>Els subtítols es veuran així.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>Mida</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>Estil</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>Negreta</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>Petita</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>Mitjana</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>Gran</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>Ombra</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>Fosc</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>Contrast</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>Clar</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>Personalitzat</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>S'han sincronitzat els canvis dels complements.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>El complement local ha canviat, però ha fallat la sincronització del compte.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>S'ha restaurat el compte. La biblioteca i els complements estan sincronitzats.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>La sessió desada ha caducat. Torneu a enllaçar el compte.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>No s'ha pogut sincronitzar el compte. Podeu tornar-ho a provar des d'aquí.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>S'ha cancel·lat l'enllaç del compte.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>S'han sincronitzat la biblioteca i els complements.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>Ha fallat la sincronització del compte. Torneu-ho a provar.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>S'ha desat localment; la sincronització de la biblioteca es tornarà a provar més tard.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>Enllaceu el vostre compte de Stremio abans d'exportar les dades.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>No s'han pogut obrir les dades exportades.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>No s'han pogut exportar les dades d'usuari. Torneu-ho a provar.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>Enllaceu el vostre compte de Stremio abans de subscriure-us al calendari.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>No hi ha nous episodis per a aquest dia</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>No s'ha pogut obrir la pàgina de restabliment de la contrasenya.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Enllaceu el vostre compte de Stremio abans de connectar Trakt.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>La vostra sessió de Stremio ha caducat. Torneu a enllaçar el compte.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>S'ha desconnectat l'scrobbling de Trakt.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>El compte de Stremio no té cap identificador d'usuari vàlid.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>No s'ha pogut obrir la pàgina d'autenticació de Trakt.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>Completeu l'autenticació de Trakt al navegador i, després, torneu aquí.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>No s'ha pogut actualitzar Trakt. Torneu-ho a provar.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>L'autenticació de Trakt encara no s'ha completat.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>L'scrobbling de Trakt està connectat.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>No s'ha pogut actualitzar l'estat de Trakt. Torneu aquí per tornar-ho a provar.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>S'ha obert la subscripció al calendari de Stremio.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>No s'ha pogut obrir la subscripció al calendari.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>No s'ha trobat cap stream. Instal·leu un complement que ofereixi aquest títol.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>{0} streams disponibles</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{0} de {1} streams</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>Reprodueix URL/Enllaç magnètic</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>Comenceu a mirar una pel·lícula o una sèrie i apareixerà aquí.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>Sincronitza el compte</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>Detalls de l'error</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>Resum</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>Episodis</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>Episodis</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 segon</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 segons</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  a  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>Espai</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Configuració</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>Complements</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>Desinstal·la</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>Configura</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>Especial</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>Temporada {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>Episodi {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>Episodi</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>Pel·lícula</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>Sèries</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>Canal</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>Canal de TV</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>Altres</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Obre la configuració del perfil</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Tipus de contingut</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Catàleg</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tràiler</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Afegir a la Biblioteca</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Mirar</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Color dels subtítols</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Color de fons dels subtítols</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Color del contorn dels subtítols</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Commuta la Pantalla Completa</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Posició de reproducció</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Reprodueix o posa en pausa</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Silenciar</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Volum</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Velocitat de reproducció</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Subtítols</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Pistes d'Àudio</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Escala del vídeo</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Més opcions de reproducció</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Obre els detalls complets de l'error</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Afegir a la Biblioteca</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Torna als episodis</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Proveïdor de streams</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence no està disponible al contenidor de l'aplicació de l'Xbox.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>L'Xbox gestiona la suspensió i la finalització de l'aplicació.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Els reproductors externs d'escriptori no estan disponibles al contenidor de l'aplicació de l'Xbox.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Media Foundation gestiona la descodificació per maquinari a l'Xbox.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Els controls de processament d'escriptori de Nvidia no estan disponibles al contenidor de l'aplicació de l'Xbox.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation selecciona el mode de vídeo.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation no permet substituir l'estil dels subtítols ASS.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>El motor natiu de l'Xbox no utilitza cap URL de servidor de streaming extern.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>Mostra-ho tot: {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>Afegir a la Biblioteca</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>Elimina de la Biblioteca</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>Marca l'episodi com a vist</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>Marca l'episodi com a no vist</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>Compte connectat. Ha fallat la sincronització; seleccioneu «Sincronitza el compte» per tornar-ho a provar.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tot</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>Tot</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>Usuari anònim</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Esborra la cerca</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>El porta-retalls no conté cap URL ni enllaç magnètic vàlid.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>Comunitat</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>Instal·lat</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>La vostra biblioteca és buida. Afegiu una pel·lícula o una sèrie des de la seva pàgina de detalls.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>Cap element de la biblioteca no coincideix amb els filtres seleccionats.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>Inicia sessió / Registra't</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>No s'ha pogut desar la finalització de la reproducció. Torneu-ho a provar.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>Informació de reproducció</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>Retalla</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>Ajusta</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>Estira</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>cerca</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>Seleccioneu un episodi per veure els streams.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>Estadístiques</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>Commuta els Subtítols</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>Escala del vídeo</value>
+  </data>
+</root>

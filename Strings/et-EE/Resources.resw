@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Kodu</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Avasta</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Teek</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Kalender</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Laiendused</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Seaded</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>Kodu</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>Avasta</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>Teek</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>Kalender</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Laiendused</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Seaded</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Otsi või kleebi link</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>otsi</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Täisekraan</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>Proovi uuesti</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Proovi uuesti</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>Jätka vaatamist</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>Vaata kõiki</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>Vaata kõiki</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>Vaata kõiki</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>Populaarne - Film</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>Populaarne - Seriaal</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>Seriaal</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>Populaarne</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>Esiletõstetud</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>Žanr</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>Kõik</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>Seriaal</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>viimati vaadatud</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>enim vaadatud</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>vaadatud</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>pole vaadatud</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>Paigaldatud</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>Kõik</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Otsi laiendusi</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ Lisa laiendus</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>Paigalda</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>Seadista</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>Üldine</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>liides</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>Pleier</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>Voogedastus</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>Otseteed</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>Rakenduse versioon</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>Järgu versioon</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>Serveri versioon</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>Kesta versioon</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>Üldine</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>liides</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>Pleier</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>Voogedastus</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>Otseteed</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>Skanni QR-kood või ava link ja logi seejärel Stremiosse sisse.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>Ava veebilehitsejas</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Tühista</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>Kasutajaliidese keel</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Escape nupp välju täisekraanilt</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>Hägusta vaatamata osade pildid</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>Luba gamepad-i toetus</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>Subtiitrid</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Eelistatud subtiitrite keel</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Teisene subtiitrite keel</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>Eelistatud subtiitrite suurus</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>Heli</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>Ruumiline heli</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>Juhtnupud</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>Nooleklahvide abil ajas edasi-tagasi liikumine</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>Automaatne esitamine</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>Automaatne järgmise osa esitamine</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>Sisseehitatud Xboxi torrentimootor</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>Võrgus</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>Vahemälu suurus</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>Torrentiprofiil</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>Tavaline</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>Kiire</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>Voogedastuse diagnostika</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>Navigeeri menüüde vahel</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>Mine otsingu juurde</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>Esita / Pane pausile</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>Keri edasi / tagasi</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>Subtiitrid sisse/välja</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tagasi</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  Treiler</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Märgi vaadatuks</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Jaga</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>Vood</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>Voogude laadimine...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>Vea üksikasjad</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>Žanrid</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>Näitlejad</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>Lavastajad</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>Näita</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt jälgimine</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>Autendi</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>Konto seaded</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>Ekspordi kasutaja-andmed</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>Telli kalender</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>Võta ühendust toega</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>Lähtekood</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>Kasutustingimused</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>Privaatsuspoliitika</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>Nõua konto kustutamist</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>Muuda parooli</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Näita vaatamistegevust Discordis</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Pole Xboxis saadaval</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>Vaikimisi helirada</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>Osa märgiti vaadatuks.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>Osa märgiti mittevaadatuks.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>Märgiti vaadatuks.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>Märgiti mittevaadatuks.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>Märgi vaadatuks</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>Märgi mittevaadatuks</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>Kohalik Xboxi profiil</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>Seo oma Stremio konto, et sünkroonida teeki ja laiendusi.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>Seo konto</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>Autendi</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>Logi välja</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>Logi välja</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>Abi ja tagasiside</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Seaded salvestati.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>Salvestatud. Liidese keele rakendamiseks taaskäivita Stremio.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>Salvestatud. Voogedastuse muudatus jõustub pärast Stremio taaskäivitamist.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>Subtiitrite menüü</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>Vali helirada</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>Muuda subtiitrite viivitust</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Väljas</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>Subtiitrirajad puuduvad</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>Helirajad puuduvad</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>Subtiitrite värv</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>Subtiitrite taustavärv</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>Subtiitrite piirjoone värv</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>Valge</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>Kollane</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>Läbipaistev</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>Must</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Nooleklahvide abil ajas liikumine, kui Shift-klahv on all</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>Esita taustal</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>Täpsemalt</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>Riistvarakiirendusega dekodeerimine</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>Peata esitus, kui aken on minimeeritud</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>Must</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>Valge</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>Järgmise video hüpikakna kestus</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>Keelatud</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 sekundit</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 sekundit</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 sekundit</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 sekundit</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 sekundit</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 sekundit</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 sekundit</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 sekundit</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 sekundit</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 sekundit</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 sekundit</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 sekundit</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 sekundit</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 sekundit</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 sekundit</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 sekundit</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 sekundit</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 sekundit</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>Järgmine</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>Järgmine osa on valmis.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>Vaata kohe</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>Loobu</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>Välju sulgemisel</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Haldab Xbox</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>Esita välises pleieris</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>Keelatud</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Nvidia GPU videotöötlus</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>Videorežiim</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>Tavaline</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>Kujunda ASS-subtiitrid</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>Voogesituse serveri URL:</value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>Sisseehitatud Xboxi mootor</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>Olek</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>Lisa URL</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>Laadi uuesti</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>Laaditakse uuesti</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>Võrgus</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>Viga</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>Sisseehitatud Xboxi voogedastusmootori uuesti laadimine...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>Sisseehitatud Xboxi voogedastusmootor laaditi uuesti.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>Voogedastuse uuesti laadimine ebaõnnestus:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>Voogesituse HTTPS lõpp-punkt:</value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>Keelatud</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>Transkodeerimise profiil</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>Keelatud</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>Esita järgmist</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>Tundmatu</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>Pakkuja:</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>Asukoht</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>Eraldusvõime</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>Esituse kiirus</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Helitugevus</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>Vaigistatud</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>Puhver</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>Liigu ajaloos</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>Täisekraan</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>Kuva otseteed</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>Mängupuldi juhend</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>Muuda helitugevust</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>Vaigistus sisse/välja</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>Muuda subtiitrite suurust</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>Muuda esituse kiirust</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>Info menüü</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>Esituskiiruse menüü</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>Statistika menüü</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>Mängupuldi juhtnupud</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>Vasak juhtkang / suunanupp: Liigu
+A: Vali
+B: Tagasi
+X: Mängupuldi juhend
+LB / RB, LT / RT: Vaheta jaotist
+
+Pleier:
+X / Menüü: Esita / Pane pausile
+Y: Video suurus
+LB / RB: Subtiitrid / Heli
+Vaade: Esituse kiirus
+Parem juhtkang: Keri / Helitugevus</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Sulge</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Salvesta</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Tühista</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>Vali subtiitrite värv</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>Vali subtiitrite taustavärv</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>Vali subtiitrite piirjoone värv</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>Pole</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Märgi vaadatuks</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Luba teavitused</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>Hooaeg</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>Osa</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>Kuva edastusvood</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Veel</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>Sisesta kehtiv hooaja ja osa number.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>See osa pole saadaval.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>Hooaeg märgiti vaadatuks.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>Hooaeg märgiti mittevaadatuks.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>Lisa teeki, et saada teavitus, kui see on saadaval.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>Teavitused on keelatud.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>Teavitused on lubatud.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>Märgi mittevaadatuks</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>Märgi vaadatuks</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>Keela teavitused</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>Luba teavitused</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>Kopeeri voogesituslink</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>Voogesituslink kopeeriti lõikelauale.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>Kopeeri video allalaadimislink</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>Video allalaadimislink kopeeriti lõikelauale.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>Kopeeri magnetlink</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>Magnet link kopeeriti lõikelauale</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>Jagatavat voogesituslinki pole saadaval.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Meeldib</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Armastan</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>Meeldib</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>Ei meeldi enam</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>Armastan</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>Ei armasta enam</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>Hinnang salvestati.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>Sinu hinnangut ei õnnestunud laadida.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>Sinu hinnangut ei õnnestunud salvestada.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>Otsinguajalugu</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Tühjenda ajalugu</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>Otsene HTTP-voog</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>HTTP-voo laadimine...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>Esitatakse otsest HTTP-voogu.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>Magnetlink</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>Torrenti metaandmete laadimine...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>Magnetlingi esitamine ebaõnnestus:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>Videot voogesitatakse enne torrenti allalaadimise lõppu.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0} välist subtiitrit on valmis.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>Torrenti taasesitus ei alanud. Kontrollige võrgupartnerite saadavust ja proovige uuesti.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>Taasesitus peatati.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>Kleebitud linki ei õnnestunud esitada:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>Esituse viga, palun proovi uuesti</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>Kataloog veel laadimisel...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>Laiendusi kataloogide jaoks ei leitud!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>Vali kataloog</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>See laiendus tagastas tühja sisu.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>Sisu ei laaditud, ilmnes tõrge.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>Sa ei ole hetkel võrgus</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>Kataloogi pole valitud!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>Laadimine ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>Laienduse manifesti laadimine</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>Laiendus on paigaldatud!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>Viga laienduse lisamisel</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>Selle aadressi laiendusega ei saadud ühendust. Kontrolli URL-i ja oma ühendust ning proovi uuesti.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>See aadress ei tagastanud kehtivat laienduse manifesti. Kontrolli URL-i ja proovi uuesti.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>Laienduse aadress peab algama https://. Kontrolli URL-i ja proovi uuesti.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>Eemalda see laiendus</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>Väline link ei avanenud</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>Vigane link</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>Paigalda</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>otsi</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>Laadimine ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>Otsing ebaõnnestus</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>Tulemusi ei leitud</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>laadimine...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>Vooge ei leitud</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>Laadimine ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>Küsi uus link</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>Aegub</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>Sünkrooni laiendused</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>Midagi läks valesti!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>Esita</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>Üksikasjad</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>Loobu</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>Eemalda</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>Esitatavaid vooge ei leitud.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>Otsingusoovitused</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>Jaga laiendust</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>Laienduse link kopeeriti lõikelauale.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>Sellest Xboxist välja logitud.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>Salvestatud sisselogimist ei õnnestunud sellest Xboxist eemaldada. Proovi uuesti.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>Selle Xboxi kontoandmeid ei õnnestunud kustutada. Proovi uuesti.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>Eemalda konto sellest Xboxist</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>Logi sisse</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>Registreeru</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>E-post</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Parool</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Kinnita parool</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>Nõustun kasutustingimustega</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>Kasutustingimused</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>Nõustun privaatsuspoliitikaga</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Privaatsuspoliitika</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Saada mulle Stremio tooteuudiseid (valikuline)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Stremio konto</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>Kasuta QR-koodi</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Sisesta kehtiv e-posti aadress.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Sisesta oma parool.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>Paroolid ei ühti.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>Konto loomiseks nõustu kasutustingimuste ja privaatsuspoliitikaga.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>Autentimine ebaõnnestus. Kontrolli oma ühendust ja proovi uuesti.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>Konto on ühendatud. Teek ja laiendused on sünkroonitud.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>Käituskeskkonna kontrollimine.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>See järk nõuab Xboxi või lauaarvuti arendusrežiimi.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>See seade ei ühildu nõutava käituskeskkonnaga.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>Valmis.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>Torrenti vahemälu jaoks on vaja vähemalt {0} MiB vaba kettaruumi.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>Ajutist Xboxi salvestusruumi ei õnnestunud ette valmistada.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>Käivitusressursse ei õnnestunud turvaliselt puhastada.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>See torrent ei sisalda toetatud videot.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>Torrenti metaandmete laadimine aegus. Kontrolli võrku ja võrgupartnerite saadavust.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>Torrenti metaandmeid ei õnnestunud laadida.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: Puhverdatakse torrenti esimesi ja viimaseid tükke.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>Oodatakse torrenti tükke esituskohas.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>Puhver on valmis; taasesitus jätkub.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>Internetiühendus katkes; torrenti seanss ja praegune puhver säilitatakse.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>Internetiühendus on saadaval.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>Internetiühendus on taastunud; võrgupartnerite otsingut trackeri ja DHT kaudu värskendatakse.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>Internetiühendus on taastunud; võrgupartnerite otsingut värskendati.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>Internetiühendus on taastunud; võrgupartnerite otsing veel käib.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>Ühendus on taastunud, kuid torrenti võrgupartnerite otsingut ei õnnestunud värskendada.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>Ühendus on taastunud, kuid kasutatavaid torrenti võrgupartnereid pole veel leitud; proovitakse uuesti.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>Torrenti võrgupartnerid ja allalaadimiskiirus on taas saadaval.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>Torrenti vahemälu olekut ei õnnestunud lugeda ega turvaliselt peatada.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>{0} MiB torrenti vahemälu on täis ja ühtegi kinnitamata üksust ei saa turvaliselt eemaldada.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>Voogesitus peatati, sest torrenti seansi salvestuspiirang saavutati.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>Ajutisi torrenti ressursse ei õnnestunud turvaliselt puhastada.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>Rakenduse ressursse ei õnnestunud turvaliselt puhastada.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>Viga</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>Olek</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>Sõnum</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>Allalaadimised</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>Partnerid</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>Puhverdatud:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>Alla laaditud</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>Vahemälu suurus</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>Seansid</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>Kerige algusesse</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>Kerige algusesse</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>Video teabe otsimine…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>Allikatega ühendamine…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>Videoandmete ootamine…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>Naasmine salvestatud kohta…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>Valitud koha laadimine…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>Allalaadimiskiirus</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>Partnerid (ühendatud / teadaolevad)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>Selles seansis alla laaditud</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>Vahemälu eraldus / piirang</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>Kinnitatud andmed vahemälus</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>Andmeid saatvad partnerid</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>Valmis andmed lugemisaknas</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>Pleieri teatatud puhver</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>Eemaldatud tükid</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>Uuesti alla laaditud tükid</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>Subtiitrite välimus</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>Nii näevad sinu subtiitrid välja.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>Suurus</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>Stiil</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>Rasvane</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>Väike</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>Keskmine</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>Suur</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>Vari</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>Tume</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>Kontrastne</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>Hele</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>Kohandatud</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>Laienduste muudatused on sünkroonitud.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>Kohalik laiendus muutus, kuid konto sünkroonimine ebaõnnestus.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>Konto on taastatud. Teek ja laiendused on sünkroonitud.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>Salvestatud seanss on aegunud. Seo konto uuesti.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>Kontot ei õnnestunud sünkroonida. Võid siit uuesti proovida.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>Konto sidumine tühistati.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>Teek ja laiendused on sünkroonitud.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>Konto sünkroonimine ebaõnnestus. Proovi uuesti.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>Salvestatud kohalikult; teegi sünkroonimist proovitakse hiljem uuesti.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>Seo oma Stremio konto enne andmete eksportimist.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>Eksporditud andmeid ei õnnestunud avada.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>Kasutaja andmeid ei õnnestunud eksportida. Proovi uuesti.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>Seo oma Stremio konto enne kalendri tellimist.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>Selleks päevaks pole uusi episoodi</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>Parooli lähtestamise lehte ei õnnestunud avada.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Seo oma Stremio konto enne Trakti ühendamist.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>Sinu Stremio seanss on aegunud. Seo konto uuesti.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Trakti jälgimine on lahti ühendatud.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Stremio kontol puudub kehtiv kasutajatunnus.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Trakti autentimislehte ei õnnestunud avada.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>Vii Trakti autentimine veebilehitsejas lõpule ja naase seejärel siia.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Trakti ei õnnestunud uuendada. Proovi uuesti.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Trakti autentimine pole veel lõpule viidud.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Trakti jälgimine on ühendatud.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Trakti olekut ei õnnestunud värskendada. Naase, et uuesti proovida.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Stremio kalendri tellimus avati.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>Kalendri tellimust ei õnnestunud avada.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>Vooge ei leitud. Paigalda laiendus, mis pakub seda pealkirja.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>Saadaolevaid vooge: {0}</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{0} voogu {1}-st</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>Esita URL/Magnet-link</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>Hakka vaatama filmi või seriaali ja see ilmub siia.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>Sünkrooni konto</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>Vea üksikasjad</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>Kokkuvõte</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>Osad</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>Osad</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 sekund</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 sekundit</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  kuni  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>Tühik</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Seaded</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>Laiendused</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>Desinstalleeri</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>Seadista</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>Eriosa</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>Hooaeg {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>Osa {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>Osa</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>Seriaal</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>Telekanal</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>Muu</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Ava profiili seaded</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Sisu tüüp</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Kataloog</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Treiler</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Lisa teeki</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Näita</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Subtiitrite värv</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Subtiitrite taustavärv</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Subtiitrite piirjoone värv</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Täisekraan</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Esituse asukoht</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Esita või pane pausile</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Vaigista</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Helitugevus</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Esituse kiirus</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Subtiitrid</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Helirajad</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Video suurus</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Veel esitusvalikuid</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Ava vea kõik üksikasjad</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Lisa teeki</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tagasi osade juurde</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Voo pakkuja</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Discord Rich Presence pole Xboxi rakenduse konteineris saadaval.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox haldab rakenduse peatamist ja sulgemist.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Lauaarvuti välised esitajad pole Xboxi rakenduse konteineris saadaval.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Riistvaralist dekodeerimist haldab Xboxis Media Foundation.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Nvidia lauaarvuti töötluse juhtelemendid pole Xboxi rakenduse konteineris saadaval.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Videorežiimi valib Xbox Media Foundation.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation ei võimalda ASS-subtiitrite stiili alistada.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Sisseehitatud Xboxi mootor ei kasuta välise voogedastusserveri URL-i.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>Vaata kõiki: {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>Lisa teeki</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>Eemalda teegist</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>Märgi osa vaadatuks</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>Märgi osa mittevaadatuks</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>Konto on ühendatud. Sünkroonimine ebaõnnestus; uuesti proovimiseks vali „Sünkrooni konto“.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Kõik</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>Kõik</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>Anonüümne kasutaja</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Tühjenda otsing</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>Lõikelaual ei ole kehtivat URL-i ega magnetlinki.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>Kogukond</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>Paigaldatud</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>Sinu teek on tühi. Lisa film või seriaal selle üksikasjade lehelt.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>Ükski teegi üksus ei vasta valitud filtritele.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>Logi sisse / Registreeru</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>Esituse lõpetamist ei õnnestunud salvestada. Proovi uuesti.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>Esituse teave</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>Kärbi</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>Mahuta</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>Venita</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>otsi</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>Voogude vaatamiseks vali osa.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>Statistika</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>Subtiitrid sisse/välja</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>Video suurus</value>
+  </data>
+</root>

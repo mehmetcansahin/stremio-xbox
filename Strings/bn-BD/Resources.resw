@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>হোম</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>আবিষ্কার করুন</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>লাইব্রেরি</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ক্যালেন্ডার</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>অ্যাড-অনস</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>সেটিংস</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>বোর্ড</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>আবিষ্কার করুন</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>লাইব্রেরি</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>ক্যালেন্ডার</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>অ্যাড-অনস</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>সেটিংস</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>অনুসন্ধান করুন বা লিংক পেস্ট করুন</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>খুঁজুন</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>পূর্ণ পর্দা</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>পুনরায় চেষ্টা করুন</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>পুনরায় চেষ্টা করুন</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>দেখা চালিয়ে যান</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>সব দেখুন</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>সব দেখুন</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>সব দেখুন</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>জনপ্রিয় - মুভি</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>জনপ্রিয় - সিরিজ</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>মুভি</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>সিরিজ</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>জনপ্রিয়</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>ফিচার্ড</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>ধরন</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>সব</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>মুভি</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>সিরিজ</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>শেষ দেখা</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>সবচেয়ে বেশি দেখা</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>দেখা হয়েছে</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>দেখা হয়নি</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>ইনস্টল করা হয়েছে</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>সব</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>অ্যাডঅন খুঁজুন</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ অ্যাডঅন যোগ করুন</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>ইনস্টল করুন</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>কনফিগার করুন</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>সাধারণ</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>ইন্টারফেস</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>প্লেয়ার</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>স্ট্রিমিং</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>শর্টকাট</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>অ্যাপ সংস্করণ</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>বিল্ড সংস্করণ</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>সার্ভার সংস্করণ</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>শেল সংস্করণ</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>সাধারণ</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>ইন্টারফেস</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>প্লেয়ার</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>স্ট্রিমিং</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>শর্টকাট</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>QR কোড স্ক্যান করুন বা লিঙ্কটি খুলুন, তারপর Stremio-তে লগ ইন করুন।</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>ব্রাউজারে খুলুন</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>বাতিল করুন</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>UI ভাষা</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Escape কী দিয়ে ফুলস্ক্রিন থেকে বের হন</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>না দেখা এপিসোডের ছবি ঝাপসা করুন</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>গেমপ্যাড সমর্থন সক্রিয় করুন</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>সাবটাইটেল</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>ডিফল্ট সাবটাইটেল ভাষা</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>দ্বিতীয় সাবটাইটেল ভাষা</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>ডিফল্ট সাবটাইটেলের আকার</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>অডিও</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>সারাউন্ড সাউন্ড</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>নিয়ন্ত্রণ</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>অ্যারো কী দিয়ে সময় পরিবর্তন করুন</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>অটো-প্লে</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>পরবর্তী এপিসোড স্বয়ংক্রিয়ভাবে চালান</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>নেটিভ Xbox টরেন্ট ইঞ্জিন</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>অনলাইন</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>ক্যাশের আকার</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>টরেন্ট প্রোফাইল</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>ডিফল্ট</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>দ্রুত</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>স্ট্রিমিং ডায়াগনস্টিকস</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>মেনুগুলির মধ্যে নেভিগেট করুন</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>সার্চে যান</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>চালান / বিরতি দিন</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>সামনে / পেছনে যান</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>সাবটাইটেল চালু/বন্ধ করুন</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ফেরত</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  ট্রেইলার</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>দেখা হিসেবে চিহ্নিত করুন</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>শেয়ার করুন</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>স্ট্রিম</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>স্ট্রিম লোড হচ্ছে...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>ত্রুটির বিবরণ</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>ধরন</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>অভিনয়ে</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>পরিচালক</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>দেখান</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt স্ক্রব্লিং</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>যাচাই করুন</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>অ্যাকাউন্ট সেটিংস</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>ব্যবহারকারীর ডেটা এক্সপোর্ট করুন</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>ক্যালেন্ডারে সাবস্ক্রাইব করুন</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>সমর্থন পরিষেবার সাথে যোগাযোগ করুন</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>সোর্স কোড</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>সেবার শর্তাবলী</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>গোপনীয়তা নীতি</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>অ্যাকাউন্ট মুছে ফেলার অনুরোধ করুন</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>পাসওয়ার্ড পরিবর্তন করুন</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Discord-এ দেখার কার্যকলাপ দেখান</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Xbox-এ উপলব্ধ নয়</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>ডিফল্ট অডিও ট্র্যাক</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>এপিসোডটি দেখা হিসেবে চিহ্নিত হয়েছে।</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>এপিসোডটি না দেখা হিসেবে চিহ্নিত হয়েছে।</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>দেখা হিসেবে চিহ্নিত হয়েছে।</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>না দেখা হিসেবে চিহ্নিত হয়েছে।</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>দেখা হিসেবে চিহ্নিত করুন</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>না দেখা হিসেবে চিহ্নিত করুন</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>স্থানীয় Xbox প্রোফাইল</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>আপনার লাইব্রেরি ও অ্যাড-অন সিঙ্ক করতে আপনার Stremio অ্যাকাউন্ট লিংক করুন।</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>অ্যাকাউন্ট লিংক করুন</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>যাচাই করুন</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>সাইন আউট করুন</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>লগ আউট</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>সহায়তা ও প্রতিক্রিয়া</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>সেটিংস সংরক্ষিত হয়েছে।</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>সংরক্ষিত হয়েছে। ইন্টারফেসের ভাষা প্রয়োগ করতে Stremio পুনরায় চালু করুন।</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>সংরক্ষিত হয়েছে। Stremio পুনরায় চালু করার পর স্ট্রিমিং পরিবর্তনটি কার্যকর হবে।</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>সাবটাইটেল মেনু চালু/বন্ধ করুন</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>অডিও মেনু টগল করুন</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>সাবটাইটেল বিলম্ব সমন্বয় করুন</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>বন্ধ</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>কোনো সাবটাইটেল ট্র্যাক নেই</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>কোনো অডিও ট্র্যাক নেই</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>সাবটাইটেল রং</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>সাবটাইটেল ব্যাকগ্রাউন্ড রং</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>সাবটাইটেল আউটলাইন রং</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>সাদা</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>হলুদ</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>স্বচ্ছ</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>কালো</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>শিফট কী ধরে রাখলে অ্যারো কী দিয়ে সময় পরিবর্তন করুন</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>পটভূমিতে চালান</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>উন্নত</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>হার্ডওয়্যার-অ্যাক্সিলারেটেড ডিকোডিং</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>মিনিমাইজ করা হলে প্লেব্যাক বিরতি দিন</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>কালো</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>সাদা</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>পরবর্তী ভিডিও পপআপ সময়কাল</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>নিষ্ক্রিয়</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 সেকেন্ড</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 সেকেন্ড</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 সেকেন্ড</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 সেকেন্ড</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 সেকেন্ড</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 সেকেন্ড</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 সেকেন্ড</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 সেকেন্ড</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 সেকেন্ড</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 সেকেন্ড</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 সেকেন্ড</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 সেকেন্ড</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 সেকেন্ড</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 সেকেন্ড</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 সেকেন্ড</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 সেকেন্ড</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 সেকেন্ড</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 সেকেন্ড</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>পরবর্তীতে</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>পরবর্তী এপিসোড প্রস্তুত।</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>এখন দেখুন</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>বাতিল করুন</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>বন্ধ করার সময় প্রস্থান করুন</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Xbox দ্বারা পরিচালিত</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>বাহ্যিক প্লেয়ারে চালান</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>নিষ্ক্রিয়</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Nvidia GPU ভিডিও প্রসেসিং</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>ভিডিও মোড</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>ডিফল্ট</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>ASS সাবটাইটেলে স্টাইল প্রয়োগ করুন</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>স্ট্রিমিং সার্ভারের URL:</value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>নেটিভ Xbox ইঞ্জিন</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>স্থিতি</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>URL যোগ করুন</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>পুনরায় লোড করুন</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>পুনরায় লোড হচ্ছে</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>অনলাইন</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>ত্রুটি</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>নেটিভ Xbox স্ট্রিমিং ইঞ্জিন পুনরায় লোড হচ্ছে...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>নেটিভ Xbox স্ট্রিমিং ইঞ্জিন পুনরায় লোড হয়েছে।</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>স্ট্রিমিং পুনরায় লোড করা যায়নি:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>স্ট্রিমিং HTTPS এন্ডপয়েন্ট:</value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>নিষ্ক্রিয়</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>ট্রান্সকোড প্রোফাইল</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>নিষ্ক্রিয়</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>পরবর্তীটি চালান</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>অজানা</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>তথ্য প্রদান করেছেন</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>অবস্থান</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>রেজোলিউশন</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>প্লেব্যাক গতি</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>ভলিউম</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>মিউট</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>বাফার</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>ইতিহাসে নেভিগেট করুন</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>ফুলস্ক্রিন চালু/বন্ধ করুন</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>শর্টকাট দেখান</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>গেমপ্যাড গাইড</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>ভলিউম সমন্বয় করুন</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>মিউট চালু/বন্ধ করুন</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>সাবটাইটেল আকার সমন্বয় করুন</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>প্লেব্যাক গতি সমন্বয় করুন</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>তথ্য মেনু চালু/বন্ধ করুন</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>প্লেব্যাক স্পিড মেনু চালু/বন্ধ করুন</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>পরিসংখ্যান মেনু চালু/বন্ধ করুন</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>গেমপ্যাড নিয়ন্ত্রণ</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>বাম স্টিক / ডি-প্যাড: নেভিগেট করুন
+A: নির্বাচন করুন
+B: ফেরত
+X: গেমপ্যাড গাইড
+LB / RB, LT / RT: বিভাগ পরিবর্তন করুন
+
+প্লেয়ার:
+X / মেনু: চালান / বিরতি দিন
+Y: ভিডিও স্কেল
+LB / RB: সাবটাইটেল / অডিও
+ভিউ: প্লেব্যাক গতি
+ডান স্টিক: সামনে-পেছনে যান / ভলিউম</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>বন্ধ করুন</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>সংরক্ষণ করুন</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>বাতিল করুন</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>একটি রঙ নির্বাচন করুন:</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>একটি রঙ নির্বাচন করুন:</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>একটি রঙ নির্বাচন করুন:</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>কোনোটিই নয়</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>দেখা হিসেবে চিহ্নিত করুন</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>বিজ্ঞপ্তি চালু করুন</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>সিজন</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>এপিসোড</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>স্ট্রিমগুলি দেখান</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>আরও</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>একটি বৈধ সিজন ও এপিসোড নম্বর লিখুন।</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>এই এপিসোডটি উপলব্ধ নয়।</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>সিজনটি দেখা হিসেবে চিহ্নিত হয়েছে।</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>সিজনটি না দেখা হিসেবে চিহ্নিত হয়েছে।</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>একবার উপলব্ধ হলে বিজ্ঞপ্তি পেতে এটি আপনার লাইব্রেরিতে যোগ করুন।</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>বিজ্ঞপ্তি বন্ধ করা হয়েছে।</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>বিজ্ঞপ্তি চালু করা হয়েছে।</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>না দেখা হিসেবে চিহ্নিত করুন</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>দেখা হিসেবে চিহ্নিত করুন</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>বিজ্ঞপ্তি বন্ধ করুন</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>বিজ্ঞপ্তি চালু করুন</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>স্ট্রিম লিঙ্ক কপি করুন</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>স্ট্রিম লিঙ্ক ক্লিপবোর্ডে কপি করা হয়েছে।</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>ভিডিও ডাউনলোড লিঙ্ক কপি করুন</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>ভিডিও ডাউনলোড লিঙ্ক ক্লিপবোর্ডে কপি করা হয়েছে।</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>ম্যাগনেট লিঙ্ক কপি করুন</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>ম্যাগনেট লিঙ্ক ক্লিপবোর্ডে কপি করা হয়েছে।</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>শেয়ার করার মতো কোনো স্ট্রিম লিঙ্ক নেই।</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>পছন্দ</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>খুব পছন্দ</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>পছন্দ</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>পছন্দ সরান</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>খুব পছন্দ</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>খুব পছন্দ সরান</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>রেটিং সংরক্ষিত হয়েছে।</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>আপনার রেটিং লোড করা যায়নি।</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>আপনার রেটিং সংরক্ষণ করা যায়নি।</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>অনুসন্ধান ইতিহাস</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>ইতিহাস মুছুন</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>সরাসরি HTTP স্ট্রিম</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>HTTP স্ট্রিম লোড হচ্ছে...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>সরাসরি HTTP স্ট্রিম চলছে।</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>ম্যাগনেট লিঙ্ক</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>টরেন্ট মেটাডেটা লোড হচ্ছে...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>ম্যাগনেট প্লেব্যাক ব্যর্থ হয়েছে:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>টরেন্ট ডাউনলোড সম্পূর্ণ হওয়ার আগেই ভিডিও স্ট্রিম হচ্ছে।</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0}টি বাহ্যিক সাবটাইটেল প্রস্তুত।</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>টরেন্ট প্লেব্যাক শুরু হয়নি। পিয়ারের উপলভ্যতা পরীক্ষা করে আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>প্লেব্যাক বন্ধ হয়েছে।</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>পেস্ট করা লিঙ্কটি চালানো যায়নি:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>প্লেব্যাক ত্রুটি, অনুগ্রহ করে আবার চেষ্টা করুন</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>ক্যাটালগ এখনও লোড হচ্ছে...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>ক্যাটালগের জন্য কোনো অ্যাড-অন অনুরোধ করা হয়নি!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>ক্যাটালগ নির্বাচন করুন</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>এই অ্যাডঅনটি খালি কনটেন্ট প্রদান করেছে।</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>কন্টেন্ট লোড হয়নি, একটি ত্রুটি ঘটেছে।</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>আপনি বর্তমানে অফলাইন</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>কোনো ক্যাটালগ নির্বাচন করা হয়নি!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>লোড হচ্ছে ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>অ্যাড-অন ম্যানিফেস্ট লোড হচ্ছে</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>অ্যাডঅন ইনস্টল করা হয়েছে!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>অ্যাড-অন যোগ করার সময় ত্রুটি ঘটেছে</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>এই ঠিকানায় অ্যাড-অনটিতে পৌঁছানো যায়নি। URL এবং আপনার সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>এই ঠিকানা থেকে কোনো বৈধ অ্যাড-অন ম্যানিফেস্ট পাওয়া যায়নি। URL পরীক্ষা করে আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>অ্যাড-অনের ঠিকানা https:// দিয়ে শুরু হতে হবে। URL পরীক্ষা করে আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>এই অ্যাডঅন আনইনস্টল করুন</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>বাহ্যিক লিঙ্ক খোলা ব্যর্থ হয়েছে</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>অবৈধ লিঙ্ক</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>ইনস্টল করুন</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>খুঁজুন</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>লোড হচ্ছে ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>অনুসন্ধান ব্যর্থ হয়েছে</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>কোনো ফলাফল পাওয়া যায়নি</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>লোড হচ্ছে...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>কোনো স্ট্রিম পাওয়া যায়নি</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>লোড হচ্ছে ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>নতুন লিঙ্ক অনুরোধ করুন</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>মেয়াদ শেষ হবে</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>অ্যাড-অন সিঙ্ক করুন</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>কিছু ভুল হয়েছে!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>চালান</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>বিস্তারিত</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>বাতিল করুন</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>সরান</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>চালানো যায় এমন কোনো স্ট্রিম পাওয়া যায়নি।</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>খোঁজার পরামর্শ</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>অ্যাড-অন শেয়ার করুন</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>অ্যাড-অন লিঙ্ক ক্লিপবোর্ডে কপি করা হয়েছে।</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>এই Xbox-এ সাইন আউট করা হয়েছে।</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>এই Xbox থেকে সংরক্ষিত সাইন-ইন সরানো যায়নি। আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>এই Xbox-এ অ্যাকাউন্টের ডেটা মুছে ফেলা যায়নি। আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>এই Xbox থেকে অ্যাকাউন্ট সরান</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>লগ ইন</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>নিবন্ধন করুন</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>ই-মেইল</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>পাসওয়ার্ড</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>পাসওয়ার্ড নিশ্চিত করুন</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>আমি সেবার শর্তাবলী গ্রহণ করছি</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>সেবার শর্তাবলী</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>আমি গোপনীয়তা নীতি গ্রহণ করছি</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>গোপনীয়তা নীতি</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>আমাকে Stremio-র পণ্যের খবর পাঠান (ঐচ্ছিক)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Stremio অ্যাকাউন্ট</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>QR কোড ব্যবহার করুন</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>একটি বৈধ ই-মেইল ঠিকানা লিখুন।</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>আপনার পাসওয়ার্ড লিখুন।</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>পাসওয়ার্ড মিলছে না।</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>অ্যাকাউন্ট তৈরি করতে সেবার শর্তাবলী ও গোপনীয়তা নীতি গ্রহণ করুন।</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>যাচাইকরণ ব্যর্থ হয়েছে। আপনার সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>অ্যাকাউন্ট সংযুক্ত হয়েছে। লাইব্রেরি ও অ্যাড-অন সিঙ্ক করা হয়েছে।</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>রানটাইম প্ল্যাটফর্ম পরীক্ষা করা হচ্ছে।</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>এই বিল্ডের জন্য Xbox বা ডেস্কটপ ডেভেলপমেন্ট মোড প্রয়োজন।</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>এই ডিভাইসটি প্রয়োজনীয় রানটাইমের সাথে সামঞ্জস্যপূর্ণ নয়।</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>প্রস্তুত।</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>টরেন্ট ক্যাশের জন্য কমপক্ষে {0} MiB খালি ডিস্ক স্পেস প্রয়োজন।</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>অস্থায়ী Xbox স্টোরেজ প্রস্তুত করা যায়নি।</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>স্টার্টআপ রিসোর্স নিরাপদে পরিষ্কার করা যায়নি।</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>এই টরেন্টে কোনো সমর্থিত ভিডিও নেই।</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>টরেন্ট মেটাডেটার সময় শেষ হয়ে গেছে। নেটওয়ার্ক ও পিয়ারের উপলভ্যতা পরীক্ষা করুন।</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>টরেন্ট মেটাডেটা লোড করা যায়নি।</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: টরেন্টের প্রথম ও শেষ অংশগুলো বাফার করা হচ্ছে।</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>প্লেব্যাকের অবস্থানে টরেন্টের অংশগুলোর জন্য অপেক্ষা করা হচ্ছে।</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>বাফার প্রস্তুত; প্লেব্যাক চলছে।</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>ইন্টারনেট সংযোগ বিচ্ছিন্ন হয়েছে; টরেন্ট সেশন ও বর্তমান বাফার সংরক্ষণ করা হচ্ছে।</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>ইন্টারনেট সংযোগ উপলব্ধ।</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>ইন্টারনেট সংযোগ ফিরে এসেছে; ট্র্যাকার ও DHT-তে পিয়ার খোঁজা রিফ্রেশ হচ্ছে।</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>ইন্টারনেট সংযোগ ফিরে এসেছে; পিয়ার খোঁজা রিফ্রেশ করা হয়েছে।</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>ইন্টারনেট সংযোগ ফিরে এসেছে; পিয়ার খোঁজা এখনও চলছে।</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>সংযোগ ফিরে এসেছে, কিন্তু টরেন্ট পিয়ার খোঁজা রিফ্রেশ করা যায়নি।</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>সংযোগ ফিরে এসেছে, কিন্তু এখনও কোনো ব্যবহারযোগ্য টরেন্ট পিয়ার পাওয়া যায়নি; আবার চেষ্টা করা হচ্ছে।</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>টরেন্ট পিয়ার ও ডাউনলোড গতি আবার উপলব্ধ।</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>টরেন্ট ক্যাশের অবস্থা পড়া বা নিরাপদে বন্ধ করা যায়নি।</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>{0} MiB টরেন্ট ক্যাশ পূর্ণ এবং নিরাপদে সরানো যায় এমন কোনো আনপিন করা আইটেম নেই।</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>টরেন্ট সেশনের স্টোরেজ সীমায় পৌঁছানোয় স্ট্রিমিং বন্ধ হয়েছে।</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>অস্থায়ী টরেন্ট রিসোর্স নিরাপদে পরিষ্কার করা যায়নি।</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>অ্যাপের রিসোর্স নিরাপদে পরিষ্কার করা যায়নি।</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>ত্রুটি</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>স্থিতি</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>বার্তা</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>ডাউনলোড</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>পিয়ার</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>বাফার করা হয়েছে:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>ডাউনলোড হয়েছে</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>ক্যাশের আকার</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>সেশন</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>শুরুতে ফিরে যান</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>শুরুতে ফিরে যান</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>ভিডিওর তথ্য খোঁজা হচ্ছে…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>উৎসগুলোর সাথে সংযোগ করা হচ্ছে…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>ভিডিও ডেটার জন্য অপেক্ষা করা হচ্ছে…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>আপনার সংরক্ষিত অবস্থানে ফেরা হচ্ছে…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>নির্বাচিত অবস্থান লোড হচ্ছে…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>ডাউনলোড গতি</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>পিয়ার (সংযুক্ত / জানা)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>এই সেশনে ডাউনলোড</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>ক্যাশ বরাদ্দ / সীমা</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>ক্যাশে যাচাইকৃত ডেটা</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>ডেটা পাঠাচ্ছে এমন পিয়ার</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>রিড উইন্ডোতে প্রস্তুত ডেটা</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>প্লেয়ারের জানানো বাফার</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>সরিয়ে দেওয়া অংশ</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>আবার ডাউনলোড করা অংশ</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>সাবটাইটেলের চেহারা</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>আপনার সাবটাইটেল এরকম দেখাবে।</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>আকার</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>স্টাইল</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>বোল্ড</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>ছোট</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>মাঝারি</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>বড়</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>ছায়া</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>গাঢ়</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>কনট্রাস্ট</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>হালকা</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>কাস্টম</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>অ্যাড-অনের পরিবর্তনগুলো সিঙ্ক করা হয়েছে।</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>স্থানীয় অ্যাড-অন পরিবর্তিত হয়েছে, কিন্তু অ্যাকাউন্ট সিঙ্ক ব্যর্থ হয়েছে।</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>অ্যাকাউন্ট পুনরুদ্ধার করা হয়েছে। লাইব্রেরি ও অ্যাড-অন সিঙ্ক করা হয়েছে।</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>আপনার সংরক্ষিত সেশনের মেয়াদ শেষ হয়েছে। অ্যাকাউন্টটি আবার লিংক করুন।</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>অ্যাকাউন্ট সিঙ্ক করা যায়নি। আপনি এখান থেকে আবার চেষ্টা করতে পারেন।</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>অ্যাকাউন্ট লিংক করা বাতিল করা হয়েছে।</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>লাইব্রেরি ও অ্যাড-অন সিঙ্ক করা হয়েছে।</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>অ্যাকাউন্ট সিঙ্ক ব্যর্থ হয়েছে। আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>ডিভাইসে সংরক্ষিত হয়েছে; লাইব্রেরি সিঙ্ক পরে আবার চেষ্টা করবে।</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>ডেটা এক্সপোর্ট করার আগে আপনার Stremio অ্যাকাউন্ট লিংক করুন।</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>এক্সপোর্ট করা ডেটা খোলা যায়নি।</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>ব্যবহারকারীর ডেটা এক্সপোর্ট করা যায়নি। আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>ক্যালেন্ডারে সাবস্ক্রাইব করার আগে আপনার Stremio অ্যাকাউন্ট লিংক করুন।</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>এই দিনে কোনো নতুন পর্ব নেই</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>পাসওয়ার্ড রিসেট পৃষ্ঠা খোলা যায়নি।</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Trakt সংযুক্ত করার আগে আপনার Stremio অ্যাকাউন্ট লিংক করুন।</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>আপনার Stremio সেশনের মেয়াদ শেষ হয়েছে। অ্যাকাউন্টটি আবার লিংক করুন।</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Trakt স্ক্রব্লিং বিচ্ছিন্ন করা হয়েছে।</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Stremio অ্যাকাউন্টে কোনো বৈধ ব্যবহারকারী শনাক্তকারী নেই।</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Trakt যাচাইকরণ পৃষ্ঠা খোলা যায়নি।</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>ব্রাউজারে Trakt যাচাইকরণ সম্পন্ন করুন, তারপর এখানে ফিরে আসুন।</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Trakt আপডেট করা যায়নি। আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Trakt যাচাইকরণ এখনও সম্পন্ন হয়নি।</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Trakt স্ক্রব্লিং সংযুক্ত আছে।</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Trakt-এর অবস্থা রিফ্রেশ করা যায়নি। আবার চেষ্টা করতে এখানে ফিরে আসুন।</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Stremio ক্যালেন্ডার সাবস্ক্রিপশন খোলা হয়েছে।</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>ক্যালেন্ডার সাবস্ক্রিপশন খোলা যায়নি।</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>কোনো স্ট্রিম পাওয়া যায়নি। এই টাইটেলটি প্রদান করে এমন একটি অ্যাড-অন ইনস্টল করুন।</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>{0}টি স্ট্রিম উপলব্ধ</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{1}টির মধ্যে {0}টি স্ট্রিম</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>URL/ম্যাগনেট লিংক চালান</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>একটি মুভি বা সিরিজ দেখা শুরু করুন, সেটি এখানে দেখা যাবে।</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>অ্যাকাউন্ট সিঙ্ক করুন</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>ত্রুটির বিবরণ</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>সারসংক্ষেপ</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>এপিসোডসমূহ</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>এপিসোডসমূহ</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 সেকেন্ড</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 সেকেন্ড</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  থেকে  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>স্পেস</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>শিফট + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>সেটিংস</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>অ্যাড-অনস</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>আনইনস্টল করুন</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>কনফিগার করুন</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>বিশেষ</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>সিজন {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>এপিসোড {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>এপিসোড</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>মুভি</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>সিরিজ</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>চ্যানেল</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>টিভি চ্যানেল</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>অন্যান্য</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>প্রোফাইল সেটিংস খুলুন</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>কনটেন্টের ধরন</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>ক্যাটালগ</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ট্রেইলার</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>লাইব্রেরিতে অ্যাড করুন</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>দেখান</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>সাবটাইটেল রং</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>সাবটাইটেল ব্যাকগ্রাউন্ড রং</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>সাবটাইটেল আউটলাইন রং</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ফুলস্ক্রিন চালু/বন্ধ করুন</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>প্লেব্যাকের অবস্থান</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>চালান বা বিরতি দিন</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>মিউট করুন</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>ভলিউম</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>প্লেব্যাক গতি</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>সাবটাইটেল</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>অডিও ট্র্যাক</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ভিডিও স্কেল</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>আরও প্লেব্যাক বিকল্প</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ত্রুটির সম্পূর্ণ বিবরণ খুলুন</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>লাইব্রেরিতে অ্যাড করুন</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>এপিসোডসমূহে ফিরে যান</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>স্ট্রিম প্রদানকারী</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox অ্যাপ কন্টেইনারে Discord Rich Presence উপলব্ধ নয়।</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>অ্যাপ স্থগিত ও বন্ধ করার বিষয়টি Xbox পরিচালনা করে।</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox অ্যাপ কন্টেইনারে বাহ্যিক ডেস্কটপ প্লেয়ার উপলব্ধ নয়।</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox-এ হার্ডওয়্যার ডিকোডিং Media Foundation পরিচালনা করে।</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox অ্যাপ কন্টেইনারে Nvidia-র ডেস্কটপ প্রসেসিং নিয়ন্ত্রণগুলি উপলব্ধ নয়।</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation ভিডিও মোড নির্বাচন করে।</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation ASS সাবটাইটেলের স্টাইল পরিবর্তনের সুযোগ দেয় না।</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>নেটিভ Xbox ইঞ্জিন কোনো বাহ্যিক স্ট্রিমিং সার্ভারের URL ব্যবহার করে না।</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>সব দেখুন: {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>লাইব্রেরিতে অ্যাড করুন</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>লাইব্রেরি থেকে সরান</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>এপিসোড দেখা হিসেবে চিহ্নিত করুন</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>এপিসোড না দেখা হিসেবে চিহ্নিত করুন</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>অ্যাকাউন্ট সংযুক্ত হয়েছে। সিঙ্ক ব্যর্থ হয়েছে; আবার চেষ্টা করতে “অ্যাকাউন্ট সিঙ্ক করুন” নির্বাচন করুন।</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>সমস্ত</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>সব</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>অজ্ঞাত ব্যবহারকারী</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>অনুসন্ধান মুছুন</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>ক্লিপবোর্ডে কোনো বৈধ URL বা ম্যাগনেট লিঙ্ক নেই।</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>কমিউনিটি</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>ইনস্টল করা হয়েছে</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>আপনার লাইব্রেরি খালি। কোনো মুভি বা সিরিজের বিস্তারিত পৃষ্ঠা থেকে সেটি যোগ করুন।</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>নির্বাচিত ফিল্টারের সাথে মেলে এমন কোনো লাইব্রেরি আইটেম নেই।</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>লগ ইন / নিবন্ধন করুন</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>প্লেব্যাক সম্পূর্ণ হওয়ার তথ্য সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>প্লেব্যাক তথ্য</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>ক্রপ</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>মানানসই</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>প্রসারিত</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>খুঁজুন</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>স্ট্রিম দেখতে একটি এপিসোড নির্বাচন করুন।</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>পরিসংখ্যান</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>সাবটাইটেল চালু/বন্ধ করুন</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>ভিডিও স্কেল</value>
+  </data>
+</root>

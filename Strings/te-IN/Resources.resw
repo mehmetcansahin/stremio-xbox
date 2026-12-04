@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>హోమ్</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>అన్వేషణ</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>లైబ్రరీ</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>క్యాలెండర్</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>యాడ్-ఆన్‌లు</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>సెట్టింగ్‌లు</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>బోర్డ్</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>అన్వేషణ</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>లైబ్రరీ</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>క్యాలెండర్</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>యాడ్-ఆన్‌లు</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>సెట్టింగ్‌లు</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>శోధించండి లేదా లింక్‌ను అతికించండి</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>శోధన</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>పూర్తి స్క్రీన్</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>మళ్లీ ప్రయత్నించు</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>అధికారిక కేటలాగ్‌లను మళ్లీ లోడ్ చేయి</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>చూడటం కొనసాగించండి</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>అన్నీ చూడు</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>అన్నీ చూడు</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>అన్నీ చూడు</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>జనాదరణ పొందినవి - సినిమా</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>జనాదరణ పొందినవి - సిరీస్</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>సినిమా</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>సిరీస్</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>జనాదరణ పొందినవి</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>ప్రత్యేకమైనవి</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>జానర్</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>అన్నీ</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>సినిమా</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>సిరీస్</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>చివరిగా చూసినవి</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>ఎక్కువగా చూసినవి</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>చూసినవి</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>చూడనివి</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>ఇన్‌స్టాల్ చేసినవి</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>అన్నీ</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>యాడ్-ఆన్‌లను శోధించండి</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ యాడ్-ఆన్ జోడించు</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>ఇన్‌స్టాల్ చేయి</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>కాన్ఫిగర్ చేయి</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>సాధారణం</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>ఇంటర్‌ఫేస్</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>ప్లేయర్</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>స్ట్రీమింగ్</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>షార్ట్‌కట్‌లు</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>యాప్ వెర్షన్</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>బిల్డ్ వెర్షన్</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>సర్వర్ వెర్షన్</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>షెల్ వెర్షన్</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>సాధారణం</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>ఇంటర్‌ఫేస్</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>ప్లేయర్</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>స్ట్రీమింగ్</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>షార్ట్‌కట్‌లు</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>QR కోడ్‌ను స్కాన్ చేయండి లేదా లింక్‌ను తెరవండి, ఆపై Stremioకి సైన్ ఇన్ చేయండి.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>లింక్‌ను తెరువు</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>రద్దు చేయి</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>ఇంటర్‌ఫేస్ భాష</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Escape కీతో పూర్తి స్క్రీన్ నుండి నిష్క్రమించు</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>చూడని ఎపిసోడ్‌ల చిత్రాలను మసకబార్చు</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>గేమ్‌ప్యాడ్ మద్దతును ప్రారంభించు</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>ఉపశీర్షికలు</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>డిఫాల్ట్ ఉపశీర్షికల భాష</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>ద్వితీయ ఉపశీర్షికల భాష</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>డిఫాల్ట్ ఉపశీర్షికల పరిమాణం</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>ఆడియో</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>సరౌండ్ సౌండ్</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>నియంత్రణలు</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>బాణం కీలతో జరిపే సమయం</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>ఆటో-ప్లే</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>తదుపరి ఎపిసోడ్‌ను ఆటో-ప్లే చేయి</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>నేటివ్ Xbox టోరెంట్ ఇంజిన్</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>ఆన్‌లైన్</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>కాష్ పరిమాణం</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>టోరెంట్ ప్రొఫైల్</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>డిఫాల్ట్</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>వేగవంతం</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>స్ట్రీమింగ్ డయాగ్నస్టిక్స్</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>మెనూల మధ్య నావిగేట్ చేయి</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>శోధనకు వెళ్లు</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>ప్లే / పాజ్</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>ముందుకు / వెనుకకు జరుపు</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>ఉపశీర్షికలను ఆన్ / ఆఫ్ చేయి</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>వెనుకకు</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  ట్రైలర్</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>చూసినదిగా గుర్తించు</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>షేర్ చేయి</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>స్ట్రీమ్‌లు</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>స్ట్రీమ్‌లు లోడ్ అవుతున్నాయి...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>లోపం వివరాలు</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>జానర్‌లు</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>నటీనటులు</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>దర్శకులు</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>చూపించు</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt Scrobbling</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>ప్రామాణీకరించు</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>ఖాతా సెట్టింగ్‌లు</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>వినియోగదారు డేటాను ఎగుమతి చేయి</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>క్యాలెండర్‌కు సబ్‌స్క్రైబ్ చేయి</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>సపోర్ట్‌ను సంప్రదించు</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>సోర్స్ కోడ్</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>సేవా నిబంధనలు</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>గోప్యతా విధానం</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>ఖాతా తొలగింపును అభ్యర్థించు</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>పాస్‌వర్డ్ మార్చు</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Discordలో వీక్షణ కార్యాచరణను చూపించు</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Xboxలో అందుబాటులో లేదు</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>డిఫాల్ట్ ఆడియో ట్రాక్</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>ఎపిసోడ్ చూసినదిగా గుర్తించబడింది.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>ఎపిసోడ్ చూడనిదిగా గుర్తించబడింది.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>చూసినదిగా గుర్తించబడింది.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>చూడనిదిగా గుర్తించబడింది.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>చూసినదిగా గుర్తించు</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>చూడనిదిగా గుర్తించు</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>స్థానిక Xbox ప్రొఫైల్</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>మీ లైబ్రరీ మరియు యాడ్-ఆన్‌లను సింక్ చేయడానికి మీ Stremio ఖాతాను లింక్ చేయండి.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>ఖాతాను లింక్ చేయి</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>ప్రామాణీకరించు</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>సైన్ అవుట్ చేయి</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>లాగ్ అవుట్ చేయి</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>సహాయం &amp; అభిప్రాయం</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>సెట్టింగ్‌లు సేవ్ చేయబడ్డాయి.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>సేవ్ చేయబడింది. ఇంటర్‌ఫేస్ భాషను వర్తింపజేయడానికి Stremioను పునఃప్రారంభించండి.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>సేవ్ చేయబడింది. Stremioను పునఃప్రారంభించిన తర్వాత స్ట్రీమింగ్ మార్పు అమలులోకి వస్తుంది.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>ఉపశీర్షికలను ఎంచుకో</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>ఆడియో ట్రాక్‌ను ఎంచుకో</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>ఉపశీర్షికల ఆలస్యాన్ని సర్దుబాటు చేయి</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>ఆఫ్</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>ఉపశీర్షిక ట్రాక్‌లు లేవు</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>ఆడియో ట్రాక్‌లు లేవు</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>ఉపశీర్షికల రంగు</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>ఉపశీర్షికల నేపథ్య రంగు</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>ఉపశీర్షికల అవుట్‌లైన్ రంగు</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>తెలుపు</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>పసుపు</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>పారదర్శకం</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>నలుపు</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Shift నొక్కి ఉంచినప్పుడు బాణం కీలతో జరిపే సమయం</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>బ్యాక్‌గ్రౌండ్‌లో ప్లే చేయి</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>అధునాతనం</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>హార్డ్‌వేర్ యాక్సిలరేటెడ్ డీకోడింగ్</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>కనిష్ఠీకరించినప్పుడు ప్లేబ్యాక్‌ను పాజ్ చేయి</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>నలుపు</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>తెలుపు</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>తదుపరి వీడియో పాప్-అప్ వ్యవధి</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>నిలిపివేయబడింది</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 సెకన్లు</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 సెకన్లు</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 సెకన్లు</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 సెకన్లు</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 సెకన్లు</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 సెకన్లు</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 సెకన్లు</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 సెకన్లు</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 సెకన్లు</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 సెకన్లు</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 సెకన్లు</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 సెకన్లు</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 సెకన్లు</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 సెకన్లు</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 సెకన్లు</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 సెకన్లు</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 సెకన్లు</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 సెకన్లు</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>తదుపరి రాబోయేది</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>తదుపరి ఎపిసోడ్ సిద్ధంగా ఉంది.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>ఇప్పుడే చూడు</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>విస్మరించు</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>మూసివేసినప్పుడు యాప్ నుండి నిష్క్రమించు</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Xbox ద్వారా నిర్వహించబడుతుంది</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>బాహ్య ప్లేయర్‌లో ప్లే చేయి</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>నిలిపివేయబడింది</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Nvidia GPU వీడియో ప్రాసెసింగ్</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>వీడియో మోడ్</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>డిఫాల్ట్</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>ASS ఉపశీర్షికలకు శైలిని వర్తింపజేయి</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>Streaming server URL: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>నేటివ్ Xbox ఇంజిన్</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>స్థితి</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>URL జోడించు</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>రీలోడ్ చేయి</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>రీలోడ్ అవుతోంది</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>ఆన్‌లైన్</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>లోపం</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>నేటివ్ Xbox స్ట్రీమింగ్ ఇంజిన్‌ను రీలోడ్ చేస్తోంది...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>నేటివ్ Xbox స్ట్రీమింగ్ ఇంజిన్ రీలోడ్ చేయబడింది.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>స్ట్రీమింగ్ రీలోడ్ విఫలమైంది:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>స్ట్రీమింగ్ HTTPS ఎండ్‌పాయింట్</value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>నిలిపివేయబడింది</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>ట్రాన్స్‌కోడ్ ప్రొఫైల్</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>నిలిపివేయబడింది</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>తదుపరిది ప్లే చేయి</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>తెలియని శీర్షిక</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>అందించినవారు:</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>స్థానం</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>రిజల్యూషన్</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>ప్లేబ్యాక్ వేగం</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>వాల్యూమ్</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>మ్యూట్</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>బఫర్</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>చరిత్రలో నావిగేట్ చేయి</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>పూర్తి స్క్రీన్ ఆన్ / ఆఫ్ చేయి</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>షార్ట్‌కట్‌లను చూపించు</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>గేమ్‌ప్యాడ్ గైడ్</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>వాల్యూమ్‌ను సర్దుబాటు చేయి</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>మ్యూట్ ఆన్ / ఆఫ్ చేయి</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>ఉపశీర్షికల పరిమాణాన్ని సర్దుబాటు చేయి</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>ప్లేబ్యాక్ వేగాన్ని సర్దుబాటు చేయి</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>సమాచార మెనూను చూపించు / దాచు</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>ప్లేబ్యాక్ వేగం మెనూను చూపించు / దాచు</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>గణాంకాల మెనూను చూపించు / దాచు</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>గేమ్‌ప్యాడ్ నియంత్రణలు</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>ఎడమ స్టిక్ / D-ప్యాడ్: నావిగేట్ చేయండి
+A: ఎంచుకోండి
+B: వెనుకకు వెళ్లండి
+X: గేమ్‌ప్యాడ్ గైడ్
+LB / RB, LT / RT: విభాగం మార్చండి
+
+ప్లేయర్‌లో:
+X / మెనూ: ప్లే / పాజ్
+Y: వీడియో స్కేల్
+LB / RB: ఉపశీర్షికలు / ఆడియో
+వ్యూ: ప్లేబ్యాక్ వేగం
+కుడి స్టిక్: ముందుకు/వెనుకకు / వాల్యూమ్</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>మూసివేయి</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>సేవ్ చేయి</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>రద్దు చేయి</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>ఉపశీర్షికల రంగును ఎంచుకో</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>ఉపశీర్షికల నేపథ్య రంగును ఎంచుకో</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>ఉపశీర్షికల అంచు రంగును ఎంచుకో</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>ఏదీ లేదు</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>సీజన్‌ను చూసినదిగా గుర్తించు</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>నోటిఫికేషన్‌లను ప్రారంభించు</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>సీజన్</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>ఎపిసోడ్</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>స్ట్రీమ్‌లను చూపించు</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>మరిన్ని</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>చెల్లుబాటు అయ్యే సీజన్ మరియు ఎపిసోడ్ సంఖ్యను నమోదు చేయండి.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>ఈ ఎపిసోడ్ అందుబాటులో లేదు.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>సీజన్ చూసినదిగా గుర్తించబడింది.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>సీజన్ చూడనిదిగా గుర్తించబడింది.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>నోటిఫికేషన్‌లు పొందడానికి ఈ సిరీస్‌ను మీ లైబ్రరీకి జోడించండి.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>నోటిఫికేషన్‌లు నిలిపివేయబడ్డాయి.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>నోటిఫికేషన్‌లు ప్రారంభించబడ్డాయి.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>సీజన్‌ను చూడనిదిగా గుర్తించు</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>సీజన్‌ను చూసినదిగా గుర్తించు</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>నోటిఫికేషన్‌లను నిలిపివేయి</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>నోటిఫికేషన్‌లను ప్రారంభించు</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>స్ట్రీమ్ లింక్‌ను కాపీ చేయి</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>స్ట్రీమ్ లింక్ క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>వీడియో డౌన్‌లోడ్ లింక్‌ను కాపీ చేయి</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>వీడియో డౌన్‌లోడ్ లింక్ క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>మాగ్నెట్ లింక్‌ను కాపీ చేయి</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>మాగ్నెట్ లింక్ క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది.</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>షేర్ చేయదగిన స్ట్రీమ్ లింక్ ఏదీ అందుబాటులో లేదు.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ఇష్టం</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>చాలా ఇష్టం</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>ఇష్టం</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>ఇష్టం తీసివేయి</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>చాలా ఇష్టం</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>చాలా ఇష్టం తీసివేయి</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>రేటింగ్ సేవ్ చేయబడింది.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>మీ రేటింగ్‌ను లోడ్ చేయలేకపోయాము.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>మీ రేటింగ్‌ను సేవ్ చేయలేకపోయాము.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>శోధన చరిత్ర</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>చరిత్రను క్లియర్ చేయి</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>డైరెక్ట్ HTTP స్ట్రీమ్</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>HTTP స్ట్రీమ్ లోడ్ అవుతోంది...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>డైరెక్ట్ HTTP స్ట్రీమ్ ప్లే అవుతోంది.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>మాగ్నెట్ లింక్</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>టోరెంట్ మెటాడేటా లోడ్ అవుతోంది...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>మాగ్నెట్ ప్లేబ్యాక్ విఫలమైంది:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>టోరెంట్ డౌన్‌లోడ్ పూర్తయ్యే ముందే వీడియో స్ట్రీమ్ అవుతోంది.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0} బాహ్య ఉపశీర్షికలు సిద్ధంగా ఉన్నాయి.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>టోరెంట్ ప్లేబ్యాక్ ప్రారంభం కాలేదు. పీర్‌ల లభ్యతను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>ప్లేబ్యాక్ ఆపివేయబడింది.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>అతికించిన లింక్‌ను ప్లే చేయలేకపోయాము:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>ప్లేబ్యాక్ లోపం, దయచేసి మళ్లీ ప్రయత్నించండి</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>కేటలాగ్ ఇంకా లోడ్ అవుతోంది...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>కేటలాగ్‌ల కోసం యాడ్-ఆన్‌లు ఏవీ అభ్యర్థించబడలేదు!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>కేటలాగ్‌ను ఎంచుకోండి</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>ఈ యాడ్-ఆన్ ఖాళీ కంటెంట్‌ను అందించింది.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>కంటెంట్ లోడ్ కాలేదు, లోపం సంభవించింది.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>మీరు ప్రస్తుతం ఆఫ్‌లైన్‌లో ఉన్నారు</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>కేటలాగ్ ఏదీ ఎంచుకోబడలేదు!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>లోడ్ అవుతోంది ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>యాడ్-ఆన్ మానిఫెస్ట్ లోడ్ అవుతోంది</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>యాడ్-ఆన్ ఇన్‌స్టాల్ చేయబడింది!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>యాడ్-ఆన్‌ను జోడిస్తున్నప్పుడు లోపం సంభవించింది</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>ఈ చిరునామాలోని యాడ్-ఆన్‌ను చేరుకోలేకపోయాము. URL మరియు మీ కనెక్షన్‌ను తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>ఈ చిరునామా చెల్లుబాటు అయ్యే యాడ్-ఆన్ మానిఫెస్ట్‌ను ఇవ్వలేదు. URLను తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>యాడ్-ఆన్ చిరునామా https://తో ప్రారంభం కావాలి. URLను తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>ఈ యాడ్-ఆన్‌ను అన్‌ఇన్‌స్టాల్ చేయి</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>బాహ్య లింక్‌ను తెరవడం విఫలమైంది</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>చెల్లని లింక్</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>ఇన్‌స్టాల్ చేయి</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>శోధన</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>లోడ్ అవుతోంది ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>శోధన విఫలమైంది</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>ఫలితాలు ఏవీ కనుగొనబడలేదు</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>లోడ్ అవుతోంది...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>స్ట్రీమ్‌లు ఏవీ కనుగొనబడలేదు</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>లోడ్ అవుతోంది ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>కొత్త లింక్‌ను అభ్యర్థించండి</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>గడువు ముగియడానికి మిగిలిన సమయం</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>యాడ్-ఆన్‌లను సింక్ చేయి</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>ఏదో పొరపాటు జరిగింది!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>ప్లే చేయి</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>వివరాలు</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>విస్మరించు</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>తీసివేయి</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>ప్లే చేయదగిన స్ట్రీమ్‌లు ఏవీ కనుగొనబడలేదు.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>శోధన సూచనలు</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>యాడ్-ఆన్‌ను షేర్ చేయి</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>యాడ్-ఆన్ లింక్ క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>ఈ Xboxలో సైన్ అవుట్ చేయబడింది.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>సేవ్ చేసిన సైన్-ఇన్‌ను ఈ Xbox నుండి తీసివేయడం సాధ్యం కాలేదు. మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>ఈ Xboxలోని ఖాతా డేటాను క్లియర్ చేయడం సాధ్యం కాలేదు. మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>ఈ Xbox నుండి ఖాతాను తీసివేయి</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>లాగిన్ చేయి</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>సైన్ అప్ చేయి</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>ఇమెయిల్</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>పాస్‌వర్డ్</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>పాస్‌వర్డ్‌ను నిర్ధారించు</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>నేను సేవా నిబంధనలను అంగీకరిస్తున్నాను</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>సేవా నిబంధనలు</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>నేను గోప్యతా విధానాన్ని అంగీకరిస్తున్నాను</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>గోప్యతా విధానం</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Stremio ఉత్పత్తి వార్తలను నాకు పంపండి (ఐచ్ఛికం)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Stremio ఖాతా</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>QR కోడ్ ఉపయోగించు</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>చెల్లుబాటు అయ్యే ఈమెయిల్ చిరునామాను నమోదు చేయండి.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>మీ పాస్‌వర్డ్‌ను నమోదు చేయండి.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>పాస్‌వర్డ్‌లు సరిపోలడం లేదు.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>ఖాతాను సృష్టించడానికి సేవా నిబంధనలను మరియు గోప్యతా విధానాన్ని అంగీకరించండి.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>ప్రామాణీకరణ విఫలమైంది. మీ కనెక్షన్‌ను తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>ఖాతా కనెక్ట్ అయింది. లైబ్రరీ మరియు యాడ్-ఆన్‌లు సింక్ అయ్యాయి.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>రన్‌టైమ్ ప్లాట్‌ఫారమ్‌ను తనిఖీ చేస్తోంది.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>ఈ బిల్డ్‌కు Xbox లేదా డెస్క్‌టాప్ డెవలప్‌మెంట్ మోడ్ అవసరం.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>ఈ పరికరం అవసరమైన రన్‌టైమ్‌కు అనుకూలంగా లేదు.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>సిద్ధం.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>టోరెంట్ కాష్ కోసం కనీసం {0} MiB ఖాళీ డిస్క్ స్థలం అవసరం.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>తాత్కాలిక Xbox నిల్వను సిద్ధం చేయలేకపోయాము.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>ప్రారంభ వనరులను సురక్షితంగా శుభ్రం చేయలేకపోయాము.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>ఈ టోరెంట్‌లో మద్దతు ఉన్న వీడియో లేదు.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>టోరెంట్ మెటాడేటా సమయం ముగిసింది. నెట్‌వర్క్ మరియు పీర్‌ల లభ్యతను తనిఖీ చేయండి.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>టోరెంట్ మెటాడేటాను లోడ్ చేయలేకపోయాము.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: మొదటి మరియు చివరి టోరెంట్ భాగాలను బఫర్ చేస్తోంది.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>ప్లేబ్యాక్ స్థానంలోని టోరెంట్ భాగాల కోసం వేచి ఉంది.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>బఫర్ సిద్ధంగా ఉంది; ప్లేబ్యాక్ కొనసాగుతోంది.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>ఇంటర్నెట్ కనెక్షన్ పోయింది; టోరెంట్ సెషన్ మరియు ప్రస్తుత బఫర్ భద్రపరచబడుతున్నాయి.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>ఇంటర్నెట్ కనెక్షన్ అందుబాటులో ఉంది.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>ఇంటర్నెట్ కనెక్షన్ తిరిగి వచ్చింది; ట్రాకర్ మరియు DHT పీర్ శోధన రిఫ్రెష్ అవుతోంది.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>ఇంటర్నెట్ కనెక్షన్ తిరిగి వచ్చింది; పీర్‌ల శోధన రిఫ్రెష్ చేయబడింది.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>ఇంటర్నెట్ కనెక్షన్ తిరిగి వచ్చింది; పీర్‌ల శోధన ఇంకా కొనసాగుతోంది.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>కనెక్షన్ తిరిగి వచ్చింది, కానీ టోరెంట్ పీర్‌ల శోధనను రిఫ్రెష్ చేయలేకపోయాము.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>కనెక్షన్ తిరిగి వచ్చింది, కానీ ఉపయోగించదగిన టోరెంట్ పీర్‌లు ఇంకా కనుగొనబడలేదు; మళ్లీ ప్రయత్నిస్తోంది.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>టోరెంట్ పీర్‌లు మరియు డౌన్‌లోడ్ వేగం మళ్లీ అందుబాటులో ఉన్నాయి.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>టోరెంట్ కాష్ స్థితిని చదవలేకపోయాము లేదా సురక్షితంగా ఆపలేకపోయాము.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>{0} MiB టోరెంట్ కాష్ నిండిపోయింది, సురక్షితంగా తొలగించగల అన్‌పిన్ చేసిన అంశం ఏదీ లేదు.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>టోరెంట్ సెషన్ నిల్వ పరిమితిని చేరుకున్నందున స్ట్రీమింగ్ ఆపివేయబడింది.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>తాత్కాలిక టోరెంట్ వనరులను సురక్షితంగా శుభ్రం చేయలేకపోయాము.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>యాప్ వనరులను సురక్షితంగా శుభ్రం చేయలేకపోయాము.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>లోపం</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>స్థితి</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>సందేశం</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>డౌన్‌లోడ్‌లు</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>పీర్‌లు</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>బఫర్ అయినది</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>డౌన్‌లోడ్ అయినది</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>కాష్ పరిమాణం</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>సెషన్‌లు</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>మొదటికి వెళ్లు</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>మొదటికి వెళ్లు</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>వీడియో సమాచారాన్ని కనుగొంటోంది…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>మూలాలకు కనెక్ట్ చేస్తోంది…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>వీడియో డేటా కోసం వేచి ఉంది…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>మీరు సేవ్ చేసిన స్థానానికి తిరిగి వెళ్తోంది…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>ఎంచుకున్న స్థానాన్ని లోడ్ చేస్తోంది…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>డౌన్‌లోడ్ వేగం</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>పీర్‌లు (కనెక్ట్ అయినవి / తెలిసినవి)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>ఈ సెషన్‌లో డౌన్‌లోడ్ చేసినది</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>కాష్ కేటాయింపు / పరిమితి</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>కాష్‌లో ధృవీకరించిన డేటా</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>డేటా పంపుతున్న పీర్‌లు</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>రీడ్ విండోలో సిద్ధంగా ఉన్న డేటా</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>ప్లేయర్ నివేదించిన బఫర్</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>తొలగించిన భాగాలు</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>మళ్లీ డౌన్‌లోడ్ చేసిన భాగాలు</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>ఉపశీర్షికల రూపం</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>మీ ఉపశీర్షికలు ఇలా కనిపిస్తాయి.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>పరిమాణం</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>శైలి</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>బోల్డ్</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>చిన్నది</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>మధ్యస్థం</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>పెద్దది</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>నీడ</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>ముదురు</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>కాంట్రాస్ట్</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>లేత</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>అనుకూలం</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>యాడ్-ఆన్ మార్పులు సింక్ అయ్యాయి.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>స్థానిక యాడ్-ఆన్ మారింది, కానీ ఖాతా సింక్ విఫలమైంది.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>ఖాతా పునరుద్ధరించబడింది. లైబ్రరీ మరియు యాడ్-ఆన్‌లు సింక్ అయ్యాయి.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>మీరు సేవ్ చేసిన సెషన్ గడువు ముగిసింది. ఖాతాను మళ్లీ లింక్ చేయండి.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>ఖాతాను సింక్ చేయలేకపోయాము. మీరు ఇక్కడి నుండి మళ్లీ ప్రయత్నించవచ్చు.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>ఖాతా లింక్ చేయడం రద్దు చేయబడింది.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>లైబ్రరీ మరియు యాడ్-ఆన్‌లు సింక్ అయ్యాయి.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>ఖాతా సింక్ విఫలమైంది. మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>పరికరంలో సేవ్ చేయబడింది; లైబ్రరీ సింక్ తర్వాత మళ్లీ ప్రయత్నిస్తుంది.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>డేటాను ఎగుమతి చేసే ముందు మీ Stremio ఖాతాను లింక్ చేయండి.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>ఎగుమతి చేసిన డేటాను తెరవలేకపోయాము.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>వినియోగదారు డేటాను ఎగుమతి చేయలేకపోయాము. మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>క్యాలెండర్‌కు సబ్‌స్క్రైబ్ చేసే ముందు మీ Stremio ఖాతాను లింక్ చేయండి.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>ఈ తేదీకి కొత్త ఎపిసోడ్‌లు లేవు</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>పాస్‌వర్డ్ రీసెట్ పేజీని తెరవలేకపోయాము.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Traktని కనెక్ట్ చేసే ముందు మీ Stremio ఖాతాను లింక్ చేయండి.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>మీ Stremio సెషన్ గడువు ముగిసింది. ఖాతాను మళ్లీ లింక్ చేయండి.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Trakt స్క్రోబ్లింగ్ డిస్‌కనెక్ట్ చేయబడింది.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Stremio ఖాతాకు చెల్లుబాటు అయ్యే వినియోగదారు ఐడెంటిఫైయర్ లేదు.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Trakt ప్రామాణీకరణ పేజీని తెరవలేకపోయాము.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>బ్రౌజర్‌లో Trakt ప్రామాణీకరణను పూర్తి చేసి, ఆపై ఇక్కడికి తిరిగి రండి.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Traktని అప్‌డేట్ చేయలేకపోయాము. మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Trakt ప్రామాణీకరణ ఇంకా పూర్తి కాలేదు.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Trakt స్క్రోబ్లింగ్ కనెక్ట్ అయింది.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Trakt స్థితిని రిఫ్రెష్ చేయలేకపోయాము. మళ్లీ ప్రయత్నించడానికి ఇక్కడికి తిరిగి రండి.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Stremio క్యాలెండర్ సబ్‌స్క్రిప్షన్ తెరవబడింది.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>క్యాలెండర్ సబ్‌స్క్రిప్షన్‌ను తెరవలేకపోయాము.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>స్ట్రీమ్‌లు ఏవీ కనుగొనబడలేదు. ఈ టైటిల్‌ను అందించే యాడ్-ఆన్‌ను ఇన్‌స్టాల్ చేయండి.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>{0} స్ట్రీమ్‌లు అందుబాటులో ఉన్నాయి</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{1}లో {0} స్ట్రీమ్‌లు</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>URL/మాగ్నెట్ లింక్‌ను ప్లే చేయి</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>ఏదైనా సినిమా లేదా సిరీస్ చూడటం ప్రారంభించండి, అది ఇక్కడ కనిపిస్తుంది.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>ఖాతాను సింక్ చేయి</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>లోపం వివరాలు</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>సారాంశం</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>ఎపిసోడ్‌లు</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>ఎపిసోడ్‌లు</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 సెకను</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 సెకన్లు</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  నుండి  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>స్పేస్</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>సెట్టింగ్‌లు</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>యాడ్-ఆన్‌లు</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>అన్‌ఇన్‌స్టాల్ చేయి</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>కాన్ఫిగర్ చేయి</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>ప్రత్యేక ఎపిసోడ్‌లు</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>సీజన్ {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>ఎపిసోడ్ {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>ఎపిసోడ్</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>సినిమా</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>సిరీస్</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>ఛానల్</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>టీవీ ఛానల్</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>ఇతర</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ప్రొఫైల్ సెట్టింగ్‌లను తెరువు</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>కంటెంట్ రకం</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>కేటలాగ్</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ట్రైలర్</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>లైబ్రరీకి జోడించు</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>చూపించు</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ఉపశీర్షికల రంగు</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ఉపశీర్షికల నేపథ్య రంగు</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ఉపశీర్షికల అవుట్‌లైన్ రంగు</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>పూర్తి స్క్రీన్ ఆన్ / ఆఫ్ చేయి</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>ప్లేబ్యాక్ స్థానం</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ప్లే లేదా పాజ్ చేయి</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>మ్యూట్ చేయి</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>వాల్యూమ్</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ప్లేబ్యాక్ వేగం</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ఉపశీర్షికలు</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ఆడియో ట్రాక్‌లు</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>వీడియో స్కేల్</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>మరిన్ని ప్లేబ్యాక్ ఎంపికలు</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>పూర్తి లోపం వివరాలను తెరువు</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>లైబ్రరీకి జోడించు</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>ఎపిసోడ్‌లకు తిరిగి వెళ్ళు</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>స్ట్రీమ్ ప్రొవైడర్</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox యాప్ కంటైనర్‌లో Discord Rich Presence అందుబాటులో లేదు.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>యాప్ సస్పెన్షన్ మరియు ముగింపును Xbox నిర్వహిస్తుంది.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox యాప్ కంటైనర్‌లో బాహ్య డెస్క్‌టాప్ ప్లేయర్‌లు అందుబాటులో లేవు.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xboxలో హార్డ్‌వేర్ డీకోడింగ్‌ను Media Foundation నిర్వహిస్తుంది.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Nvidia డెస్క్‌టాప్ ప్రాసెసింగ్ నియంత్రణలు Xbox యాప్ కంటైనర్‌లో అందుబాటులో లేవు.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation వీడియో మోడ్‌ను ఎంచుకుంటుంది.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation ASS శైలి ఓవర్‌రైడ్‌లను అందించదు.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>నేటివ్ Xbox ఇంజిన్ బాహ్య స్ట్రీమింగ్ సర్వర్ URLను ఉపయోగించదు.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>{0} అన్నీ చూడు</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>లైబ్రరీకి జోడించు</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>లైబ్రరీ నుండి తీసివేయి</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>ఎపిసోడ్‌ను చూసినదిగా గుర్తించు</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>ఎపిసోడ్‌ను చూడనిదిగా గుర్తించు</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>ఖాతా కనెక్ట్ అయింది. సింక్ విఫలమైంది; మళ్లీ ప్రయత్నించడానికి “ఖాతాను సింక్ చేయి” ఎంచుకోండి.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>అన్నీ</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>అన్నీ</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>అనామక వినియోగదారు</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>శోధనను క్లియర్ చేయి</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>క్లిప్‌బోర్డ్‌లో చెల్లుబాటు అయ్యే URL లేదా మాగ్నెట్ లింక్ లేదు.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>కమ్యూనిటీ</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>ఇన్‌స్టాల్ చేసినవి</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>మీ లైబ్రరీ ఖాళీగా ఉంది. సినిమా లేదా సిరీస్‌ను దాని వివరాల పేజీ నుండి జోడించండి.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>ఎంచుకున్న ఫిల్టర్‌లకు సరిపోలే లైబ్రరీ అంశాలు ఏవీ లేవు.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>లాగిన్ చేయి / సైన్ అప్ చేయి</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>ప్లేబ్యాక్ పూర్తయినట్లు సేవ్ చేయలేకపోయాము. మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>ప్లేబ్యాక్ సమాచారం</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>కత్తిరించు</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>సరిపెట్టు</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>సాగదీయి</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>శోధన</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>స్ట్రీమ్‌లను చూడటానికి ఒక ఎపిసోడ్‌ను ఎంచుకోండి.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>గణాంకాలు</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>ఉపశీర్షికలను ఆన్ / ఆఫ్ చేయి</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>వీడియో స్కేల్</value>
+  </data>
+</root>

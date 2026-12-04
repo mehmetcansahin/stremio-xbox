@@ -1,0 +1,20 @@
+{
+  "profiles": {
+    "Stremio": {
+      "commandName": "MsixPackage"
+    },
+    "Stremio Desktop Development": {
+      "commandName": "MsixPackage",
+      "remoteDebugEnabled": false,
+      "doNotLaunchApp": false,
+      "nativeDebugging": false
+    },
+    "Stremio Xbox": {
+      "commandName": "MsixPackage",
+      "remoteDebugEnabled": true,
+      "authenticationMode": "Universal",
+      "doNotLaunchApp": false,
+      "nativeDebugging": false
+    }
+  }
+}

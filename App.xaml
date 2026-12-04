@@ -1,0 +1,1005 @@
+﻿<Application
+    x:Class="Stremio.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Stremio">
+
+    <Application.Resources>
+        <ResourceDictionary>
+        <DataTemplate x:Key="StremioWrappedButtonTextTemplate">
+            <TextBlock Text="{Binding}" TextWrapping="Wrap" TextAlignment="Center" />
+        </DataTemplate>
+        <LinearGradientBrush x:Key="StremioBackgroundBrush"
+                             StartPoint="0,1"
+                             EndPoint="1,0">
+            <GradientStop Color="#FF0C0B11" Offset="0" />
+            <GradientStop Color="#FF1A173E" Offset="1" />
+        </LinearGradientBrush>
+        <SolidColorBrush x:Key="StremioSidebarBrush" Color="Transparent" />
+        <SolidColorBrush x:Key="StremioSurfaceBrush" Color="#0DFFFFFF" />
+        <SolidColorBrush x:Key="StremioSurfaceRaisedBrush" Color="#14FFFFFF" />
+        <SolidColorBrush x:Key="StremioAccentBrush" Color="#FF7B5BF5" />
+        <SolidColorBrush x:Key="StremioAccentBrightBrush" Color="#FFA18CFF" />
+        <SolidColorBrush x:Key="StremioTextBrush" Color="#E6FFFFFF" />
+        <SolidColorBrush x:Key="StremioMutedTextBrush" Color="#99FFFFFF" />
+        <SolidColorBrush x:Key="StremioSubtleTextBrush" Color="#59FFFFFF" />
+        <SolidColorBrush x:Key="StremioBorderBrush" Color="#1FFFFFFF" />
+        <!-- Success green (user decision 2026-10-21). Text and the toggle knob on it use the dark
+             foreground; the colour is too light for white text. -->
+        <SolidColorBrush x:Key="StremioSuccessBrush" Color="#FF3DFFA8" />
+        <SolidColorBrush x:Key="StremioOnSuccessBrush" Color="#FF0C0B11" />
+        <FontFamily x:Key="StremioFontFamily">/Assets/Fonts/PlusJakartaSans.ttf#Plus Jakarta Sans</FontFamily>
+
+        <!-- Official stremio-web palette (src/App/styles.less): the modal background colour and the
+             outer glow (0 0 15px #7B5BF5 at 37%). XAML has no blur, so the glow is three 4 px rings
+             whose alpha follows that shadow's falloff (about 15%, 8% and 3.5% at 2, 6 and 10 px). -->
+        <SolidColorBrush x:Key="StremioModalBackgroundBrush" Color="#FF0F0D20" />
+        <SolidColorBrush x:Key="StremioGlowEdgeBrush" Color="#5E7B5BF5" />
+        <SolidColorBrush x:Key="StremioGlowInnerBrush" Color="#257B5BF5" />
+        <SolidColorBrush x:Key="StremioGlowMiddleBrush" Color="#147B5BF5" />
+        <SolidColorBrush x:Key="StremioGlowOuterBrush" Color="#097B5BF5" />
+
+        <!-- Focus: one white ring, as stremio-web's focus outline (App/styles.less: the focus outline
+             size in the primary foreground colour, and the white ring MetaItem draws
+             around a focused poster). The two theme keys give the same ring to the controls that keep
+             a system template (hyperlinks, toggles, list, menu and drop-down items); the transparent
+             inner line leaves a one-pixel gap between the ring and the control. -->
+        <SolidColorBrush x:Key="StremioFocusRingBrush" Color="#FFFFFFFF" />
+        <SolidColorBrush x:Key="SystemControlFocusVisualPrimaryBrush" Color="#FFFFFFFF" />
+        <SolidColorBrush x:Key="SystemControlFocusVisualSecondaryBrush" Color="Transparent" />
+
+        <!-- Controls read ContentControlThemeFontFamily from their theme style, which beats the Page
+             font, so without this Button, ComboBox, TextBox, ListViewItem, ToggleSwitch, ToolTip and
+             dialog text rendered in Segoe UI. Plus Jakarta Sans has Latin (with Vietnamese) only; the
+             system font fallback draws Greek, Cyrillic, Arabic and Hebrew in Segoe UI, Indic scripts in
+             Nirmala UI and CJK in the language's UI font, as it already does for every TextBlock. -->
+        <FontFamily x:Key="ContentControlThemeFontFamily">/Assets/Fonts/PlusJakartaSans.ttf#Plus Jakarta Sans</FontFamily>
+
+        <!-- The system accent (green on Xbox) reaches these controls through theme keys; the
+             official app uses its purple accent, and success green for a toggle that is on. -->
+        <StaticResource x:Key="ToggleSwitchFillOn" ResourceKey="StremioSuccessBrush" />
+        <StaticResource x:Key="ToggleSwitchFillOnPointerOver" ResourceKey="StremioSuccessBrush" />
+        <StaticResource x:Key="ToggleSwitchStrokeOnPointerOver" ResourceKey="StremioSuccessBrush" />
+        <StaticResource x:Key="ToggleSwitchKnobFillOn" ResourceKey="StremioOnSuccessBrush" />
+        <StaticResource x:Key="ToggleSwitchKnobFillOnPointerOver" ResourceKey="StremioOnSuccessBrush" />
+        <StaticResource x:Key="ToggleSwitchKnobFillOnPressed" ResourceKey="StremioOnSuccessBrush" />
+        <StaticResource x:Key="SliderTrackValueFill" ResourceKey="StremioAccentBrush" />
+        <StaticResource x:Key="SliderTrackValueFillPointerOver" ResourceKey="StremioAccentBrush" />
+        <StaticResource x:Key="SliderTrackValueFillPressed" ResourceKey="StremioAccentBrush" />
+        <StaticResource x:Key="SliderThumbBackground" ResourceKey="StremioAccentBrush" />
+        <StaticResource x:Key="SliderThumbBackgroundPointerOver" ResourceKey="StremioAccentBrightBrush" />
+        <StaticResource x:Key="SliderThumbBackgroundPressed" ResourceKey="StremioAccentBrightBrush" />
+        <SolidColorBrush x:Key="SliderTrackFill" Color="#337B5BF5" />
+        <SolidColorBrush x:Key="SliderTrackFillPointerOver" Color="#4D7B5BF5" />
+        <SolidColorBrush x:Key="SliderTrackFillPressed" Color="#337B5BF5" />
+        <StaticResource x:Key="CheckBoxCheckBackgroundFillChecked" ResourceKey="StremioAccentBrush" />
+        <StaticResource x:Key="CheckBoxCheckBackgroundFillCheckedPointerOver" ResourceKey="StremioAccentBrush" />
+        <StaticResource x:Key="CheckBoxCheckBackgroundStrokeIndeterminate" ResourceKey="StremioAccentBrush" />
+        <StaticResource x:Key="CheckBoxCheckBackgroundStrokeIndeterminatePointerOver" ResourceKey="StremioAccentBrush" />
+        <StaticResource x:Key="HyperlinkButtonForeground" ResourceKey="StremioAccentBrush" />
+        <StaticResource x:Key="HyperlinkButtonForegroundPointerOver" ResourceKey="StremioAccentBrightBrush" />
+        <StaticResource x:Key="HyperlinkButtonForegroundPressed" ResourceKey="StremioAccentBrightBrush" />
+
+        <!-- Text fields: the official dark overlay field. The focused system field turned white with
+             black text; the implicit TextBox style below marks focus with a purple ring instead, and
+             these keys give PasswordBox (which keeps its system template) the same colours. -->
+        <StaticResource x:Key="TextControlBackground" ResourceKey="StremioSurfaceRaisedBrush" />
+        <StaticResource x:Key="TextControlBackgroundPointerOver" ResourceKey="StremioSurfaceRaisedBrush" />
+        <StaticResource x:Key="TextControlBackgroundFocused" ResourceKey="StremioSurfaceRaisedBrush" />
+        <StaticResource x:Key="TextControlBorderBrush" ResourceKey="StremioBorderBrush" />
+        <SolidColorBrush x:Key="TextControlBorderBrushPointerOver" Color="#66FFFFFF" />
+        <StaticResource x:Key="TextControlBorderBrushFocused" ResourceKey="StremioAccentBrush" />
+        <StaticResource x:Key="TextControlForeground" ResourceKey="StremioTextBrush" />
+        <StaticResource x:Key="TextControlForegroundPointerOver" ResourceKey="StremioTextBrush" />
+        <StaticResource x:Key="TextControlForegroundFocused" ResourceKey="StremioTextBrush" />
+        <StaticResource x:Key="TextControlPlaceholderForeground" ResourceKey="StremioMutedTextBrush" />
+        <StaticResource x:Key="TextControlPlaceholderForegroundPointerOver" ResourceKey="StremioMutedTextBrush" />
+        <StaticResource x:Key="TextControlPlaceholderForegroundFocused" ResourceKey="StremioMutedTextBrush" />
+        <StaticResource x:Key="TextControlSelectionHighlightColor" ResourceKey="StremioAccentBrush" />
+        <SolidColorBrush x:Key="TextControlButtonBackground" Color="Transparent" />
+        <StaticResource x:Key="TextControlButtonBackgroundPointerOver" ResourceKey="StremioBorderBrush" />
+        <StaticResource x:Key="TextControlButtonBackgroundPressed" ResourceKey="StremioAccentBrush" />
+        <SolidColorBrush x:Key="TextControlButtonBorderBrush" Color="Transparent" />
+        <SolidColorBrush x:Key="TextControlButtonBorderBrushPointerOver" Color="Transparent" />
+        <SolidColorBrush x:Key="TextControlButtonBorderBrushPressed" Color="Transparent" />
+        <StaticResource x:Key="TextControlButtonForeground" ResourceKey="StremioMutedTextBrush" />
+        <StaticResource x:Key="TextControlButtonForegroundPointerOver" ResourceKey="StremioTextBrush" />
+        <SolidColorBrush x:Key="TextControlButtonForegroundPressed" Color="White" />
+
+        <!-- Menus and drop-downs: the official popup surface. Keys, not only an implicit style, so a
+             menu whose code sets its own presenter style (playback statistics) gets them too. -->
+        <StaticResource x:Key="MenuFlyoutPresenterBackground" ResourceKey="StremioModalBackgroundBrush" />
+        <StaticResource x:Key="MenuFlyoutPresenterBorderBrush" ResourceKey="StremioGlowEdgeBrush" />
+        <Thickness x:Key="MenuFlyoutPresenterBorderThemeThickness">1</Thickness>
+        <Thickness x:Key="MenuFlyoutPresenterThemePadding">0,6</Thickness>
+        <StaticResource x:Key="ComboBoxDropDownBackground" ResourceKey="StremioModalBackgroundBrush" />
+        <StaticResource x:Key="ComboBoxDropDownBorderBrush" ResourceKey="StremioGlowEdgeBrush" />
+        <StaticResource x:Key="ToolTipBackground" ResourceKey="StremioModalBackgroundBrush" />
+        <SolidColorBrush x:Key="ToolTipBorderBrush" Color="Transparent" />
+        <StaticResource x:Key="ToolTipForeground" ResourceKey="StremioTextBrush" />
+
+        <LinearGradientBrush x:Key="PrototypeBackgroundBrush"
+                             StartPoint="0,0"
+                             EndPoint="1,1">
+            <GradientStop Color="#FF070910" Offset="0" />
+            <GradientStop Color="#FF101427" Offset="0.58" />
+            <GradientStop Color="#FF090B13" Offset="1" />
+        </LinearGradientBrush>
+        <Style x:Key="StremioNavButtonStyle" TargetType="Button">
+            <Setter Property="Width" Value="68" />
+            <Setter Property="Height" Value="68" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="Margin" Value="0" />
+            <Setter Property="FontFamily" Value="Segoe MDL2 Assets" />
+            <Setter Property="FontSize" Value="28" />
+            <Setter Property="Foreground" Value="{StaticResource StremioMutedTextBrush}" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="CornerRadius" Value="14" />
+            <Setter Property="UseSystemFocusVisuals" Value="True" />
+            <Setter Property="FocusVisualPrimaryBrush" Value="{StaticResource StremioFocusRingBrush}" />
+            <Setter Property="FocusVisualSecondaryBrush" Value="Transparent" />
+            <Setter Property="FocusVisualPrimaryThickness" Value="2" />
+            <Setter Property="FocusVisualSecondaryThickness" Value="1" />
+        </Style>
+
+        <!-- Header glyph actions: the shared round focus ring. -->
+        <Style x:Key="StremioHeaderIconButtonStyle" TargetType="Button">
+            <Setter Property="Width" Value="40" />
+            <Setter Property="Height" Value="40" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="FontFamily" Value="Segoe MDL2 Assets" />
+            <Setter Property="FontSize" Value="22" />
+            <Setter Property="Foreground" Value="{StaticResource StremioMutedTextBrush}" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="CornerRadius" Value="20" />
+            <Setter Property="UseSystemFocusVisuals" Value="True" />
+            <Setter Property="FocusVisualPrimaryBrush" Value="{StaticResource StremioFocusRingBrush}" />
+            <Setter Property="FocusVisualSecondaryBrush" Value="Transparent" />
+            <Setter Property="FocusVisualPrimaryThickness" Value="2" />
+            <Setter Property="FocusVisualSecondaryThickness" Value="1" />
+        </Style>
+
+        <Style x:Key="StremioPlayerButtonStyle" TargetType="Button">
+            <Setter Property="Width" Value="50" />
+            <Setter Property="Height" Value="50" />
+            <Setter Property="Padding" Value="12" />
+            <Setter Property="Margin" Value="0" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="Background" Value="#52000000" />
+            <Setter Property="BorderBrush" Value="#3DFFFFFF" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="25" />
+            <Setter Property="UseSystemFocusVisuals" Value="True" />
+            <Setter Property="FocusVisualPrimaryBrush" Value="{StaticResource StremioFocusRingBrush}" />
+            <Setter Property="FocusVisualSecondaryBrush" Value="Transparent" />
+            <Setter Property="FocusVisualPrimaryThickness" Value="2" />
+            <Setter Property="FocusVisualSecondaryThickness" Value="1" />
+        </Style>
+
+        <Style x:Key="StremioNavSelectedLabelStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="11" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Foreground" Value="{StaticResource StremioAccentBrush}" />
+            <Setter Property="TextAlignment" Value="Center" />
+            <Setter Property="IsHitTestVisible" Value="False" />
+        </Style>
+
+        <!-- Shrinks a selected route label that is wider than its rail slot
+             (TV type, enlarged text, long translations) instead of clipping it. -->
+        <Style x:Key="StremioNavSelectedLabelFitStyle" TargetType="Viewbox">
+            <Setter Property="Margin" Value="2,48,2,0" />
+            <Setter Property="HorizontalAlignment" Value="Center" />
+            <Setter Property="VerticalAlignment" Value="Top" />
+            <Setter Property="Stretch" Value="Uniform" />
+            <Setter Property="StretchDirection" Value="DownOnly" />
+            <Setter Property="IsHitTestVisible" Value="False" />
+        </Style>
+
+        <Style x:Key="StremioActionButtonStyle" TargetType="Button">
+            <Setter Property="MinHeight" Value="48" />
+            <Setter Property="Padding" Value="22,10" />
+            <Setter Property="FontSize" Value="17" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Foreground" Value="{StaticResource StremioTextBrush}" />
+            <Setter Property="Background" Value="{StaticResource StremioSurfaceRaisedBrush}" />
+            <Setter Property="BorderBrush" Value="{StaticResource StremioBorderBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="24" />
+            <Setter Property="UseSystemFocusVisuals" Value="True" />
+            <Setter Property="FocusVisualPrimaryBrush" Value="{StaticResource StremioFocusRingBrush}" />
+            <Setter Property="FocusVisualSecondaryBrush" Value="Transparent" />
+            <Setter Property="FocusVisualPrimaryThickness" Value="2" />
+            <Setter Property="FocusVisualSecondaryThickness" Value="1" />
+        </Style>
+
+        <Style x:Key="StremioPrimaryActionButtonStyle"
+               TargetType="Button"
+               BasedOn="{StaticResource StremioActionButtonStyle}">
+            <Setter Property="Background" Value="{StaticResource StremioAccentBrush}" />
+            <Setter Property="BorderThickness" Value="0" />
+        </Style>
+
+        <!-- The system ComboBox template fills a focused field, and the selected
+             dropdown item, with the system accent (green on Xbox). The rest of the
+             app marks focus with the white ring only, so a focused field
+             keeps its own background and dropdown selection uses the Stremio accent.
+             The implicit ComboBoxItem style is ComboBoxItemRevealStyle, which reads
+             the ComboBoxItemReveal* keys, not ComboBoxItemBackgroundSelected*. -->
+        <SolidColorBrush x:Key="ComboBoxBackgroundUnfocused" Color="Transparent" />
+        <SolidColorBrush x:Key="ComboBoxItemRevealBackgroundSelected" Color="#4D7B5BF5" />
+        <SolidColorBrush x:Key="ComboBoxItemRevealBackgroundSelectedUnfocused" Color="#4D7B5BF5" />
+        <SolidColorBrush x:Key="ComboBoxItemRevealBackgroundSelectedPointerOver" Color="#667B5BF5" />
+        <SolidColorBrush x:Key="ComboBoxItemRevealBackgroundSelectedPressed" Color="#807B5BF5" />
+
+        <Style x:Key="StremioDiscoverComboBoxStyle" TargetType="ComboBox">
+            <Setter Property="MinHeight" Value="42" />
+            <Setter Property="Padding" Value="18,6" />
+            <Setter Property="FontSize" Value="15" />
+            <Setter Property="Foreground" Value="{StaticResource StremioTextBrush}" />
+            <Setter Property="Background" Value="{StaticResource StremioSurfaceRaisedBrush}" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="CornerRadius" Value="22" />
+            <Setter Property="UseSystemFocusVisuals" Value="True" />
+            <Setter Property="FocusVisualPrimaryBrush" Value="{StaticResource StremioFocusRingBrush}" />
+            <Setter Property="FocusVisualSecondaryBrush" Value="Transparent" />
+            <Setter Property="FocusVisualPrimaryThickness" Value="2" />
+            <Setter Property="FocusVisualSecondaryThickness" Value="1" />
+        </Style>
+
+        <!-- stremio-web's Chip (components/Chips/Chip): weight 500, and a selected chip on the
+             quaternary accent, not the purple one. -->
+        <SolidColorBrush x:Key="StremioChipSelectedBrush" Color="#FF1245A6" />
+        <Style x:Key="StremioFilterButtonStyle" TargetType="Button">
+            <Setter Property="MinHeight" Value="42" />
+            <Setter Property="Padding" Value="20,7" />
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="FontWeight" Value="Medium" />
+            <Setter Property="Foreground" Value="{StaticResource StremioMutedTextBrush}" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="CornerRadius" Value="21" />
+            <Setter Property="UseSystemFocusVisuals" Value="True" />
+            <Setter Property="FocusVisualPrimaryBrush" Value="{StaticResource StremioFocusRingBrush}" />
+            <Setter Property="FocusVisualSecondaryBrush" Value="Transparent" />
+            <Setter Property="FocusVisualPrimaryThickness" Value="2" />
+            <Setter Property="FocusVisualSecondaryThickness" Value="1" />
+        </Style>
+
+        <Style x:Key="StremioSelectedFilterButtonStyle"
+               TargetType="Button"
+               BasedOn="{StaticResource StremioFilterButtonStyle}">
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="Background" Value="{StaticResource StremioChipSelectedBrush}" />
+        </Style>
+
+        <Style x:Key="StremioSettingsNavButtonStyle"
+               TargetType="Button"
+               BasedOn="{StaticResource StremioFilterButtonStyle}">
+            <Setter Property="ContentTemplate">
+                <Setter.Value>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding}" TextWrapping="WrapWholeWords" TextTrimming="CharacterEllipsis" />
+                    </DataTemplate>
+                </Setter.Value>
+            </Setter>
+            <Setter Property="Width" Value="210" />
+            <Setter Property="MinHeight" Value="44" />
+            <Setter Property="Padding" Value="28,8" />
+            <Setter Property="FontSize" Value="16" />
+            <Setter Property="HorizontalContentAlignment" Value="Left" />
+        </Style>
+
+        <Style x:Key="StremioSelectedSettingsNavButtonStyle"
+               TargetType="Button"
+               BasedOn="{StaticResource StremioSettingsNavButtonStyle}">
+            <Setter Property="Foreground" Value="{StaticResource StremioTextBrush}" />
+            <Setter Property="Background" Value="{StaticResource StremioSurfaceRaisedBrush}" />
+        </Style>
+
+        <!-- Media cards: stremio-web rings only the poster of a focused MetaItem, not its title.
+             The card draws that ring itself (PosterFocusRing over the poster image, shown by
+             MainPage.PosterFocusRing_FocusChanged), so the system ring around the whole card is off. -->
+        <Style x:Key="StremioPosterButtonStyle" TargetType="Button">
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="Margin" Value="0" />
+            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+            <Setter Property="VerticalContentAlignment" Value="Stretch" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="CornerRadius" Value="10" />
+            <Setter Property="UseSystemFocusVisuals" Value="False" />
+        </Style>
+
+        <!-- Rows and bare content (sources, episodes, See All, the profile avatar): transparent,
+             with the shared focus ring around the whole control. -->
+        <Style x:Key="StremioPlainButtonStyle" TargetType="Button">
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="Margin" Value="0" />
+            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+            <Setter Property="VerticalContentAlignment" Value="Stretch" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="CornerRadius" Value="10" />
+            <Setter Property="UseSystemFocusVisuals" Value="True" />
+            <Setter Property="FocusVisualPrimaryBrush" Value="{StaticResource StremioFocusRingBrush}" />
+            <Setter Property="FocusVisualSecondaryBrush" Value="Transparent" />
+            <Setter Property="FocusVisualPrimaryThickness" Value="2" />
+            <Setter Property="FocusVisualSecondaryThickness" Value="1" />
+        </Style>
+
+        <!-- Read-only Settings rows (the Shortcuts table): a focus stop each, so a gamepad walks
+             the list and scrolls it into view. The ring sits outside the row, which keeps the layout. -->
+        <Style x:Key="StremioSettingsInfoRowStyle" TargetType="ContentControl">
+            <Setter Property="IsTabStop" Value="True" />
+            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+            <Setter Property="VerticalContentAlignment" Value="Stretch" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="FocusVisualMargin" Value="-8,-5" />
+            <Setter Property="UseSystemFocusVisuals" Value="True" />
+            <Setter Property="FocusVisualPrimaryBrush" Value="{StaticResource StremioFocusRingBrush}" />
+            <Setter Property="FocusVisualSecondaryBrush" Value="Transparent" />
+            <Setter Property="FocusVisualPrimaryThickness" Value="2" />
+            <Setter Property="FocusVisualSecondaryThickness" Value="1" />
+        </Style>
+
+        <!-- Text actions in Settings and the profile menu: stremio-web's Settings links
+             (routes/Settings/components/Link: primary accent label, no underline, 2rem rows).
+             TargetType ButtonBase so a HyperlinkButton keeps its NavigateUri and a Button its
+             Click handler while both look the same. The negative leading margin lines the text up
+             with the column; the padding keeps the focus ring off the letters. -->
+        <Style x:Key="StremioLinkButtonStyle" TargetType="ButtonBase">
+            <Setter Property="Padding" Value="8,4" />
+            <Setter Property="Margin" Value="-8,0,0,0" />
+            <Setter Property="MinHeight" Value="0" />
+            <Setter Property="FontSize" Value="16" />
+            <Setter Property="Foreground" Value="{StaticResource StremioAccentBrightBrush}" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="HorizontalContentAlignment" Value="Left" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+            <!-- A HyperlinkButton underlines the text block it makes for string content; a template
+             of our own shows the label like the Buttons beside it. -->
+            <Setter Property="ContentTemplate">
+                <Setter.Value>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding}" />
+                    </DataTemplate>
+                </Setter.Value>
+            </Setter>
+            <Setter Property="UseSystemFocusVisuals" Value="True" />
+            <Setter Property="FocusVisualPrimaryBrush" Value="{StaticResource StremioFocusRingBrush}" />
+            <Setter Property="FocusVisualSecondaryBrush" Value="Transparent" />
+            <Setter Property="FocusVisualPrimaryThickness" Value="2" />
+            <Setter Property="FocusVisualSecondaryThickness" Value="1" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ButtonBase">
+                        <Grid x:Name="RootGrid" Background="{TemplateBinding Background}" CornerRadius="{TemplateBinding CornerRadius}">
+                            <VisualStateManager.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualState x:Name="Normal" />
+                                    <VisualState x:Name="PointerOver">
+                                        <VisualState.Setters>
+                                            <Setter Target="RootGrid.Background" Value="{StaticResource StremioSurfaceBrush}" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="Pressed">
+                                        <VisualState.Setters>
+                                            <Setter Target="RootGrid.Background" Value="{StaticResource StremioSurfaceRaisedBrush}" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="Disabled">
+                                        <VisualState.Setters>
+                                            <Setter Target="ContentPresenter.Opacity" Value="0.5" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                </VisualStateGroup>
+                            </VisualStateManager.VisualStateGroups>
+                            <ContentPresenter x:Name="ContentPresenter"
+                                              Content="{TemplateBinding Content}"
+                                              ContentTemplate="{TemplateBinding ContentTemplate}"
+                                              ContentTransitions="{TemplateBinding ContentTransitions}"
+                                              Padding="{TemplateBinding Padding}"
+                                              Foreground="{TemplateBinding Foreground}"
+                                              FontSize="{TemplateBinding FontSize}"
+                                              FontWeight="{TemplateBinding FontWeight}"
+                                              HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                              VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"
+                                              AutomationProperties.AccessibilityView="Raw" />
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Implicit: every HyperlinkButton (Settings links, the profile menu's Log out, the sign-up
+             terms) looks like the link Buttons beside it. ToggleSwitch rounds its focus ring in
+             MainPage.ToggleSwitchFocusRing_Loaded: the ring is drawn on a template part. -->
+        <Style TargetType="HyperlinkButton" BasedOn="{StaticResource StremioLinkButtonStyle}" />
+
+        <Style x:Key="StremioPosterListItemStyle" TargetType="ListViewItem">
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="Margin" Value="0" />
+            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+            <Setter Property="VerticalContentAlignment" Value="Stretch" />
+            <Setter Property="IsTabStop" Value="False" />
+            <Setter Property="UseSystemFocusVisuals" Value="False" />
+        </Style>
+
+        <Style x:Key="StremioPosterGridItemStyle" TargetType="GridViewItem">
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="Margin" Value="0" />
+            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+            <Setter Property="VerticalContentAlignment" Value="Stretch" />
+            <Setter Property="IsTabStop" Value="False" />
+            <Setter Property="UseSystemFocusVisuals" Value="False" />
+        </Style>
+
+        <Style x:Key="StremioDiscoverFullPosterGridItemStyle"
+               TargetType="GridViewItem"
+               BasedOn="{StaticResource StremioPosterGridItemStyle}">
+            <Setter Property="Margin" Value="0,15,0,15" />
+        </Style>
+
+        <Style x:Key="StremioSectionTitleStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="27" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Foreground" Value="{StaticResource StremioTextBrush}" />
+        </Style>
+
+        <Style x:Key="StremioSettingLabelStyle" TargetType="TextBlock">
+            <Setter Property="TextWrapping" Value="Wrap" />
+            <Setter Property="FontSize" Value="17" />
+            <Setter Property="Foreground" Value="{StaticResource StremioTextBrush}" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <!-- Inside the label column, so long labels wrap before the control instead of touching it. -->
+            <Setter Property="Padding" Value="0,0,12,0" />
+        </Style>
+
+        <!-- The system TextBox template paints a focused field white and switches its text to the light
+             theme. This copy keeps the field's own background and draws the focus as the shared white
+             ring, which also shows on fields without a border (the addon search). The header search
+             clears StremioTextBoxFocusBrush and rings its whole pill instead, like stremio-web's
+             SearchBar :focus-within. Single-line text and placeholder sit centred in a tall field. -->
+        <StaticResource x:Key="StremioTextBoxFocusBrush" ResourceKey="StremioFocusRingBrush" />
+        <Style TargetType="TextBox">
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="TextBox">
+                        <Grid>
+                            <Grid.Resources>
+                                <Style x:Name="DeleteButtonStyle" TargetType="Button">
+                                    <Setter Property="Template">
+                                        <Setter.Value>
+                                            <ControlTemplate TargetType="Button">
+                                                <Grid x:Name="ButtonLayoutGrid"
+                                                      BorderBrush="{ThemeResource TextControlButtonBorderBrush}"
+                                                      BorderThickness="{TemplateBinding BorderThickness}"
+                                                      Background="{ThemeResource TextControlButtonBackground}"
+                                                      CornerRadius="10">
+                                                    <VisualStateManager.VisualStateGroups>
+                                                        <VisualStateGroup x:Name="CommonStates">
+                                                            <VisualState x:Name="Normal" />
+                                                            <VisualState x:Name="PointerOver">
+                                                                <VisualState.Setters>
+                                                                    <Setter Target="ButtonLayoutGrid.Background" Value="{ThemeResource TextControlButtonBackgroundPointerOver}" />
+                                                                    <Setter Target="GlyphElement.Foreground" Value="{ThemeResource TextControlButtonForegroundPointerOver}" />
+                                                                </VisualState.Setters>
+                                                            </VisualState>
+                                                            <VisualState x:Name="Pressed">
+                                                                <VisualState.Setters>
+                                                                    <Setter Target="ButtonLayoutGrid.Background" Value="{ThemeResource TextControlButtonBackgroundPressed}" />
+                                                                    <Setter Target="GlyphElement.Foreground" Value="{ThemeResource TextControlButtonForegroundPressed}" />
+                                                                </VisualState.Setters>
+                                                            </VisualState>
+                                                            <VisualState x:Name="Disabled">
+                                                                <VisualState.Setters>
+                                                                    <Setter Target="ButtonLayoutGrid.Opacity" Value="0" />
+                                                                </VisualState.Setters>
+                                                            </VisualState>
+                                                        </VisualStateGroup>
+                                                    </VisualStateManager.VisualStateGroups>
+                                                    <TextBlock x:Name="GlyphElement"
+                                                               Foreground="{ThemeResource TextControlButtonForeground}"
+                                                               VerticalAlignment="Center"
+                                                               HorizontalAlignment="Center"
+                                                               FontStyle="Normal"
+                                                               FontSize="12"
+                                                               Text="&#xE10A;"
+                                                               FontFamily="{ThemeResource SymbolThemeFontFamily}"
+                                                               AutomationProperties.AccessibilityView="Raw" />
+                                                </Grid>
+                                            </ControlTemplate>
+                                        </Setter.Value>
+                                    </Setter>
+                                </Style>
+                            </Grid.Resources>
+                            <VisualStateManager.VisualStateGroups>
+                                <VisualStateGroup x:Name="CommonStates">
+                                    <VisualState x:Name="Normal" />
+                                    <VisualState x:Name="Disabled">
+                                        <VisualState.Setters>
+                                            <Setter Target="HeaderContentPresenter.Foreground" Value="{ThemeResource TextControlHeaderForegroundDisabled}" />
+                                            <Setter Target="BorderElement.Background" Value="{ThemeResource TextControlBackgroundDisabled}" />
+                                            <Setter Target="BorderElement.BorderBrush" Value="{ThemeResource TextControlBorderBrushDisabled}" />
+                                            <Setter Target="ContentElement.Foreground" Value="{ThemeResource TextControlForegroundDisabled}" />
+                                            <Setter Target="PlaceholderTextContentPresenter.Foreground" Value="{ThemeResource TextControlPlaceholderForegroundDisabled}" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="PointerOver">
+                                        <VisualState.Setters>
+                                            <Setter Target="BorderElement.BorderBrush" Value="{ThemeResource TextControlBorderBrushPointerOver}" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="Focused">
+                                        <VisualState.Setters>
+                                            <Setter Target="FocusElement.Opacity" Value="1" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="ButtonStates">
+                                    <VisualState x:Name="ButtonVisible">
+                                        <VisualState.Setters>
+                                            <Setter Target="DeleteButton.Visibility" Value="Visible" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="ButtonCollapsed" />
+                                </VisualStateGroup>
+                            </VisualStateManager.VisualStateGroups>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="*" />
+                            </Grid.RowDefinitions>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <ContentPresenter x:Name="HeaderContentPresenter"
+                                              Grid.ColumnSpan="2"
+                                              Content="{TemplateBinding Header}"
+                                              ContentTemplate="{TemplateBinding HeaderTemplate}"
+                                              FontWeight="Normal"
+                                              Foreground="{ThemeResource TextControlHeaderForeground}"
+                                              Margin="{ThemeResource TextBoxTopHeaderMargin}"
+                                              TextWrapping="Wrap"
+                                              VerticalAlignment="Top"
+                                              Visibility="Collapsed" />
+                            <Border x:Name="BorderElement"
+                                    Grid.Row="1"
+                                    Grid.ColumnSpan="2"
+                                    Background="{TemplateBinding Background}"
+                                    BorderBrush="{TemplateBinding BorderBrush}"
+                                    BorderThickness="{TemplateBinding BorderThickness}"
+                                    CornerRadius="{TemplateBinding CornerRadius}"
+                                    Control.IsTemplateFocusTarget="True"
+                                    MinWidth="{ThemeResource TextControlThemeMinWidth}"
+                                    MinHeight="{ThemeResource TextControlThemeMinHeight}" />
+                            <ScrollViewer x:Name="ContentElement"
+                                          Grid.Row="1"
+                                          VerticalAlignment="Center"
+                                          HorizontalScrollMode="{TemplateBinding ScrollViewer.HorizontalScrollMode}"
+                                          HorizontalScrollBarVisibility="{TemplateBinding ScrollViewer.HorizontalScrollBarVisibility}"
+                                          VerticalScrollMode="{TemplateBinding ScrollViewer.VerticalScrollMode}"
+                                          VerticalScrollBarVisibility="{TemplateBinding ScrollViewer.VerticalScrollBarVisibility}"
+                                          IsHorizontalRailEnabled="{TemplateBinding ScrollViewer.IsHorizontalRailEnabled}"
+                                          IsVerticalRailEnabled="{TemplateBinding ScrollViewer.IsVerticalRailEnabled}"
+                                          IsDeferredScrollingEnabled="{TemplateBinding ScrollViewer.IsDeferredScrollingEnabled}"
+                                          Margin="{TemplateBinding BorderThickness}"
+                                          Padding="{TemplateBinding Padding}"
+                                          IsTabStop="False"
+                                          AutomationProperties.AccessibilityView="Raw"
+                                          ZoomMode="Disabled" />
+                            <TextBlock x:Name="PlaceholderTextContentPresenter"
+                                       Grid.Row="1"
+                                       VerticalAlignment="Center"
+                                       Grid.ColumnSpan="2"
+                                       Foreground="{Binding PlaceholderForeground, RelativeSource={RelativeSource TemplatedParent}, TargetNullValue={ThemeResource TextControlPlaceholderForeground}}"
+                                       Margin="{TemplateBinding BorderThickness}"
+                                       Padding="{TemplateBinding Padding}"
+                                       Text="{TemplateBinding PlaceholderText}"
+                                       TextAlignment="{TemplateBinding TextAlignment}"
+                                       TextWrapping="{TemplateBinding TextWrapping}"
+                                       IsHitTestVisible="False" />
+                            <Button x:Name="DeleteButton"
+                                    Grid.Row="1"
+                                    Grid.Column="1"
+                                    Style="{StaticResource DeleteButtonStyle}"
+                                    BorderThickness="{TemplateBinding BorderThickness}"
+                                    Margin="{ThemeResource HelperButtonThemePadding}"
+                                    IsTabStop="False"
+                                    Visibility="Collapsed"
+                                    AutomationProperties.AccessibilityView="Raw"
+                                    FontSize="{TemplateBinding FontSize}"
+                                    MinWidth="34"
+                                    VerticalAlignment="Stretch" />
+                            <Border x:Name="FocusElement"
+                                    Grid.Row="1"
+                                    Grid.ColumnSpan="2"
+                                    BorderBrush="{ThemeResource StremioTextBoxFocusBrush}"
+                                    BorderThickness="2"
+                                    CornerRadius="{TemplateBinding CornerRadius}"
+                                    Opacity="0"
+                                    IsHitTestVisible="False" />
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style TargetType="PasswordBox">
+            <Setter Property="CornerRadius" Value="12" />
+        </Style>
+
+        <Style TargetType="ProgressRing">
+            <Setter Property="Foreground" Value="{StaticResource StremioAccentBrush}" />
+        </Style>
+
+        <!-- Menu items do not read ContentControlThemeFontFamily and a popup does not inherit the
+             Page font, so the items name the Stremio font themselves. -->
+        <Style TargetType="MenuFlyoutPresenter">
+            <Setter Property="CornerRadius" Value="12" />
+        </Style>
+        <Style TargetType="MenuFlyoutItem">
+            <Setter Property="FontFamily" Value="{StaticResource StremioFontFamily}" />
+        </Style>
+        <Style TargetType="ToggleMenuFlyoutItem">
+            <Setter Property="FontFamily" Value="{StaticResource StremioFontFamily}" />
+        </Style>
+        <Style TargetType="MenuFlyoutSubItem">
+            <Setter Property="FontFamily" Value="{StaticResource StremioFontFamily}" />
+        </Style>
+
+        <!-- Official tooltip: the modal surface, 12 px corners and the purple glow. The glow rings sit
+             outside the tooltip's bounds so its placement does not move. -->
+        <Style TargetType="ToolTip">
+            <Setter Property="Padding" Value="16,8" />
+            <Setter Property="FontSize" Value="15" />
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ToolTip">
+                        <Grid x:Name="LayoutRoot">
+                            <VisualStateManager.VisualStateGroups>
+                                <VisualStateGroup x:Name="OpenStates">
+                                    <VisualState x:Name="Closed">
+                                        <Storyboard>
+                                            <FadeOutThemeAnimation TargetName="LayoutRoot" />
+                                        </Storyboard>
+                                    </VisualState>
+                                    <VisualState x:Name="Opened">
+                                        <Storyboard>
+                                            <FadeInThemeAnimation TargetName="LayoutRoot" />
+                                        </Storyboard>
+                                    </VisualState>
+                                </VisualStateGroup>
+                            </VisualStateManager.VisualStateGroups>
+                            <Border Margin="-12" CornerRadius="24" BorderThickness="4" BorderBrush="{StaticResource StremioGlowOuterBrush}" />
+                            <Border Margin="-8" CornerRadius="20" BorderThickness="4" BorderBrush="{StaticResource StremioGlowMiddleBrush}" />
+                            <Border Margin="-4" CornerRadius="16" BorderThickness="4" BorderBrush="{StaticResource StremioGlowInnerBrush}" />
+                            <ContentPresenter Background="{TemplateBinding Background}"
+                                              BackgroundSizing="OuterBorderEdge"
+                                              BorderBrush="{TemplateBinding BorderBrush}"
+                                              BorderThickness="{TemplateBinding BorderThickness}"
+                                              CornerRadius="{TemplateBinding CornerRadius}"
+                                              MaxWidth="320"
+                                              Content="{TemplateBinding Content}"
+                                              ContentTransitions="{TemplateBinding ContentTransitions}"
+                                              ContentTemplate="{TemplateBinding ContentTemplate}"
+                                              Padding="{TemplateBinding Padding}"
+                                              TextWrapping="Wrap" />
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Dialog actions: the official modal makes its main action a success-green pill and its
+             other actions quiet; long translations wrap instead of clipping in the three-button row. -->
+        <Style x:Key="StremioDialogButtonStyle"
+               TargetType="Button"
+               BasedOn="{StaticResource StremioActionButtonStyle}">
+            <Setter Property="MinHeight" Value="48" />
+            <Setter Property="Padding" Value="14,8" />
+            <Setter Property="FontSize" Value="16" />
+            <Setter Property="ContentTemplate" Value="{StaticResource StremioWrappedButtonTextTemplate}" />
+        </Style>
+
+        <Style x:Key="StremioDialogPrimaryButtonStyle"
+               TargetType="Button"
+               BasedOn="{StaticResource StremioDialogButtonStyle}">
+            <Setter Property="Foreground" Value="{StaticResource StremioOnSuccessBrush}" />
+            <Setter Property="Background" Value="{StaticResource StremioSuccessBrush}" />
+            <Setter Property="BorderThickness" Value="0" />
+        </Style>
+
+        <!-- The system ContentDialog: a light-grey surface, a green (system accent) default button and
+             a title fixed to XamlAutoFontFamily. This copy of the 10.0.26100 template uses the official
+             modal surface, 12 px corners and the purple glow, keeps every part and visual-state name, and
+             leaves the default button's style alone (it still takes the initial focus). -->
+        <Style TargetType="ContentDialog">
+            <Setter Property="Foreground" Value="{StaticResource StremioTextBrush}" />
+            <Setter Property="Background" Value="{StaticResource StremioModalBackgroundBrush}" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="FontFamily" Value="{StaticResource StremioFontFamily}" />
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="PrimaryButtonStyle" Value="{StaticResource StremioDialogPrimaryButtonStyle}" />
+            <Setter Property="SecondaryButtonStyle" Value="{StaticResource StremioDialogButtonStyle}" />
+            <Setter Property="CloseButtonStyle" Value="{StaticResource StremioDialogButtonStyle}" />
+            <Setter Property="IsTabStop" Value="False" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ContentDialog">
+                        <Border x:Name="Container">
+                            <VisualStateManager.VisualStateGroups>
+                                <VisualStateGroup x:Name="DialogShowingStates">
+                                    <VisualStateGroup.Transitions>
+                                        <VisualTransition To="DialogHidden">
+                                            <Storyboard>
+                                                <ObjectAnimationUsingKeyFrames Storyboard.TargetName="LayoutRoot" Storyboard.TargetProperty="Visibility">
+                                                    <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="Visible" />
+                                                </ObjectAnimationUsingKeyFrames>
+                                                <ObjectAnimationUsingKeyFrames Storyboard.TargetName="LayoutRoot" Storyboard.TargetProperty="IsHitTestVisible">
+                                                    <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="False" />
+                                                </ObjectAnimationUsingKeyFrames>
+                                                <DoubleAnimationUsingKeyFrames Storyboard.TargetName="ScaleTransform" Storyboard.TargetProperty="ScaleX">
+                                                    <DiscreteDoubleKeyFrame KeyTime="0:0:0" Value="1.0" />
+                                                    <SplineDoubleKeyFrame KeyTime="0:0:0.5" KeySpline="0.1,0.9 0.2,1.0" Value="1.05" />
+                                                </DoubleAnimationUsingKeyFrames>
+                                                <DoubleAnimationUsingKeyFrames Storyboard.TargetName="ScaleTransform" Storyboard.TargetProperty="ScaleY">
+                                                    <DiscreteDoubleKeyFrame KeyTime="0:0:0" Value="1.0" />
+                                                    <SplineDoubleKeyFrame KeyTime="0:0:0.5" KeySpline="0.1,0.9 0.2,1.0" Value="1.05" />
+                                                </DoubleAnimationUsingKeyFrames>
+                                                <DoubleAnimationUsingKeyFrames Storyboard.TargetName="LayoutRoot" Storyboard.TargetProperty="Opacity">
+                                                    <DiscreteDoubleKeyFrame KeyTime="0:0:0" Value="1.0" />
+                                                    <LinearDoubleKeyFrame KeyTime="0:0:0.083" Value="0.0" />
+                                                </DoubleAnimationUsingKeyFrames>
+                                            </Storyboard>
+                                        </VisualTransition>
+                                        <VisualTransition To="DialogShowing">
+                                            <Storyboard>
+                                                <ObjectAnimationUsingKeyFrames Storyboard.TargetName="LayoutRoot" Storyboard.TargetProperty="Visibility">
+                                                    <DiscreteObjectKeyFrame KeyTime="0:0:0" Value="Visible" />
+                                                </ObjectAnimationUsingKeyFrames>
+                                                <DoubleAnimationUsingKeyFrames Storyboard.TargetName="ScaleTransform" Storyboard.TargetProperty="ScaleX">
+                                                    <DiscreteDoubleKeyFrame KeyTime="0:0:0" Value="1.05" />
+                                                    <SplineDoubleKeyFrame KeyTime="0:0:0.5" KeySpline="0.1,0.9 0.2,1.0" Value="1.0" />
+                                                </DoubleAnimationUsingKeyFrames>
+                                                <DoubleAnimationUsingKeyFrames Storyboard.TargetName="ScaleTransform" Storyboard.TargetProperty="ScaleY">
+                                                    <DiscreteDoubleKeyFrame KeyTime="0:0:0" Value="1.05" />
+                                                    <SplineDoubleKeyFrame KeyTime="0:0:0.5" KeySpline="0.1,0.9 0.2,1.0" Value="1.0" />
+                                                </DoubleAnimationUsingKeyFrames>
+                                                <DoubleAnimationUsingKeyFrames Storyboard.TargetName="LayoutRoot" Storyboard.TargetProperty="Opacity">
+                                                    <DiscreteDoubleKeyFrame KeyTime="0:0:0" Value="0.0" />
+                                                    <LinearDoubleKeyFrame KeyTime="0:0:0.167" Value="1.0" />
+                                                </DoubleAnimationUsingKeyFrames>
+                                            </Storyboard>
+                                        </VisualTransition>
+                                    </VisualStateGroup.Transitions>
+                                    <VisualState x:Name="DialogHidden" />
+                                    <VisualState x:Name="DialogShowing">
+                                        <VisualState.Setters>
+                                            <Setter Target="LayoutRoot.Visibility" Value="Visible" />
+                                            <Setter Target="BackgroundElement.TabFocusNavigation" Value="Cycle" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="DialogShowingWithoutSmokeLayer">
+                                        <VisualState.Setters>
+                                            <Setter Target="LayoutRoot.Visibility" Value="Visible" />
+                                            <Setter Target="LayoutRoot.Background" Value="{x:Null}" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="DialogSizingStates">
+                                    <VisualState x:Name="DefaultDialogSizing" />
+                                    <VisualState x:Name="FullDialogSizing">
+                                        <VisualState.Setters>
+                                            <Setter Target="DialogFrame.VerticalAlignment" Value="Stretch" />
+                                            <Setter Target="BackgroundElement.VerticalAlignment" Value="Stretch" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="ButtonsVisibilityStates">
+                                    <VisualState x:Name="AllVisible" />
+                                    <VisualState x:Name="NoneVisible">
+                                        <VisualState.Setters>
+                                            <Setter Target="CommandSpace.Visibility" Value="Collapsed" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="PrimaryVisible">
+                                        <VisualState.Setters>
+                                            <Setter Target="PrimaryButton.(Grid.Column)" Value="2" />
+                                            <Setter Target="PrimaryButton.(Grid.ColumnSpan)" Value="2" />
+                                            <Setter Target="PrimaryButton.Margin" Value="2,0,0,0" />
+                                            <Setter Target="SecondaryButton.Visibility" Value="Collapsed" />
+                                            <Setter Target="CloseButton.Visibility" Value="Collapsed" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="SecondaryVisible">
+                                        <VisualState.Setters>
+                                            <Setter Target="SecondaryButton.(Grid.Column)" Value="2" />
+                                            <Setter Target="SecondaryButton.(Grid.ColumnSpan)" Value="2" />
+                                            <Setter Target="SecondaryButton.Margin" Value="2,0,0,0" />
+                                            <Setter Target="PrimaryButton.Visibility" Value="Collapsed" />
+                                            <Setter Target="CloseButton.Visibility" Value="Collapsed" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="CloseVisible">
+                                        <VisualState.Setters>
+                                            <Setter Target="CloseButton.(Grid.Column)" Value="2" />
+                                            <Setter Target="CloseButton.(Grid.ColumnSpan)" Value="2" />
+                                            <Setter Target="CloseButton.Margin" Value="2,0,0,0" />
+                                            <Setter Target="PrimaryButton.Visibility" Value="Collapsed" />
+                                            <Setter Target="SecondaryButton.Visibility" Value="Collapsed" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="PrimaryAndSecondaryVisible">
+                                        <VisualState.Setters>
+                                            <Setter Target="PrimaryButton.(Grid.ColumnSpan)" Value="2" />
+                                            <Setter Target="SecondaryButton.(Grid.Column)" Value="2" />
+                                            <Setter Target="SecondaryButton.(Grid.ColumnSpan)" Value="2" />
+                                            <Setter Target="SecondaryButton.Margin" Value="2,0,0,0" />
+                                            <Setter Target="CloseButton.Visibility" Value="Collapsed" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="PrimaryAndCloseVisible">
+                                        <VisualState.Setters>
+                                            <Setter Target="PrimaryButton.(Grid.ColumnSpan)" Value="2" />
+                                            <Setter Target="CloseButton.(Grid.Column)" Value="2" />
+                                            <Setter Target="CloseButton.(Grid.ColumnSpan)" Value="2" />
+                                            <Setter Target="CloseButton.Margin" Value="2,0,0,0" />
+                                            <Setter Target="SecondaryButton.Visibility" Value="Collapsed" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                    <VisualState x:Name="SecondaryAndCloseVisible">
+                                        <VisualState.Setters>
+                                            <Setter Target="SecondaryButton.(Grid.Column)" Value="0" />
+                                            <Setter Target="SecondaryButton.(Grid.ColumnSpan)" Value="2" />
+                                            <Setter Target="SecondaryButton.Margin" Value="0,0,2,0" />
+                                            <Setter Target="CloseButton.(Grid.Column)" Value="2" />
+                                            <Setter Target="CloseButton.(Grid.ColumnSpan)" Value="2" />
+                                            <Setter Target="CloseButton.Margin" Value="2,0,0,0" />
+                                            <Setter Target="PrimaryButton.Visibility" Value="Collapsed" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="DefaultButtonStates">
+                                    <VisualState x:Name="NoDefaultButton" />
+                                    <VisualState x:Name="PrimaryAsDefaultButton" />
+                                    <VisualState x:Name="SecondaryAsDefaultButton" />
+                                    <VisualState x:Name="CloseAsDefaultButton" />
+                                </VisualStateGroup>
+                                <VisualStateGroup x:Name="DialogBorderStates">
+                                    <VisualState x:Name="NoBorder" />
+                                    <VisualState x:Name="AccentColorBorder" />
+                                </VisualStateGroup>
+                            </VisualStateManager.VisualStateGroups>
+                            <Grid x:Name="LayoutRoot" Visibility="Collapsed" Background="{ThemeResource SystemControlPageBackgroundMediumAltMediumBrush}">
+                                <Grid x:Name="DialogFrame"
+                                      HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"
+                                      RenderTransformOrigin="0.5,0.5">
+                                    <Grid.RenderTransform>
+                                        <ScaleTransform x:Name="ScaleTransform" />
+                                    </Grid.RenderTransform>
+                                    <Border Margin="-12" CornerRadius="24" BorderThickness="4" BorderBrush="{StaticResource StremioGlowOuterBrush}" />
+                                    <Border Margin="-8" CornerRadius="20" BorderThickness="4" BorderBrush="{StaticResource StremioGlowMiddleBrush}" />
+                                    <Border Margin="-4" CornerRadius="16" BorderThickness="4" BorderBrush="{StaticResource StremioGlowInnerBrush}" />
+                                    <Border x:Name="BackgroundElement"
+                                            Background="{TemplateBinding Background}"
+                                            FlowDirection="{TemplateBinding FlowDirection}"
+                                            BorderThickness="{TemplateBinding BorderThickness}"
+                                            BorderBrush="{TemplateBinding BorderBrush}"
+                                            CornerRadius="{TemplateBinding CornerRadius}"
+                                            MinWidth="{ThemeResource ContentDialogMinWidth}"
+                                            MaxWidth="{ThemeResource ContentDialogMaxWidth}"
+                                            MinHeight="{ThemeResource ContentDialogMinHeight}"
+                                            MaxHeight="{ThemeResource ContentDialogMaxHeight}">
+                                        <Grid x:Name="DialogSpace" Padding="{ThemeResource ContentDialogPadding}">
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="*" />
+                                                <RowDefinition Height="Auto" />
+                                            </Grid.RowDefinitions>
+                                            <ScrollViewer x:Name="ContentScrollViewer"
+                                                          HorizontalScrollBarVisibility="Disabled"
+                                                          VerticalScrollBarVisibility="Disabled"
+                                                          ZoomMode="Disabled"
+                                                          Margin="{ThemeResource ContentDialogContentScrollViewerMargin}"
+                                                          IsTabStop="False">
+                                                <Grid>
+                                                    <Grid.RowDefinitions>
+                                                        <RowDefinition Height="Auto" />
+                                                        <RowDefinition Height="*" />
+                                                    </Grid.RowDefinitions>
+                                                    <!-- The system title hard-codes the system font. -->
+                                                    <ContentControl x:Name="Title"
+                                                                    Margin="{ThemeResource ContentDialogTitleMargin}"
+                                                                    Content="{TemplateBinding Title}"
+                                                                    ContentTemplate="{TemplateBinding TitleTemplate}"
+                                                                    FontSize="20"
+                                                                    FontFamily="{TemplateBinding FontFamily}"
+                                                                    FontWeight="Medium"
+                                                                    Foreground="{TemplateBinding Foreground}"
+                                                                    HorizontalAlignment="Left"
+                                                                    VerticalAlignment="Top"
+                                                                    IsTabStop="False">
+                                                        <ContentControl.Template>
+                                                            <ControlTemplate TargetType="ContentControl">
+                                                                <ContentPresenter Content="{TemplateBinding Content}"
+                                                                                  MaxLines="2"
+                                                                                  TextWrapping="Wrap"
+                                                                                  ContentTemplate="{TemplateBinding ContentTemplate}"
+                                                                                  Margin="{TemplateBinding Padding}"
+                                                                                  ContentTransitions="{TemplateBinding ContentTransitions}"
+                                                                                  HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                                                                  VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+                                                            </ControlTemplate>
+                                                        </ContentControl.Template>
+                                                    </ContentControl>
+                                                    <ContentPresenter x:Name="Content"
+                                                                      Grid.Row="1"
+                                                                      ContentTemplate="{TemplateBinding ContentTemplate}"
+                                                                      Content="{TemplateBinding Content}"
+                                                                      FontSize="{ThemeResource ControlContentThemeFontSize}"
+                                                                      FontFamily="{ThemeResource ContentControlThemeFontFamily}"
+                                                                      Margin="{ThemeResource ContentDialogContentMargin}"
+                                                                      Foreground="{TemplateBinding Foreground}"
+                                                                      TextWrapping="Wrap" />
+                                                </Grid>
+                                            </ScrollViewer>
+                                            <Grid x:Name="CommandSpace"
+                                                  Grid.Row="1"
+                                                  HorizontalAlignment="Stretch"
+                                                  VerticalAlignment="Bottom"
+                                                  XYFocusKeyboardNavigation="Enabled"
+                                                  Margin="{ThemeResource ContentDialogCommandSpaceMargin}">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition />
+                                                    <ColumnDefinition Width="0.5*" />
+                                                    <ColumnDefinition Width="0.5*" />
+                                                    <ColumnDefinition />
+                                                </Grid.ColumnDefinitions>
+                                                <Button x:Name="PrimaryButton"
+                                                        Grid.Column="0"
+                                                        Content="{TemplateBinding PrimaryButtonText}"
+                                                        IsEnabled="{TemplateBinding IsPrimaryButtonEnabled}"
+                                                        Style="{TemplateBinding PrimaryButtonStyle}"
+                                                        ElementSoundMode="FocusOnly"
+                                                        HorizontalAlignment="Stretch"
+                                                        VerticalAlignment="Stretch"
+                                                        Margin="0,0,2,0" />
+                                                <Button x:Name="SecondaryButton"
+                                                        Grid.Column="1"
+                                                        Grid.ColumnSpan="2"
+                                                        Content="{TemplateBinding SecondaryButtonText}"
+                                                        IsEnabled="{TemplateBinding IsSecondaryButtonEnabled}"
+                                                        Style="{TemplateBinding SecondaryButtonStyle}"
+                                                        ElementSoundMode="FocusOnly"
+                                                        HorizontalAlignment="Stretch"
+                                                        VerticalAlignment="Stretch"
+                                                        Margin="2,0,2,0" />
+                                                <Button x:Name="CloseButton"
+                                                        Grid.Column="3"
+                                                        Content="{TemplateBinding CloseButtonText}"
+                                                        Style="{TemplateBinding CloseButtonStyle}"
+                                                        ElementSoundMode="FocusOnly"
+                                                        HorizontalAlignment="Stretch"
+                                                        VerticalAlignment="Stretch"
+                                                        Margin="2,0,0,0" />
+                                            </Grid>
+                                        </Grid>
+                                    </Border>
+                                </Grid>
+                            </Grid>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

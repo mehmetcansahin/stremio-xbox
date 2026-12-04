@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Kezdőlap</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Felfedezés</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Könyvtár</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Naptár</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Bővítmények</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>Ajánlatok</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>Felfedezés</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>Könyvtár</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>Naptár</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Bővítmények</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Keressen vagy illesszen be linket</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Keresés</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Teljes képernyő</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>Újrapróbálkozás</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Újrapróbálkozás</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>Megtekintés folytatása</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>Összes megtekintése</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>Összes megtekintése</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>Összes megtekintése</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>Népszerű - Film</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>Népszerű - Sorozat</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>Sorozat</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>Népszerű</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>Kiemelt</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>Műfaj</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>Minden</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>Sorozat</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>Utoljára megtekintve</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>Legtöbbet nézett</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>megtekintve</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>Nem megtekintett</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>Telepítve</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>Minden</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Bővítmények keresése</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ Bővítmény hozzáadása</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>Telepítés</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>Konfigurálás</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>Általános</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>felület</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>Lejátszó</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>Streamelés</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>Gyorsbillentyűk</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>Alkalmazás verzió</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>Build verzió</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>Szerver verzió</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>Shell verzió</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>Általános</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>felület</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>Lejátszó</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>Streamelés</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>Gyorsbillentyűk</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>Olvasd be a QR-kódot, vagy nyisd meg a linket, majd jelentkezz be a Stremio-fiókodba.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>Megnyitás böngészőben</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>Felhasználói felület nyelv</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Kilépés a teljes képernyőről</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>Nem megtekintett epizódok képeinek elhomályosítása</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>Játékvezérlő támogatás engedélyezése</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>Feliratok</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Feliratok alapértelmezett nyelve</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Feliratok másodlagos nyelve</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>Alapértelmezett feliratméret</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>Hang</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>Térbeli hangzás</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>Vezérlők</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>A nyilakkal tekerésre használhatók</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>Automatikus lejátszás</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>A következő epizód automatikus lejátszása</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>Natív Xbox torrentmotor</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>Online</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>Gyorsítótár mérete</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>Torrent profil</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>Alapértelmezett</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>Gyors</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>Streamelési diagnosztika</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>Navigálás a menük között</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>Lépjen a Keresés elemre</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>Lejátszás / Szünet</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>Tekerés előre / hátra</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>Feliratok ki-/bekapcsolása</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Vissza</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  Előzetes</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Megjelölés nézettként</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Megosztás</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>Streamek</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>Streamek betöltése...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>Hiba részletei</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>Műfajok</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>Szereposztás</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>Rendezők</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>Tovább</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Megtekintési szokások megosztása a Trakt-tal</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>Hitelesítés</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>Fiókbeállítások</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>Felhasználói adatok exportálása</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>Feliratkozás naptárra</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>Kapcsolat felvétele</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>Forráskód</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>Általános Szerződési Feltételek</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>Adatvédelmi irányelvek</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>Fiók törlésének kérése</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>Jelszó megváltoztatása</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Nézési tevékenység megjelenítése a Discordon</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Xboxon nem érhető el</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>Alapértelmezett hangsáv</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>Epizód megjelölve megtekintettként.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>Epizód megjelölve nem megtekintettként.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>Megjelölve megtekintettként.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>Megjelölve nem megtekintettként.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>Megjelölés nézettként</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>Megjelölés nem megtekintettként</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>Helyi Xbox-profil</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>Kapcsold össze a Stremio-fiókodat a könyvtár és a bővítmények szinkronizálásához.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>Fiók összekapcsolása</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>Hitelesítés</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>Kijelentkezés</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>Kijelentkezés</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>Segítség &amp; Visszajelzés</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Beállítások mentve.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>Mentve. A felület nyelvének alkalmazásához indítsd újra a Stremio alkalmazást.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>Mentve. A streamelési módosítás a Stremio újraindítása után lép életbe.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>Feliratok menü ki-/bekapcsolása</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>Hangsáv kiválasztása</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>Feliratkésleltetés beállítása</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Ki</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>Nincsenek feliratsávok</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>Nincsenek hangsávok</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>Feliratok színe</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>Feliratok háttérszíne</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>Feliratok körvonalának színe</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>Fehér</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>Sárga</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>Átlátszó</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>Fekete</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>A nyilakkal tekerni lehet, ha a Shift le van nyomva</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>Lejátszás a háttérben</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>Fejlett</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>Hardveresen gyorsított dekódolás</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>Lejátszás szüneteltetése lekicsinyítés során</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>Fekete</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>Fehér</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>Következő videó előugró ablak időtartama</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>Tiltva</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 másodperc</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 másodperc</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 másodperc</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 másodperc</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 másodperc</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 másodperc</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 másodperc</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 másodperc</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 másodperc</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 másodperc</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 másodperc</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 másodperc</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 másodperc</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 másodperc</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 másodperc</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 másodperc</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 másodperc</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 másodperc</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>Következik</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>A következő epizód kész.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>Nézd meg most</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>Elvetés</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>Kilépés bezáráskor</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Az Xbox kezeli</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>Lejátszás külső lejátszóban</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>Tiltva</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Nvidia GPU videófeldolgozás</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>Videómód</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>Alapértelmezett</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>ASS feliratok formázása</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>Streaming szerver URL-je: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>Natív Xbox motor</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>Állapot</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>URL hozzáadása</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>Újratöltés</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>Újratöltés</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>Online</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>Hiba</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>A natív Xbox streamelőmotor újratöltése...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>A natív Xbox streamelőmotor újratöltve.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>A streamelés újratöltése sikertelen:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>Streaming HTTPS végpont: </value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>Tiltva</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>Átkódolási profil</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>Tiltva</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>Következő lejátszása</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>Ismeretlen</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>Szolgáltató:</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>Pozíció</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>Felbontás</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>Lejátszási sebesség</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Hangerő</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>Némítva</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>Puffer</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>Navigálás az előzményekben</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>Teljes képernyő ki-/bekapcsolása</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>Gyorsbillentyűk megjelenítése</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>Játékvezérlő-útmutató</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>Hangerő beállítása</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>Némítás ki-/bekapcsolása</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>Feliratméret beállítása</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>Lejátszási sebesség beállítása</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>Infó menü ki-/bekapcsolása</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>Lejátszási sebesség menü ki-/bekapcsolása</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>Statisztika menü ki-/bekapcsolása</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>Játékvezérlős irányítás</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>Bal kar / Iránygombok: Navigálás
+A: Kiválasztás
+B: Vissza
+X: Játékvezérlő-útmutató
+LB / RB, LT / RT: Szakaszváltás
+
+Lejátszó:
+X / Menü: Lejátszás / Szünet
+Y: Videó méretezése
+LB / RB: Feliratok / Hang
+Nézet: Lejátszási sebesség
+Jobb kar: Tekerés / Hangerő</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Bezárás</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Mentés</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>Feliratok színének kiválasztása</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>Feliratok háttérszínének kiválasztása</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>Feliratok körvonalszínének kiválasztása</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>Egyik sem</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Megjelölés nézettként</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Értesítések engedélyezése</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>Évad</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>Epizód</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>Streamek megjelenítése</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Több</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>Adj meg érvényes évad- és epizódszámot.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>Ez az epizód nem érhető el.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>Évad megjelölve megtekintettként.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>Évad megjelölve nem megtekintettként.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>Add hozzá a könyvtáradhoz és értesítünk, amikor elérhetővé válik.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>Értesítések kikapcsolva.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>Értesítések engedélyezve.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>Megjelölés nem megtekintettként</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>Megjelölés nézettként</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>Értesítések kikapcsolása</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>Értesítések engedélyezése</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>Stream link másolása</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>Stream link a vágólapra másolva.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>Videóletöltési link másolása</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>Videóletöltési link a vágólapra másolva.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>Mágnes link másolása</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>Mágnes link a vágólapra másolva.</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>Nincs megosztható stream link.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tetszik</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Imádom</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>Tetszik</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>Már nem tetszik</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>Imádom</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>Már nem imádom</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>Értékelés mentve.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>Nem sikerült betölteni az értékelésedet.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>Nem sikerült menteni az értékelésedet.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>Keresési előzmények</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Előzmények törlése</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>Közvetlen HTTP stream</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>HTTP stream betöltése...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>Közvetlen HTTP stream lejátszása.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>Mágnes link</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>Torrent metaadatok betöltése...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>A mágnes link lejátszása sikertelen:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>A videó streamelése már a torrent letöltésének befejezése előtt megkezdődik.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>{0} külső felirat áll készen.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>A torrent lejátszása nem indult el. Ellenőrizze a peerek elérhetőségét, majd próbálja újra.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>Lejátszás leállítva.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>A beillesztett linket nem sikerült lejátszani:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>Lejátszási hiba, próbáld újra</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>A katalógus töltődik...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>A katalógusokhoz nem lettek bővítmények hívva!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>Katalógus kiválasztása</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>Ez a bővítmény üres tartalmat adott vissza.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>A tartalom nem töltődött be, hiba történt.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>Jelenleg offline vagy</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>Nincs kiválasztott katalógus!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>Betöltés ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>Bővítmény-manifest betöltése</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>Bővítmény telepítve!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>Hiba történt a bővítmény hozzáadása során</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>Nem sikerült elérni a bővítményt ezen a címen. Ellenőrizd az URL-t és a kapcsolatot, majd próbáld újra.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>Ez a cím nem adott vissza érvényes bővítmény-manifestet. Ellenőrizd az URL-t, és próbáld újra.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>A bővítmény címének https:// előtaggal kell kezdődnie. Ellenőrizd az URL-t, és próbáld újra.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>Távolítsa el ezt a bővítményt</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>Külső link megnyitása sikertelen</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>Érvénytelen link</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>Telepítés</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>Keresés</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>Betöltés ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>A keresés sikertelen</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>Nincs találat</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>betöltés...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>Nincs elérhető stream</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>Betöltés ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>Új link kérése</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>Hátralévő idő:</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>Bővítmények szinkronizálása</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>Valamilyen hiba történt!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>Lejátszás</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>Részletek</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>Elvetés</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>Eltávolítás</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>Nem található lejátszható stream.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>Keresési javaslatok</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>Addon megosztása</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>A bővítmény linkje a vágólapra másolva.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>Kijelentkeztél ezen az Xboxon.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>A mentett bejelentkezést nem sikerült eltávolítani erről az Xboxról. Próbáld újra.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>A fiók adatait nem sikerült törölni erről az Xboxról. Próbáld újra.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>Fiók eltávolítása erről az Xboxról</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>Bejelentkezés</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>Regisztráció</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>E-mail</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Jelszó</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Jelszó megerősítése</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>Elfogadom az Általános Szerződési Feltételeket</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>Általános Szerződési Feltételek</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>Elfogadom az Adatvédelmi irányelveket</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Adatvédelmi irányelvek</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Kérek híreket a Stremio termékeiről (nem kötelező)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Stremio-fiók</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>QR-kód használata</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Adj meg egy érvényes e-mail-címet.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Add meg a jelszavad.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>A jelszavak nem egyeznek.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>Fiók létrehozásához fogadd el az Általános Szerződési Feltételeket és az Adatvédelmi irányelveket.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>A hitelesítés sikertelen. Ellenőrizd a kapcsolatot, és próbáld újra.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>Fiók csatlakoztatva. A könyvtár és a bővítmények szinkronizálva.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>Futtatási platform ellenőrzése.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>Ehhez a buildhez Xbox vagy asztali fejlesztői mód szükséges.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>Ez az eszköz nem kompatibilis a szükséges futtatókörnyezettel.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>Kész.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>A torrent gyorsítótárhoz legalább {0} MiB szabad lemezterület szükséges.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>Nem sikerült előkészíteni az ideiglenes Xbox-tárhelyet.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>Az indítási erőforrásokat nem sikerült biztonságosan felszabadítani.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>Ez a torrent nem tartalmaz támogatott videót.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>A torrent metaadatainak lekérése túllépte az időkorlátot. Ellenőrizd a hálózatot és a peerek elérhetőségét.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>Nem sikerült betölteni a torrent metaadatait.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: Az első és az utolsó torrentdarabok pufferelése.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>Várakozás a lejátszási pozíciónál lévő torrentdarabokra.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>A puffer kész; a lejátszás folytatódik.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>Az internetkapcsolat megszakadt; a torrent munkamenet és a jelenlegi puffer megmarad.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>Az internetkapcsolat elérhető.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>Az internetkapcsolat helyreállt; a tracker- és DHT-alapú peerkeresés frissül.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>Az internetkapcsolat helyreállt; a peerek keresése frissült.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>Az internetkapcsolat helyreállt; a peerek keresése még folyamatban van.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>A kapcsolat helyreállt, de a torrent peerek keresését nem sikerült frissíteni.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>A kapcsolat helyreállt, de még nem található használható torrent peer; újrapróbálkozás.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>A torrent peerek és a letöltési sebesség ismét elérhetők.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>A torrent gyorsítótár állapotát nem sikerült beolvasni vagy biztonságosan leállítani.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>A {0} MiB méretű torrent gyorsítótár megtelt, és nincs biztonságosan eltávolítható, nem rögzített elem.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>A streamelés leállt, mert a torrent munkamenet elérte a tárhelykorlátot.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>Az ideiglenes torrent-erőforrásokat nem sikerült biztonságosan felszabadítani.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>Az alkalmazás erőforrásait nem sikerült biztonságosan felszabadítani.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>Hiba</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>Állapot</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>Üzenet</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>Letöltés</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>Peerek</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>Betöltve:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>Letöltve</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>Gyorsítótár mérete</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>Munkamenetek</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>Vissza az elejére</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>Vissza az elejére</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>Videóinformációk keresése…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>Csatlakozás a forrásokhoz…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>Várakozás a videóadatokra…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>Visszatérés a mentett pozícióhoz…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>A kiválasztott pozíció betöltése…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>Letöltési sebesség</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>Peerek (csatlakoztatott / ismert)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>Ebben a munkamenetben letöltve</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>Lefoglalt gyorsítótár / korlát</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>Ellenőrzött adat a gyorsítótárban</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>Adatot küldő peerek</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>Kész adat az olvasási ablakban</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>A lejátszó által jelentett puffer</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>Eltávolított darabok</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>Újra letöltött darabok</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>Feliratok megjelenése</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>Így fognak kinézni a feliratok.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>Méret</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>Stílus</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>Félkövér</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>Kicsi</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>Közepes</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>Nagy</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>Árnyék</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>Sötét</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>Kontrasztos</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>Világos</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>Egyéni</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>A bővítménymódosítások szinkronizálva.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>A helyi bővítmény megváltozott, de a fiók szinkronizálása sikertelen.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>Fiók visszaállítva. A könyvtár és a bővítmények szinkronizálva.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>A mentett munkamenet lejárt. Kapcsold össze újra a fiókot.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>Nem sikerült szinkronizálni a fiókot. Innen újrapróbálhatod.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>A fiók összekapcsolása megszakítva.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>A könyvtár és a bővítmények szinkronizálva.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>A fiók szinkronizálása sikertelen. Próbáld újra.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>Helyben mentve; a könyvtár szinkronizálását később újra megpróbáljuk.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>Az adatok exportálása előtt kapcsold össze a Stremio-fiókodat.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>Nem sikerült megnyitni az exportált adatokat.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>Nem sikerült exportálni a felhasználói adatokat. Próbáld újra.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>A naptárra való feliratkozás előtt kapcsold össze a Stremio-fiókodat.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>Erre a napra nincsenek új epizódok</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>Nem sikerült megnyitni a jelszó-visszaállítási oldalt.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>A Trakt csatlakoztatása előtt kapcsold össze a Stremio-fiókodat.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>A Stremio-munkameneted lejárt. Kapcsold össze újra a fiókot.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>A megtekintések megosztása a Trakt-tal leválasztva.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>A Stremio-fióknak nincs érvényes felhasználói azonosítója.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Nem sikerült megnyitni a Trakt hitelesítési oldalát.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>Fejezd be a Trakt-hitelesítést a böngészőben, majd térj vissza ide.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>A Trakt frissítése sikertelen. Próbáld újra.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>A Trakt-hitelesítés még nem fejeződött be.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>A megtekintések megosztása a Trakt-tal csatlakoztatva.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Nem sikerült frissíteni a Trakt állapotát. Térj vissza az újrapróbáláshoz.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>A Stremio-naptár feliratkozási oldala megnyílt.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>Nem sikerült megnyitni a naptár-feliratkozást.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>Nincs elérhető stream. Telepíts egy bővítményt, amely biztosítja ezt a címet.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>{0} stream érhető el</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>{0} / {1} stream</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>URL/Mágnes link lejátszása</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>Kezdj el nézni egy filmet vagy sorozatot, és itt fog megjelenni.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>Fiók szinkronizálása</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>Hiba részletei</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>Tartalom</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>Epizódok</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>Epizódok</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 másodperc</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 másodperc</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  -  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>Szóköz</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>Bővítmények</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>Eltávolítás</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>Konfigurálás</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>Különleges</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>{0}. évad</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>{0}. epizód</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>Epizód</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>Film</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>Sorozat</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>Csatorna</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>TV csatorna</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>Egyéb</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Profilbeállítások megnyitása</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Tartalomtípus</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Katalógus</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Előzetes</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Hozzáadás a könyvtárhoz</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Tovább</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Feliratok színe</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Feliratok háttérszíne</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Feliratok körvonalának színe</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Teljes képernyő ki-/bekapcsolása</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Lejátszási pozíció</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Lejátszás vagy szünet</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Némítás</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Hangerő</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Lejátszási sebesség</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Feliratok</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Hangsávok</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Videó méretezése</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>További lejátszási beállítások</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>A hiba teljes részleteinek megnyitása</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Hozzáadás a könyvtárhoz</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Vissza az epizódokhoz</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Streamszolgáltató</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>A Discord Rich Presence nem érhető el az Xbox-alkalmazás tárolójában.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Az alkalmazás felfüggesztését és leállítását az Xbox kezeli.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>A külső asztali lejátszók nem érhetők el az Xbox-alkalmazás tárolójában.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xboxon a hardveres dekódolást a Media Foundation kezeli.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Az Nvidia asztali feldolgozási beállításai nem érhetők el az Xbox-alkalmazás tárolójában.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>A videómódot az Xbox Media Foundation választja ki.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Az Xbox Media Foundation nem teszi lehetővé az ASS-stílusok felülbírálását.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>A natív Xbox motor nem használ külső streamingszerver-URL-t.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>Összes megtekintése: {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>Hozzáadás a könyvtárhoz</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>Eltávolítás a könyvtárból</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>Epizód megjelölése megtekintettként</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>Epizód megjelölése nem megtekintettként</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>Fiók csatlakoztatva. A szinkronizálás sikertelen; az újrapróbálkozáshoz válaszd a „Fiók szinkronizálása” gombot.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Minden</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>Minden</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>Névtelen felhasználó</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Keresés törlése</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>A vágólapon nincs érvényes URL vagy mágnes link.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>Közösség</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>Telepítve</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>A könyvtárad üres. Filmet vagy sorozatot az adatlapjáról adhatsz hozzá.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>Egyik könyvtárelem sem felel meg a kiválasztott szűrőknek.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>Bejelentkezés / Regisztráció</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>Nem sikerült menteni a lejátszás befejezését. Próbáld újra.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>Lejátszási információk</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>Vágás</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>Igazítás</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>Nyújtás</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Keresés</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>Válassz egy epizódot a streamek megtekintéséhez.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>Statisztika</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>Feliratok ki-/bekapcsolása</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>Videó méretezése</value>
+  </data>
+</root>

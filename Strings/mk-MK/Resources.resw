@@ -1,0 +1,1560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="HomeNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Почетна</value>
+  </data>
+  <data name="DiscoverNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Откријте</value>
+  </data>
+  <data name="LibraryNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Колекција</value>
+  </data>
+  <data name="CalendarNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Календар</value>
+  </data>
+  <data name="AddonsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Додатоци</value>
+  </data>
+  <data name="SettingsNavButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Поставки</value>
+  </data>
+  <data name="HomeNavSelectedLabel.Text" xml:space="preserve">
+    <value>Табла</value>
+  </data>
+  <data name="DiscoverNavSelectedLabel.Text" xml:space="preserve">
+    <value>Откријте</value>
+  </data>
+  <data name="LibraryNavSelectedLabel.Text" xml:space="preserve">
+    <value>Колекција</value>
+  </data>
+  <data name="CalendarNavSelectedLabel.Text" xml:space="preserve">
+    <value>Календар</value>
+  </data>
+  <data name="AddonsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Додатоци</value>
+  </data>
+  <data name="SettingsNavSelectedLabel.Text" xml:space="preserve">
+    <value>Поставки</value>
+  </data>
+  <data name="SearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Пребарајте или залепете врска</value>
+  </data>
+  <data name="SearchButton.AutomationProperties.Name" xml:space="preserve">
+    <value>барај</value>
+  </data>
+  <data name="FullScreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Цел екран</value>
+  </data>
+  <data name="HomeCatalogRetryButton.Content" xml:space="preserve">
+    <value>Обидете се повторно</value>
+  </data>
+  <data name="HomeCatalogRetryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Обидете се повторно</value>
+  </data>
+  <data name="ContinueWatchingHeading.Text" xml:space="preserve">
+    <value>Продолжи со гледање</value>
+  </data>
+  <data name="SeeAllText.Text" xml:space="preserve">
+    <value>Види ги сите</value>
+  </data>
+  <data name="SeeAllMoviesText.Text" xml:space="preserve">
+    <value>Види ги сите</value>
+  </data>
+  <data name="SeeAllSeriesText.Text" xml:space="preserve">
+    <value>Види ги сите</value>
+  </data>
+  <data name="PopularMovieHeading.Text" xml:space="preserve">
+    <value>Популарни - Филм</value>
+  </data>
+  <data name="PopularSeriesHeading.Text" xml:space="preserve">
+    <value>Популарни - Серија</value>
+  </data>
+  <data name="MovieFilterItem.Content" xml:space="preserve">
+    <value>Филм</value>
+  </data>
+  <data name="SeriesFilterItem.Content" xml:space="preserve">
+    <value>Серија</value>
+  </data>
+  <data name="PopularFilterItem.Content" xml:space="preserve">
+    <value>Популарни</value>
+  </data>
+  <data name="FeaturedFilterItem.Content" xml:space="preserve">
+    <value>Избрани</value>
+  </data>
+  <data name="GenreFilterItem.Content" xml:space="preserve">
+    <value>Жанр</value>
+  </data>
+  <data name="AllLibraryFilterItem.Content" xml:space="preserve">
+    <value>Сите</value>
+  </data>
+  <data name="MovieLibraryFilterItem.Content" xml:space="preserve">
+    <value>Филм</value>
+  </data>
+  <data name="SeriesLibraryFilterItem.Content" xml:space="preserve">
+    <value>Серија</value>
+  </data>
+  <data name="LastWatchedButton.Content" xml:space="preserve">
+    <value>По последно гледано</value>
+  </data>
+  <data name="MostWatchedButton.Content" xml:space="preserve">
+    <value>По гледани пати</value>
+  </data>
+  <data name="WatchedButton.Content" xml:space="preserve">
+    <value>видени</value>
+  </data>
+  <data name="NotWatchedButton.Content" xml:space="preserve">
+    <value>не гледано</value>
+  </data>
+  <data name="InstalledAddonsButton.Content" xml:space="preserve">
+    <value>Инсталиран</value>
+  </data>
+  <data name="AllAddonsButton.Content" xml:space="preserve">
+    <value>Сите</value>
+  </data>
+  <data name="AddonSearchTextBox.PlaceholderText" xml:space="preserve">
+    <value>Пребарајте додатоци</value>
+  </data>
+  <data name="AddAddonButton.Content" xml:space="preserve">
+    <value>+ Додадете додаток</value>
+  </data>
+  <data name="InstallAddonButton.Content" xml:space="preserve">
+    <value>Инсталирајте</value>
+  </data>
+  <data name="ConfigureAddonButton.Content" xml:space="preserve">
+    <value>Конфигурирај</value>
+  </data>
+  <data name="GeneralSettingsButton.Content" xml:space="preserve">
+    <value>Општо</value>
+  </data>
+  <data name="InterfaceSettingsButton.Content" xml:space="preserve">
+    <value>интерфејс</value>
+  </data>
+  <data name="PlayerSettingsButton.Content" xml:space="preserve">
+    <value>Плеер</value>
+  </data>
+  <data name="StreamingSettingsButton.Content" xml:space="preserve">
+    <value>Стриминг</value>
+  </data>
+  <data name="ShortcutsSettingsButton.Content" xml:space="preserve">
+    <value>Кратенки</value>
+  </data>
+  <data name="SettingsAppVersionLabel" xml:space="preserve">
+    <value>Верзија на апликацијата</value>
+  </data>
+  <data name="SettingsBuildVersionLabel" xml:space="preserve">
+    <value>Верзија на билдот</value>
+  </data>
+  <data name="SettingsServerVersionLabel" xml:space="preserve">
+    <value>Сервер верзија</value>
+  </data>
+  <data name="SettingsShellVersionLabel" xml:space="preserve">
+    <value>Верзија на обвивката</value>
+  </data>
+  <data name="GeneralSettingsHeading.Text" xml:space="preserve">
+    <value>Општо</value>
+  </data>
+  <data name="InterfaceSettingsHeading.Text" xml:space="preserve">
+    <value>интерфејс</value>
+  </data>
+  <data name="PlayerSettingsHeading.Text" xml:space="preserve">
+    <value>Плеер</value>
+  </data>
+  <data name="StreamingSettingsHeading.Text" xml:space="preserve">
+    <value>Стриминг</value>
+  </data>
+  <data name="ShortcutsSettingsHeading.Text" xml:space="preserve">
+    <value>Кратенки</value>
+  </data>
+  <data name="AccountLinkHelpText.Text" xml:space="preserve">
+    <value>Скенирајте го QR-кодот или отворете ја врската, а потоа најавете се на Stremio.</value>
+  </data>
+  <data name="AccountOpenLinkButton.Content" xml:space="preserve">
+    <value>Отвори во прелистувачот</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>Откажи</value>
+  </data>
+  <data name="UiLanguageLabel.Text" xml:space="preserve">
+    <value>Јазик на UI</value>
+  </data>
+  <data name="EscapeFullscreenLabel.Text" xml:space="preserve">
+    <value>Излез од цел екран со копчето Escape</value>
+  </data>
+  <data name="BlurUnwatchedLabel.Text" xml:space="preserve">
+    <value>Замагли ги сликите од негледаните епизоди</value>
+  </data>
+  <data name="GamepadSupportLabel.Text" xml:space="preserve">
+    <value>Овозможете поддршка за гејмпад</value>
+  </data>
+  <data name="SubtitlesHeading.Text" xml:space="preserve">
+    <value>Преводи</value>
+  </data>
+  <data name="DefaultSubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Стандарден јазик на превод</value>
+  </data>
+  <data name="SecondarySubtitlesLanguageLabel.Text" xml:space="preserve">
+    <value>Секундарен јазик на превод</value>
+  </data>
+  <data name="DefaultSubtitlesSizeLabel.Text" xml:space="preserve">
+    <value>Стандардна големина на превод</value>
+  </data>
+  <data name="AudioHeading.Text" xml:space="preserve">
+    <value>Аудио</value>
+  </data>
+  <data name="SurroundSoundLabel.Text" xml:space="preserve">
+    <value>Простран звук</value>
+  </data>
+  <data name="ControlsHeading.Text" xml:space="preserve">
+    <value>Контроли</value>
+  </data>
+  <data name="SeekTimeLabel.Text" xml:space="preserve">
+    <value>Чекор на премотување со стрелките</value>
+  </data>
+  <data name="AutoplayHeading.Text" xml:space="preserve">
+    <value>Автоматско-Пуштање</value>
+  </data>
+  <data name="AutoplayNextEpisodeLabel.Text" xml:space="preserve">
+    <value>Автоматско пуштање на следната епизода</value>
+  </data>
+  <data name="TorrentEngineLabel.Text" xml:space="preserve">
+    <value>Вграден Xbox торент-мотор</value>
+  </data>
+  <data name="OnlineStatusText.Text" xml:space="preserve">
+    <value>Онлајн</value>
+  </data>
+  <data name="CacheSizeLabel.Text" xml:space="preserve">
+    <value>Големина на кешот</value>
+  </data>
+  <data name="TorrentProfileLabel.Text" xml:space="preserve">
+    <value>Торент профил</value>
+  </data>
+  <data name="DefaultTorrentProfileItem.Content" xml:space="preserve">
+    <value>Стандардно</value>
+  </data>
+  <data name="FastTorrentProfileItem.Content" xml:space="preserve">
+    <value>Брзо</value>
+  </data>
+  <data name="StreamingDiagnosticsButton.Content" xml:space="preserve">
+    <value>Дијагностика на стриминг</value>
+  </data>
+  <data name="NavigateMenusLabel.Text" xml:space="preserve">
+    <value>Одете помеѓу менијата</value>
+  </data>
+  <data name="GoToSearchLabel.Text" xml:space="preserve">
+    <value>Одете во Пребарување</value>
+  </data>
+  <data name="PlayPauseLabel.Text" xml:space="preserve">
+    <value>Пушти / Пауза</value>
+  </data>
+  <data name="SeekLabel.Text" xml:space="preserve">
+    <value>Премотување напред / назад</value>
+  </data>
+  <data name="ToggleSubtitlesLabel.Text" xml:space="preserve">
+    <value>Вклучи / исклучи преводи</value>
+  </data>
+  <data name="BackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="TrailerButton.Content" xml:space="preserve">
+    <value>▶  Трејлер</value>
+  </data>
+  <data name="MarkWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Означи како гледано</value>
+  </data>
+  <data name="ShareButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Сподели</value>
+  </data>
+  <data name="StreamsHeading.Text" xml:space="preserve">
+    <value>Стримови</value>
+  </data>
+  <data name="StreamsStatusText.Text" xml:space="preserve">
+    <value>Се вчитуваат стримовите...</value>
+  </data>
+  <data name="ErrorDetailsHeading.Text" xml:space="preserve">
+    <value>Детали за грешката</value>
+  </data>
+  <data name="DiscoverGenresLabel.Text" xml:space="preserve">
+    <value>Жанрови</value>
+  </data>
+  <data name="DiscoverCastLabel.Text" xml:space="preserve">
+    <value>Актери</value>
+  </data>
+  <data name="DiscoverDirectorsLabel.Text" xml:space="preserve">
+    <value>Режисерите</value>
+  </data>
+  <data name="DiscoverPreviewShowLabel.Text" xml:space="preserve">
+    <value>Покажи</value>
+  </data>
+  <data name="TraktScrobblingLabel.Text" xml:space="preserve">
+    <value>Trakt Скробирање</value>
+  </data>
+  <data name="TraktActionButton.Content" xml:space="preserve">
+    <value>Провери автентичност</value>
+  </data>
+  <data name="AccountSettingsLink.Content" xml:space="preserve">
+    <value>Поставки на сметката</value>
+  </data>
+  <data name="DataExportButton.Content" xml:space="preserve">
+    <value>Извезете податоци</value>
+  </data>
+  <data name="CalendarSubscribeButton.Content" xml:space="preserve">
+    <value>Претплати се на календарот</value>
+  </data>
+  <data name="ContactSupportLink.Content" xml:space="preserve">
+    <value>Поддршка</value>
+  </data>
+  <data name="SourceCodeLink.Content" xml:space="preserve">
+    <value>Изворен код</value>
+  </data>
+  <data name="TermsOfServiceLink.Content" xml:space="preserve">
+    <value>Условите за користење</value>
+  </data>
+  <data name="PrivacyPolicyLink.Content" xml:space="preserve">
+    <value>Политика за приватност</value>
+  </data>
+  <data name="DeleteAccountLink.Content" xml:space="preserve">
+    <value>Побарај бришење на сметка</value>
+  </data>
+  <data name="ChangePasswordButton.Content" xml:space="preserve">
+    <value>Промена на лозинка</value>
+  </data>
+  <data name="DiscordActivityLabel.Text" xml:space="preserve">
+    <value>Прикажувај ја активноста на гледање на Discord</value>
+  </data>
+  <data name="DiscordUnavailableText.Text" xml:space="preserve">
+    <value>Не е достапно на Xbox</value>
+  </data>
+  <data name="DefaultAudioTrackLabel.Text" xml:space="preserve">
+    <value>Стандардна аудио трака</value>
+  </data>
+  <data name="EpisodeMarkedWatched" xml:space="preserve">
+    <value>Епизодата е означена како гледана.</value>
+  </data>
+  <data name="EpisodeMarkedUnwatched" xml:space="preserve">
+    <value>Епизодата е означена како негледана.</value>
+  </data>
+  <data name="MarkedWatched" xml:space="preserve">
+    <value>Означено како гледано.</value>
+  </data>
+  <data name="MarkedUnwatched" xml:space="preserve">
+    <value>Означено како негледано.</value>
+  </data>
+  <data name="MarkWatched" xml:space="preserve">
+    <value>Означи како гледано</value>
+  </data>
+  <data name="MarkUnwatched" xml:space="preserve">
+    <value>Означи како невидено</value>
+  </data>
+  <data name="LocalXboxProfile" xml:space="preserve">
+    <value>Локален Xbox профил</value>
+  </data>
+  <data name="LinkAccountSyncHelp" xml:space="preserve">
+    <value>Поврзете ја вашата Stremio сметка за да ги синхронизирате колекцијата и додатоците.</value>
+  </data>
+  <data name="LinkAccount" xml:space="preserve">
+    <value>Поврзете ја сметката</value>
+  </data>
+  <data name="Authenticate" xml:space="preserve">
+    <value>Провери автентичност</value>
+  </data>
+  <data name="SignOut" xml:space="preserve">
+    <value>Одјави се</value>
+  </data>
+  <data name="LogOut" xml:space="preserve">
+    <value>Излез</value>
+  </data>
+  <data name="HelpFeedback" xml:space="preserve">
+    <value>Помош и повратни информации</value>
+  </data>
+  <data name="SettingsSaved" xml:space="preserve">
+    <value>Поставките се зачувани.</value>
+  </data>
+  <data name="SettingsSavedRestartLanguage" xml:space="preserve">
+    <value>Зачувано. Рестартирајте го Stremio за да се примени јазикот на интерфејсот.</value>
+  </data>
+  <data name="SettingsSavedRestartStreaming" xml:space="preserve">
+    <value>Зачувано. Промената за стримингот ќе стапи во сила по рестартирање на Stremio.</value>
+  </data>
+  <data name="SelectSubtitlesLabel.Text" xml:space="preserve">
+    <value>Вклучи мени за преводи</value>
+  </data>
+  <data name="SelectAudioLabel.Text" xml:space="preserve">
+    <value>Избери аудио трака</value>
+  </data>
+  <data name="AdjustSubtitleDelayLabel.Text" xml:space="preserve">
+    <value>Прилагоди доцнење на преводите</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Исклучено</value>
+  </data>
+  <data name="NoSubtitleTracks" xml:space="preserve">
+    <value>Нема траки со преводи</value>
+  </data>
+  <data name="NoAudioTracks" xml:space="preserve">
+    <value>Нема аудио траки</value>
+  </data>
+  <data name="SubtitleColorLabel.Text" xml:space="preserve">
+    <value>Боја на превод</value>
+  </data>
+  <data name="SubtitleBackgroundColorLabel.Text" xml:space="preserve">
+    <value>Боја на позадина за превод</value>
+  </data>
+  <data name="SubtitleOutlineColorLabel.Text" xml:space="preserve">
+    <value>Боја на рамка за превод</value>
+  </data>
+  <data name="WhiteColorItem.Content" xml:space="preserve">
+    <value>Бела</value>
+  </data>
+  <data name="YellowColorItem.Content" xml:space="preserve">
+    <value>Жолта</value>
+  </data>
+  <data name="TransparentColorItem.Content" xml:space="preserve">
+    <value>Транспарентен</value>
+  </data>
+  <data name="BlackColorItem.Content" xml:space="preserve">
+    <value>Црна</value>
+  </data>
+  <data name="ShiftSeekTimeLabel.Text" xml:space="preserve">
+    <value>Чекор на премотување со стрелките кога го држите копчето Shift</value>
+  </data>
+  <data name="PlayInBackgroundLabel.Text" xml:space="preserve">
+    <value>Пушти во позадина</value>
+  </data>
+  <data name="AdvancedHeading.Text" xml:space="preserve">
+    <value>Напредно</value>
+  </data>
+  <data name="HardwareAccelerationLabel.Text" xml:space="preserve">
+    <value>Хардверски забрзано декодирање</value>
+  </data>
+  <data name="PauseWhenMinimizedLabel.Text" xml:space="preserve">
+    <value>Паузирај ја репродукцијата кога е минимизирана</value>
+  </data>
+  <data name="BlackOutlineColorItem.Content" xml:space="preserve">
+    <value>Црна</value>
+  </data>
+  <data name="WhiteOutlineColorItem.Content" xml:space="preserve">
+    <value>Бела</value>
+  </data>
+  <data name="NextVideoPopupDurationLabel.Text" xml:space="preserve">
+    <value>Времетраењето на скокачкиот прозорец за следното видео</value>
+  </data>
+  <data name="DisabledItem.Content" xml:space="preserve">
+    <value>Оневозможено</value>
+  </data>
+  <data name="Seconds5Item.Content" xml:space="preserve">
+    <value>5 секунди</value>
+  </data>
+  <data name="Seconds10Item.Content" xml:space="preserve">
+    <value>10 секунди</value>
+  </data>
+  <data name="Seconds15Item.Content" xml:space="preserve">
+    <value>15 секунди</value>
+  </data>
+  <data name="Seconds20Item.Content" xml:space="preserve">
+    <value>20 секунди</value>
+  </data>
+  <data name="Seconds25Item.Content" xml:space="preserve">
+    <value>25 секунди</value>
+  </data>
+  <data name="Seconds30Item.Content" xml:space="preserve">
+    <value>30 секунди</value>
+  </data>
+  <data name="Seconds35Item.Content" xml:space="preserve">
+    <value>35 секунди</value>
+  </data>
+  <data name="Seconds40Item.Content" xml:space="preserve">
+    <value>40 секунди</value>
+  </data>
+  <data name="Seconds45Item.Content" xml:space="preserve">
+    <value>45 секунди</value>
+  </data>
+  <data name="Seconds50Item.Content" xml:space="preserve">
+    <value>50 секунди</value>
+  </data>
+  <data name="Seconds55Item.Content" xml:space="preserve">
+    <value>55 секунди</value>
+  </data>
+  <data name="Seconds60Item.Content" xml:space="preserve">
+    <value>60 секунди</value>
+  </data>
+  <data name="Seconds65Item.Content" xml:space="preserve">
+    <value>65 секунди</value>
+  </data>
+  <data name="Seconds70Item.Content" xml:space="preserve">
+    <value>70 секунди</value>
+  </data>
+  <data name="Seconds75Item.Content" xml:space="preserve">
+    <value>75 секунди</value>
+  </data>
+  <data name="Seconds80Item.Content" xml:space="preserve">
+    <value>80 секунди</value>
+  </data>
+  <data name="Seconds85Item.Content" xml:space="preserve">
+    <value>85 секунди</value>
+  </data>
+  <data name="Seconds90Item.Content" xml:space="preserve">
+    <value>90 секунди</value>
+  </data>
+  <data name="NextVideoPopupTitle" xml:space="preserve">
+    <value>Следува</value>
+  </data>
+  <data name="NextVideoPopupDescription" xml:space="preserve">
+    <value>Следната епизода е подготвена.</value>
+  </data>
+  <data name="WatchNextVideo" xml:space="preserve">
+    <value>Гледајте сега</value>
+  </data>
+  <data name="DismissNextVideo" xml:space="preserve">
+    <value>Отфрли</value>
+  </data>
+  <data name="QuitOnCloseLabel.Text" xml:space="preserve">
+    <value>Излези од апликацијата при затворање</value>
+  </data>
+  <data name="XboxLifecycleManagedText.Text" xml:space="preserve">
+    <value>Управувано од Xbox</value>
+  </data>
+  <data name="ExternalPlayerLabel.Text" xml:space="preserve">
+    <value>Пушти во надворешен плеер</value>
+  </data>
+  <data name="DisabledExternalPlayerItem.Content" xml:space="preserve">
+    <value>Оневозможено</value>
+  </data>
+  <data name="GpuVideoProcessingLabel.Text" xml:space="preserve">
+    <value>Обработка на видео со Nvidia GPU</value>
+  </data>
+  <data name="VideoModeLabel.Text" xml:space="preserve">
+    <value>Режим на видео</value>
+  </data>
+  <data name="DefaultVideoModeItem.Content" xml:space="preserve">
+    <value>Стандардно</value>
+  </data>
+  <data name="AssSubtitleStylingLabel.Text" xml:space="preserve">
+    <value>Стилизирај ASS преводи</value>
+  </data>
+  <data name="StreamingEngineLabel.Text" xml:space="preserve">
+    <value>URL на серверот за стриминг: </value>
+  </data>
+  <data name="NativeXboxEngineValue.Text" xml:space="preserve">
+    <value>Вграден Xbox мотор</value>
+  </data>
+  <data name="StreamingStatusLabel.Text" xml:space="preserve">
+    <value>Статус</value>
+  </data>
+  <data name="AddStreamingUrlButton.Content" xml:space="preserve">
+    <value>Додај URL</value>
+  </data>
+  <data name="ReloadStreamingEngineButton.Content" xml:space="preserve">
+    <value>Вчитај повторно</value>
+  </data>
+  <data name="StreamingStatusReloading" xml:space="preserve">
+    <value>Повторно вчитување</value>
+  </data>
+  <data name="StreamingStatusOnline" xml:space="preserve">
+    <value>Онлајн</value>
+  </data>
+  <data name="StreamingStatusError" xml:space="preserve">
+    <value>Грешка</value>
+  </data>
+  <data name="StreamingReloading" xml:space="preserve">
+    <value>Повторно вчитување на вградениот Xbox мотор за стриминг...</value>
+  </data>
+  <data name="StreamingReloaded" xml:space="preserve">
+    <value>Вградениот Xbox мотор за стриминг е повторно вчитан.</value>
+  </data>
+  <data name="StreamingReloadFailed" xml:space="preserve">
+    <value>Повторното вчитување на стримингот не успеа:</value>
+  </data>
+  <data name="HttpsEndpointLabel.Text" xml:space="preserve">
+    <value>Стриминг HTTPS крајна точка: </value>
+  </data>
+  <data name="DisabledHttpsEndpointValue.Text" xml:space="preserve">
+    <value>Оневозможено</value>
+  </data>
+  <data name="TranscodeProfileLabel.Text" xml:space="preserve">
+    <value>Профил на транскод</value>
+  </data>
+  <data name="DisabledTranscodeProfileValue.Text" xml:space="preserve">
+    <value>Оневозможено</value>
+  </data>
+  <data name="PlayNextLabel.Text" xml:space="preserve">
+    <value>Пушти следно</value>
+  </data>
+  <data name="UnknownTitle" xml:space="preserve">
+    <value>Непознат</value>
+  </data>
+  <data name="ProvidedBy" xml:space="preserve">
+    <value>Информациите обезбедени од</value>
+  </data>
+  <data name="PlaybackPosition" xml:space="preserve">
+    <value>Позиција</value>
+  </data>
+  <data name="VideoResolution" xml:space="preserve">
+    <value>Резолуција</value>
+  </data>
+  <data name="PlaybackSpeed" xml:space="preserve">
+    <value>Брзина на репродукција</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>Јачина на звук</value>
+  </data>
+  <data name="Muted" xml:space="preserve">
+    <value>Без звук</value>
+  </data>
+  <data name="Buffer" xml:space="preserve">
+    <value>Буфер</value>
+  </data>
+  <data name="NavigateHistoryLabel.Text" xml:space="preserve">
+    <value>Навигација низ историјата</value>
+  </data>
+  <data name="ToggleFullscreenLabel.Text" xml:space="preserve">
+    <value>Вклучување цел екран</value>
+  </data>
+  <data name="ShowShortcutsLabel.Text" xml:space="preserve">
+    <value>Прикажи кратенки</value>
+  </data>
+  <data name="GamepadGuideLabel.Text" xml:space="preserve">
+    <value>Водич за гејмпад</value>
+  </data>
+  <data name="AdjustVolumeLabel.Text" xml:space="preserve">
+    <value>Прилагоди јачина на звук</value>
+  </data>
+  <data name="ToggleMuteLabel.Text" xml:space="preserve">
+    <value>Вклучи / исклучи звук</value>
+  </data>
+  <data name="AdjustSubtitleSizeLabel.Text" xml:space="preserve">
+    <value>Прилагоди големина на преводите</value>
+  </data>
+  <data name="AdjustPlaybackSpeedLabel.Text" xml:space="preserve">
+    <value>Прилагоди брзина на репродукција</value>
+  </data>
+  <data name="InfoMenuLabel.Text" xml:space="preserve">
+    <value>Вклучи мени за информации</value>
+  </data>
+  <data name="SpeedMenuLabel.Text" xml:space="preserve">
+    <value>Вклучи мени за брзина на репродукција</value>
+  </data>
+  <data name="StatisticsMenuLabel.Text" xml:space="preserve">
+    <value>Вклучи мени за статистика</value>
+  </data>
+  <data name="GamepadGuideTitle" xml:space="preserve">
+    <value>Контроли за гејмпад</value>
+  </data>
+  <data name="GamepadGuideBody" xml:space="preserve">
+    <value>Лева палка / насочни копчиња: Навигација
+A: Избери
+B: Назад
+X: Водич за гејмпад
+LB / RB, LT / RT: Промени секција
+
+Плеер:
+X / Мени: Пушти / Пауза
+Y: Размер на видеото
+LB / RB: Преводи / Аудио
+Приказ: Брзина на репродукција
+Десна палка: Премотување / Јачина на звук</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Затвори</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Зачувај</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Откажи</value>
+  </data>
+  <data name="SelectSubtitleTextColor" xml:space="preserve">
+    <value>Избери боја на превод</value>
+  </data>
+  <data name="SelectSubtitleBackgroundColor" xml:space="preserve">
+    <value>Избери боја на позадина за превод</value>
+  </data>
+  <data name="SelectSubtitleOutlineColor" xml:space="preserve">
+    <value>Избери боја на рамка за превод</value>
+  </data>
+  <data name="NoneOption" xml:space="preserve">
+    <value>Нема</value>
+  </data>
+  <data name="MarkSeasonWatchedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Означи како гледано</value>
+  </data>
+  <data name="SeriesNotificationsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Овозможи известувања</value>
+  </data>
+  <data name="DetailSeasonNumberTextBox.Header" xml:space="preserve">
+    <value>Сезона</value>
+  </data>
+  <data name="DetailEpisodeNumberTextBox.Header" xml:space="preserve">
+    <value>Епизода</value>
+  </data>
+  <data name="ShowEpisodeStreamsButton.Content" xml:space="preserve">
+    <value>Прикажи стримови</value>
+  </data>
+  <data name="StreamMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Повеќе</value>
+  </data>
+  <data name="InvalidEpisodeNumber" xml:space="preserve">
+    <value>Внесете валиден број на сезона и епизода.</value>
+  </data>
+  <data name="EpisodeNotFound" xml:space="preserve">
+    <value>Оваа епизода не е достапна.</value>
+  </data>
+  <data name="SeasonMarkedWatched" xml:space="preserve">
+    <value>Сезоната е означена како гледана.</value>
+  </data>
+  <data name="SeasonMarkedUnwatched" xml:space="preserve">
+    <value>Сезоната е означена како негледана.</value>
+  </data>
+  <data name="AddToLibraryForNotifications" xml:space="preserve">
+    <value>Додадете го во колекцијата за да примите известување.</value>
+  </data>
+  <data name="NotificationsDisabled" xml:space="preserve">
+    <value>Известувањата се оневозможени.</value>
+  </data>
+  <data name="NotificationsEnabled" xml:space="preserve">
+    <value>Известувањата се овозможени.</value>
+  </data>
+  <data name="MarkSeasonUnwatched" xml:space="preserve">
+    <value>Означи како невидено</value>
+  </data>
+  <data name="MarkSeasonWatched" xml:space="preserve">
+    <value>Означи како гледано</value>
+  </data>
+  <data name="DisableNotifications" xml:space="preserve">
+    <value>Оневозможи известувања</value>
+  </data>
+  <data name="EnableNotifications" xml:space="preserve">
+    <value>Овозможи известувања</value>
+  </data>
+  <data name="CopyStreamLink" xml:space="preserve">
+    <value>Копирај ја врската за пренос</value>
+  </data>
+  <data name="StreamLinkCopied" xml:space="preserve">
+    <value>Врската за пренос е копирана во привремената меморија.</value>
+  </data>
+  <data name="CopyVideoDownloadLink" xml:space="preserve">
+    <value>Копирај ја врската за преземање видео</value>
+  </data>
+  <data name="VideoDownloadLinkCopied" xml:space="preserve">
+    <value>Врската за преземање видео е копирана во привремената меморија.</value>
+  </data>
+  <data name="CopyMagnetLink" xml:space="preserve">
+    <value>Копирај магнет линк</value>
+  </data>
+  <data name="MagnetLinkCopied" xml:space="preserve">
+    <value>Магнет линкот е копиран во привремената меморија.</value>
+  </data>
+  <data name="NoShareableStreamLink" xml:space="preserve">
+    <value>Нема врска за пренос што може да се сподели.</value>
+  </data>
+  <data name="RatingLikeButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Ми се допаѓа</value>
+  </data>
+  <data name="RatingLoveButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Обожавам</value>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>Ми се допаѓа</value>
+  </data>
+  <data name="Unlike" xml:space="preserve">
+    <value>Отстрани „Ми се допаѓа“</value>
+  </data>
+  <data name="Love" xml:space="preserve">
+    <value>Обожавам</value>
+  </data>
+  <data name="Unlove" xml:space="preserve">
+    <value>Отстрани „Обожавам“</value>
+  </data>
+  <data name="RatingSaved" xml:space="preserve">
+    <value>Оценката е зачувана.</value>
+  </data>
+  <data name="RatingLoadFailed" xml:space="preserve">
+    <value>Вашата оценка не можеше да се вчита.</value>
+  </data>
+  <data name="RatingSaveFailed" xml:space="preserve">
+    <value>Вашата оценка не можеше да се зачува.</value>
+  </data>
+  <data name="SearchHistoryTitle" xml:space="preserve">
+    <value>Историја на пребарување</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Исчисти историја</value>
+  </data>
+  <data name="DirectHttpStreamTitle" xml:space="preserve">
+    <value>Директен HTTP-стрим</value>
+  </data>
+  <data name="DirectHttpStreamLoading" xml:space="preserve">
+    <value>Се вчитува HTTP-стрим...</value>
+  </data>
+  <data name="DirectHttpStreamPlaying" xml:space="preserve">
+    <value>Се репродуцира директен HTTP-стрим.</value>
+  </data>
+  <data name="MagnetLinkTitle" xml:space="preserve">
+    <value>Магнет линк</value>
+  </data>
+  <data name="MagnetMetadataLoading" xml:space="preserve">
+    <value>Се вчитуваат метаподатоците на торентот...</value>
+  </data>
+  <data name="MagnetPlaybackFailed" xml:space="preserve">
+    <value>Репродукцијата на магнет линкот не успеа:</value>
+  </data>
+  <data name="TorrentPlaybackStarted" xml:space="preserve">
+    <value>Видеото се емитува пред да заврши преземањето на торентот.</value>
+  </data>
+  <data name="ExternalSubtitlesReadyFormat" xml:space="preserve">
+    <value>Подготвени се {0} надворешни преводи.</value>
+  </data>
+  <data name="TorrentPlaybackDidNotStart" xml:space="preserve">
+    <value>Репродукцијата на торентот не започна. Проверете ја достапноста на пиерите и обидете се повторно.</value>
+  </data>
+  <data name="PlaybackStopped" xml:space="preserve">
+    <value>Репродукцијата е запрена.</value>
+  </data>
+  <data name="PastedLinkPlaybackFailed" xml:space="preserve">
+    <value>Залепената врска не можеше да се репродуцира:</value>
+  </data>
+  <data name="PlaybackCouldNotStart" xml:space="preserve">
+    <value>Грешка при репродукција, обидете се повторно</value>
+  </data>
+  <data name="CatalogLoadingStatus" xml:space="preserve">
+    <value>Каталогот сѐ уште се вчитува...</value>
+  </data>
+  <data name="CatalogNoAddonsStatus" xml:space="preserve">
+    <value>Не беа побарани додатоци за каталози!</value>
+  </data>
+  <data name="SelectCatalogStatus" xml:space="preserve">
+    <value>Изберете каталог</value>
+  </data>
+  <data name="CatalogEmptyStatus" xml:space="preserve">
+    <value>Овој додаток врати празна содржина.</value>
+  </data>
+  <data name="CatalogLoadFailedStatus" xml:space="preserve">
+    <value>Содржината не се вчита, се појави грешка.</value>
+  </data>
+  <data name="NetworkUnavailableStatus" xml:space="preserve">
+    <value>Моментално сте офлајн</value>
+  </data>
+  <data name="CatalogNotSelectedStatus" xml:space="preserve">
+    <value>Не е избран каталог!</value>
+  </data>
+  <data name="AddonsLoadingStatus" xml:space="preserve">
+    <value>се вчитува ...</value>
+  </data>
+  <data name="AddonManifestLoadingStatus" xml:space="preserve">
+    <value>Се вчитува манифестот на додатокот</value>
+  </data>
+  <data name="AddonInstalledStatus" xml:space="preserve">
+    <value>Додаток е инсталиран!</value>
+  </data>
+  <data name="AddonInstallFailedStatus" xml:space="preserve">
+    <value>Настана грешка при додавањето додаток</value>
+  </data>
+  <data name="AddonManifestUnreachableStatus" xml:space="preserve">
+    <value>Додатокот на оваа адреса не е достапен. Проверете ја URL-адресата и врската, па обидете се повторно.</value>
+  </data>
+  <data name="AddonManifestInvalidStatus" xml:space="preserve">
+    <value>Оваа адреса не врати валиден манифест на додаток. Проверете ја URL-адресата и обидете се повторно.</value>
+  </data>
+  <data name="AddonHttpsRequiredStatus" xml:space="preserve">
+    <value>Адресата на додатокот мора да започнува со https://. Проверете ја URL-адресата и обидете се повторно.</value>
+  </data>
+  <data name="AddonRemoveConfirmationBody" xml:space="preserve">
+    <value>Деинсталирајте го овој додаток</value>
+  </data>
+  <data name="ExternalLinkFailedStatus" xml:space="preserve">
+    <value>Неуспешно отворање на надворешна врска</value>
+  </data>
+  <data name="InvalidLinkStatus" xml:space="preserve">
+    <value>Неважечка врска</value>
+  </data>
+  <data name="InstallAction" xml:space="preserve">
+    <value>Инсталирајте</value>
+  </data>
+  <data name="SearchResultsLabel" xml:space="preserve">
+    <value>барај</value>
+  </data>
+  <data name="SearchLoadingStatus" xml:space="preserve">
+    <value>се вчитува ...</value>
+  </data>
+  <data name="SearchFailedStatus" xml:space="preserve">
+    <value>Пребарувањето не успеа</value>
+  </data>
+  <data name="SearchNoResultsStatus" xml:space="preserve">
+    <value>Не беа пронајдени резултати</value>
+  </data>
+  <data name="StreamsLoadingStatus" xml:space="preserve">
+    <value>Се вчитува...</value>
+  </data>
+  <data name="NoStreamsStatus" xml:space="preserve">
+    <value>Нема достапни извори</value>
+  </data>
+  <data name="AccountLoadingStatus" xml:space="preserve">
+    <value>се вчитува ...</value>
+  </data>
+  <data name="RequestNewLoginLinkStatus" xml:space="preserve">
+    <value>Побарајте нова врска</value>
+  </data>
+  <data name="LoginExpiresInStatus" xml:space="preserve">
+    <value>Истекува за</value>
+  </data>
+  <data name="SyncAddonsStatus" xml:space="preserve">
+    <value>Синхронизирајте додатоци</value>
+  </data>
+  <data name="GenericErrorStatus" xml:space="preserve">
+    <value>Нешто тргна наопаку!</value>
+  </data>
+  <data name="LibraryPlay" xml:space="preserve">
+    <value>Пушти</value>
+  </data>
+  <data name="LibraryDetails" xml:space="preserve">
+    <value>Детали</value>
+  </data>
+  <data name="LibraryDismiss" xml:space="preserve">
+    <value>отфрли</value>
+  </data>
+  <data name="LibraryRemove" xml:space="preserve">
+    <value>Отстрани</value>
+  </data>
+  <data name="NoPlayableStreams" xml:space="preserve">
+    <value>Не се пронајдени стримови за репродукција.</value>
+  </data>
+  <data name="SearchSuggestions" xml:space="preserve">
+    <value>Предлози за пребарување</value>
+  </data>
+  <data name="ShareAddonButton.Content" xml:space="preserve">
+    <value>Споделете додаток</value>
+  </data>
+  <data name="AddonLinkCopied" xml:space="preserve">
+    <value>Врската до додатокот е копирана во привремената меморија.</value>
+  </data>
+  <data name="SignedOutOnXbox" xml:space="preserve">
+    <value>Одјавени сте на овој Xbox.</value>
+  </data>
+  <data name="AccountCredentialRemovalFailedStatus" xml:space="preserve">
+    <value>Зачуваната најава не можеше да се отстрани од овој Xbox. Обидете се повторно.</value>
+  </data>
+  <data name="AccountDataClearFailedStatus" xml:space="preserve">
+    <value>Податоците за сметката на овој Xbox не можеа да се избришат. Обидете се повторно.</value>
+  </data>
+  <data name="RemoveAccountFromXbox" xml:space="preserve">
+    <value>Отстрани ја сметката од овој Xbox</value>
+  </data>
+  <data name="LogIn" xml:space="preserve">
+    <value>Влез</value>
+  </data>
+  <data name="SignUp" xml:space="preserve">
+    <value>Регистрирај се</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Е-пошта</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Лозинка</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Потврди ја лозинката</value>
+  </data>
+  <data name="AcceptTerms" xml:space="preserve">
+    <value>Ги прифаќам Условите за користење</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>Условите за користење</value>
+  </data>
+  <data name="AcceptPrivacy" xml:space="preserve">
+    <value>Ја прифаќам Политиката за приватност</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>Политика за приватност</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Испраќајте ми новости за производите на Stremio (по избор)</value>
+  </data>
+  <data name="AccountAuthentication" xml:space="preserve">
+    <value>Stremio сметка</value>
+  </data>
+  <data name="UseQrCode" xml:space="preserve">
+    <value>Користи QR-код</value>
+  </data>
+  <data name="InvalidEmail" xml:space="preserve">
+    <value>Внесете валидна адреса за е-пошта.</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Внесете ја лозинката.</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>Лозинките не се совпаѓаат.</value>
+  </data>
+  <data name="AcceptTermsAndPrivacy" xml:space="preserve">
+    <value>Прифатете ги Условите за користење и Политиката за приватност за да создадете сметка.</value>
+  </data>
+  <data name="AccountAuthenticationFailed" xml:space="preserve">
+    <value>Автентикацијата не успеа. Проверете ја врската и обидете се повторно.</value>
+  </data>
+  <data name="AccountAuthenticated" xml:space="preserve">
+    <value>Сметката е поврзана. Колекцијата и додатоците се синхронизирани.</value>
+  </data>
+  <data name="PlatformCheckingStatus" xml:space="preserve">
+    <value>Се проверува околината за извршување.</value>
+  </data>
+  <data name="PlatformUnsupportedStatus" xml:space="preserve">
+    <value>Овој билд бара Xbox или режим за развој на десктоп.</value>
+  </data>
+  <data name="PlatformCompatibilityFailedStatus" xml:space="preserve">
+    <value>Овој уред не е компатибилен со потребната околина за извршување.</value>
+  </data>
+  <data name="PlatformReadyStatus" xml:space="preserve">
+    <value>Подготвено.</value>
+  </data>
+  <data name="InsufficientTorrentStorageStatus" xml:space="preserve">
+    <value>За торент-кешот се потребни најмалку {0} MiB слободен простор на дискот.</value>
+  </data>
+  <data name="StorageInitializationFailedStatus" xml:space="preserve">
+    <value>Привременото Xbox складиште не можеше да се подготви.</value>
+  </data>
+  <data name="StartupCleanupFailedStatus" xml:space="preserve">
+    <value>Ресурсите при стартување не можеа безбедно да се исчистат.</value>
+  </data>
+  <data name="TorrentUnsupportedMediaStatus" xml:space="preserve">
+    <value>Овој торент не содржи поддржано видео.</value>
+  </data>
+  <data name="TorrentMetadataTimeoutStatus" xml:space="preserve">
+    <value>Истече времето за вчитување на метаподатоците на торентот. Проверете ја мрежата и достапноста на пиерите.</value>
+  </data>
+  <data name="TorrentMetadataFailedStatus" xml:space="preserve">
+    <value>Метаподатоците на торентот не можеа да се вчитаат.</value>
+  </data>
+  <data name="TorrentBufferingFileFormat" xml:space="preserve">
+    <value>{0}{1}: Се буферираат првите и последните делови од торентот.</value>
+  </data>
+  <data name="PlaybackBufferingStatus" xml:space="preserve">
+    <value>Се чекаат делови од торентот на позицијата на репродукција.</value>
+  </data>
+  <data name="PlaybackBufferReadyStatus" xml:space="preserve">
+    <value>Буферот е подготвен; репродукцијата продолжува.</value>
+  </data>
+  <data name="NetworkDisconnectedStatus" xml:space="preserve">
+    <value>Интернет-врската е прекината; торент-сесијата и тековниот буфер се зачувуваат.</value>
+  </data>
+  <data name="NetworkAvailableStatus" xml:space="preserve">
+    <value>Интернет-врската е достапна.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshingStatus" xml:space="preserve">
+    <value>Интернет-врската е повторно воспоставена; се освежува пребарувањето пиери преку тракери и DHT.</value>
+  </data>
+  <data name="NetworkRecoveryRefreshedStatus" xml:space="preserve">
+    <value>Интернет-врската е повторно воспоставена; пребарувањето пиери е освежено.</value>
+  </data>
+  <data name="NetworkRecoveryContinuingStatus" xml:space="preserve">
+    <value>Интернет-врската е повторно воспоставена; пребарувањето пиери продолжува.</value>
+  </data>
+  <data name="NetworkRecoveryFailedStatus" xml:space="preserve">
+    <value>Врската е повторно воспоставена, но пребарувањето торент-пиери не можеше да се освежи.</value>
+  </data>
+  <data name="NetworkRecoveryTimedOutStatus" xml:space="preserve">
+    <value>Врската е повторно воспоставена, но сè уште не се пронајдени употребливи торент-пиери; се обидува повторно.</value>
+  </data>
+  <data name="NetworkRecoverySucceededStatus" xml:space="preserve">
+    <value>Торент-пиерите и брзината на преземање се повторно достапни.</value>
+  </data>
+  <data name="TorrentStorageFailureStatus" xml:space="preserve">
+    <value>Состојбата на торент-кешот не можеше да се прочита или безбедно да се запре.</value>
+  </data>
+  <data name="TorrentPayloadCacheExhaustedFormat" xml:space="preserve">
+    <value>Торент-кешот од {0} MiB е полн и нема незакачена ставка што може безбедно да се отстрани.</value>
+  </data>
+  <data name="TorrentSessionStorageExceededStatus" xml:space="preserve">
+    <value>Стримингот е запрен бидејќи е достигнато ограничувањето за складиште на торент-сесијата.</value>
+  </data>
+  <data name="TorrentCleanupFailedStatus" xml:space="preserve">
+    <value>Привремените торент-ресурси не можеа безбедно да се исчистат.</value>
+  </data>
+  <data name="ApplicationCleanupFailedStatus" xml:space="preserve">
+    <value>Ресурсите на апликацијата не можеа безбедно да се исчистат.</value>
+  </data>
+  <data name="ErrorDetailsErrorLabel" xml:space="preserve">
+    <value>Грешка</value>
+  </data>
+  <data name="ErrorDetailsStatusLabel" xml:space="preserve">
+    <value>Статус</value>
+  </data>
+  <data name="ErrorDetailsMessageLabel" xml:space="preserve">
+    <value>Порака</value>
+  </data>
+  <data name="ErrorDetailsDownloadsLabel" xml:space="preserve">
+    <value>Преземања</value>
+  </data>
+  <data name="ErrorDetailsPeersLabel" xml:space="preserve">
+    <value>Пиери</value>
+  </data>
+  <data name="ErrorDetailsBufferedLabel" xml:space="preserve">
+    <value>Буфер:</value>
+  </data>
+  <data name="ErrorDetailsDownloadedLabel" xml:space="preserve">
+    <value>Преземено</value>
+  </data>
+  <data name="ErrorDetailsCacheSizeLabel" xml:space="preserve">
+    <value>Големина на кешот</value>
+  </data>
+  <data name="ErrorDetailsSessionsLabel" xml:space="preserve">
+    <value>Сесии</value>
+  </data>
+  <data name="PlayerRestartButton.AutomationProperties.Name" xml:space="preserve"><value>Премотајте назад кон почеток</value></data>
+  <data name="PlayerRestartToolTip.Content" xml:space="preserve"><value>Премотајте назад кон почеток</value></data>
+  <data name="TorrentStageMetadata" xml:space="preserve"><value>Се бараат информации за видеото…</value></data>
+  <data name="TorrentStageConnecting" xml:space="preserve"><value>Поврзување со изворите…</value></data>
+  <data name="TorrentStageVideoData" xml:space="preserve"><value>Се чекаат видеоподатоци…</value></data>
+  <data name="TorrentStageResume" xml:space="preserve"><value>Враќање на зачуваната позиција…</value></data>
+  <data name="TorrentStageSeek" xml:space="preserve"><value>Се вчитува избраната позиција…</value></data>
+  <data name="TorrentStatisticsHeader" xml:space="preserve"><value>Torrent</value></data>
+  <data name="TorrentDownloadRate" xml:space="preserve"><value>Брзина на преземање</value></data>
+  <data name="TorrentPeers" xml:space="preserve"><value>Пиери (поврзани / познати)</value></data>
+  <data name="TorrentSessionDownloaded" xml:space="preserve"><value>Преземено во оваа сесија</value></data>
+  <data name="TorrentCacheAllocation" xml:space="preserve"><value>Доделен кеш / ограничување</value></data>
+  <data name="TorrentCacheVerified" xml:space="preserve"><value>Проверени податоци во кешот</value></data>
+  <data name="TorrentDataSendingPeers" xml:space="preserve"><value>Пиери што испраќаат податоци</value></data>
+  <data name="TorrentContiguousBytes" xml:space="preserve"><value>Подготвени податоци во прозорецот за читање</value></data>
+  <data name="TorrentReportedBuffer" xml:space="preserve"><value>Буфер според плеерот</value></data>
+  <data name="TorrentEvictedPieces" xml:space="preserve"><value>Исфрлени делови</value></data>
+  <data name="TorrentRedownloadedPieces" xml:space="preserve"><value>Повторно преземени делови</value></data>
+  <data name="SubtitleAppearanceTitle" xml:space="preserve">
+    <value>Изглед на преводите</value>
+  </data>
+  <data name="SubtitleAppearancePreview" xml:space="preserve">
+    <value>Вашите преводи ќе изгледаат вака.</value>
+  </data>
+  <data name="SubtitleAppearanceSize" xml:space="preserve">
+    <value>Големина</value>
+  </data>
+  <data name="SubtitleAppearanceStyle" xml:space="preserve">
+    <value>Стил</value>
+  </data>
+  <data name="SubtitleAppearanceBold" xml:space="preserve">
+    <value>Задебелен</value>
+  </data>
+  <data name="SubtitleSizeSmall" xml:space="preserve">
+    <value>Мала</value>
+  </data>
+  <data name="SubtitleSizeMedium" xml:space="preserve">
+    <value>Средна</value>
+  </data>
+  <data name="SubtitleSizeLarge" xml:space="preserve">
+    <value>Голема</value>
+  </data>
+  <data name="SubtitleStyleShadow" xml:space="preserve">
+    <value>Со сенка</value>
+  </data>
+  <data name="SubtitleStyleDark" xml:space="preserve">
+    <value>Темен</value>
+  </data>
+  <data name="SubtitleStyleContrast" xml:space="preserve">
+    <value>Контрастен</value>
+  </data>
+  <data name="SubtitleStyleLight" xml:space="preserve">
+    <value>Светол</value>
+  </data>
+  <data name="SubtitleStyleCustom" xml:space="preserve">
+    <value>Прилагоден</value>
+  </data>
+  <data name="AddonChangesSynchronizedStatus" xml:space="preserve">
+    <value>Промените во додатоците се синхронизирани.</value>
+  </data>
+  <data name="AddonChangesSyncFailedStatus" xml:space="preserve">
+    <value>Локалниот додаток е променет, но синхронизацијата на сметката не успеа.</value>
+  </data>
+  <data name="AccountRestoredStatus" xml:space="preserve">
+    <value>Сметката е обновена. Колекцијата и додатоците се синхронизирани.</value>
+  </data>
+  <data name="AccountSavedSessionExpiredStatus" xml:space="preserve">
+    <value>Зачуваната сесија истече. Повторно поврзете ја сметката.</value>
+  </data>
+  <data name="AccountRestoreFailedStatus" xml:space="preserve">
+    <value>Сметката не можеше да се синхронизира. Можете повторно да се обидете оттука.</value>
+  </data>
+  <data name="AccountLinkCancelledStatus" xml:space="preserve">
+    <value>Поврзувањето на сметката е откажано.</value>
+  </data>
+  <data name="AccountSynchronizedStatus" xml:space="preserve">
+    <value>Колекцијата и додатоците се синхронизирани.</value>
+  </data>
+  <data name="AccountSyncFailedStatus" xml:space="preserve">
+    <value>Синхронизацијата на сметката не успеа. Обидете се повторно.</value>
+  </data>
+  <data name="LibrarySyncDeferredStatus" xml:space="preserve">
+    <value>Зачувано локално; синхронизацијата на колекцијата ќе се повтори подоцна.</value>
+  </data>
+  <data name="DataExportRequiresAccountStatus" xml:space="preserve">
+    <value>Поврзете ја вашата Stremio сметка пред да извезете податоци.</value>
+  </data>
+  <data name="DataExportOpenFailedStatus" xml:space="preserve">
+    <value>Извезените податоци не можеа да се отворат.</value>
+  </data>
+  <data name="DataExportFailedStatus" xml:space="preserve">
+    <value>Корисничките податоци не можеа да се извезат. Обидете се повторно.</value>
+  </data>
+  <data name="CalendarSubscriptionRequiresAccountStatus" xml:space="preserve">
+    <value>Поврзете ја вашата Stremio сметка пред да се претплатите на календарот.</value>
+  </data>
+  <data name="CalendarNoNewEpisodes" xml:space="preserve">
+    <value>Нема нови епизоди за овој ден</value>
+  </data>
+  <data name="PasswordResetOpenFailedStatus" xml:space="preserve">
+    <value>Страницата за ресетирање на лозинката не можеше да се отвори.</value>
+  </data>
+  <data name="TraktRequiresAccountStatus" xml:space="preserve">
+    <value>Поврзете ја вашата Stremio сметка пред да го поврзете Trakt.</value>
+  </data>
+  <data name="TraktSessionExpiredStatus" xml:space="preserve">
+    <value>Вашата Stremio сесија истече. Повторно поврзете ја сметката.</value>
+  </data>
+  <data name="TraktDisconnectedStatus" xml:space="preserve">
+    <value>Trakt скробирањето е исклучено.</value>
+  </data>
+  <data name="AccountMissingUserIdStatus" xml:space="preserve">
+    <value>Stremio сметката нема валиден кориснички идентификатор.</value>
+  </data>
+  <data name="TraktAuthenticationOpenFailedStatus" xml:space="preserve">
+    <value>Страницата за автентикација на Trakt не можеше да се отвори.</value>
+  </data>
+  <data name="TraktCompleteInBrowserStatus" xml:space="preserve">
+    <value>Завршете ја автентикацијата на Trakt во прелистувачот, а потоа вратете се тука.</value>
+  </data>
+  <data name="TraktUpdateFailedStatus" xml:space="preserve">
+    <value>Trakt не можеше да се ажурира. Обидете се повторно.</value>
+  </data>
+  <data name="TraktAuthenticationPendingStatus" xml:space="preserve">
+    <value>Автентикацијата на Trakt сè уште не е завршена.</value>
+  </data>
+  <data name="TraktConnectedStatus" xml:space="preserve">
+    <value>Trakt скробирањето е поврзано.</value>
+  </data>
+  <data name="TraktRefreshFailedStatus" xml:space="preserve">
+    <value>Статусот на Trakt не можеше да се освежи. Вратете се тука за да се обидете повторно.</value>
+  </data>
+  <data name="CalendarSubscriptionOpenedStatus" xml:space="preserve">
+    <value>Претплатата на календарот на Stremio е отворена.</value>
+  </data>
+  <data name="CalendarSubscriptionFailedStatus" xml:space="preserve">
+    <value>Претплатата на календарот не можеше да се отвори.</value>
+  </data>
+  <data name="StreamsNoneInstallAddonStatus" xml:space="preserve">
+    <value>Не се пронајдени стримови. Инсталирајте додаток што го нуди овој наслов.</value>
+  </data>
+  <data name="StreamsAvailableFormat" xml:space="preserve">
+    <value>Достапни стримови: {0}</value>
+  </data>
+  <data name="StreamsFilteredFormat" xml:space="preserve">
+    <value>Стримови: {0} од {1}</value>
+  </data>
+  <data name="PlayUrlMagnetLink" xml:space="preserve">
+    <value>Пушти со URL/магнет врска</value>
+  </data>
+  <data name="ContinueWatchingEmptyText.Text" xml:space="preserve">
+    <value>Почнете да гледате филм или серија и ќе се појави тука.</value>
+  </data>
+  <data name="AccountSyncButton.Content" xml:space="preserve">
+    <value>Синхронизирај сметка</value>
+  </data>
+  <data name="ErrorDetailsButton.Content" xml:space="preserve">
+    <value>Детали за грешката</value>
+  </data>
+  <data name="MediaDetailsSummaryHeading.Text" xml:space="preserve">
+    <value>Опис</value>
+  </data>
+  <data name="EpisodeDetailsBackLabel.Text" xml:space="preserve">
+    <value>Епизоди</value>
+  </data>
+  <data name="EpisodeListHeading.Text" xml:space="preserve">
+    <value>Епизоди</value>
+  </data>
+  <data name="Seconds1Item.Content" xml:space="preserve">
+    <value>1 секунда</value>
+  </data>
+  <data name="Seconds3Item.Content" xml:space="preserve">
+    <value>3 секунди</value>
+  </data>
+  <data name="ShortcutDigitsRangeText.Text" xml:space="preserve">
+    <value>1  до  6</value>
+  </data>
+  <data name="ShortcutBackspaceText.Text" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="ShortcutCtrlSlashText.Text" xml:space="preserve">
+    <value>Ctrl + /</value>
+  </data>
+  <data name="ShortcutCtrlGText.Text" xml:space="preserve">
+    <value>Ctrl + G</value>
+  </data>
+  <data name="ShortcutSpaceText.Text" xml:space="preserve">
+    <value>Празно место</value>
+  </data>
+  <data name="ShortcutShiftNText.Text" xml:space="preserve">
+    <value>Shift + N</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Поставувања</value>
+  </data>
+  <data name="Addons" xml:space="preserve">
+    <value>Додатоци</value>
+  </data>
+  <data name="UninstallAction" xml:space="preserve">
+    <value>Деинсталирај</value>
+  </data>
+  <data name="ConfigureAction" xml:space="preserve">
+    <value>Конфигурирај</value>
+  </data>
+  <data name="SeasonSpecials" xml:space="preserve">
+    <value>Специјални</value>
+  </data>
+  <data name="SeasonNumberFormat" xml:space="preserve">
+    <value>Сезона {0}</value>
+  </data>
+  <data name="EpisodeNumberFormat" xml:space="preserve">
+    <value>Епизода {0}</value>
+  </data>
+  <data name="EpisodeLabel" xml:space="preserve">
+    <value>Епизода</value>
+  </data>
+  <data name="ContentTypeMovie" xml:space="preserve">
+    <value>Филм</value>
+  </data>
+  <data name="ContentTypeSeries" xml:space="preserve">
+    <value>Серија</value>
+  </data>
+  <data name="ContentTypeChannel" xml:space="preserve">
+    <value>Канал</value>
+  </data>
+  <data name="ContentTypeTv" xml:space="preserve">
+    <value>TV канал</value>
+  </data>
+  <data name="ContentTypeOther" xml:space="preserve">
+    <value>Останато</value>
+  </data>
+  <data name="ProfileMenuButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Отвори ги поставувањата на профилот</value>
+  </data>
+  <data name="DiscoverTypeCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Тип на содржина</value>
+  </data>
+  <data name="DiscoverCatalogCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Каталог</value>
+  </data>
+  <data name="DiscoverPreviewTrailerButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Трејлер</value>
+  </data>
+  <data name="DiscoverPreviewLibraryButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Додај во колекција</value>
+  </data>
+  <data name="DiscoverPreviewShowButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Покажи</value>
+  </data>
+  <data name="SubtitleForegroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Боја на превод</value>
+  </data>
+  <data name="SubtitleBackgroundColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Боја на позадина за превод</value>
+  </data>
+  <data name="SubtitleOutlineColorButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Боја на рамка за превод</value>
+  </data>
+  <data name="PlayerFullscreenButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Вклучување цел екран</value>
+  </data>
+  <data name="PlayerTimelineSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Позиција на репродукција</value>
+  </data>
+  <data name="PlayerPlayPauseButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Пушти или паузирај</value>
+  </data>
+  <data name="PlayerMuteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Исклучи звук</value>
+  </data>
+  <data name="PlayerVolumeSlider.AutomationProperties.Name" xml:space="preserve">
+    <value>Јачина на звук</value>
+  </data>
+  <data name="PlayerSpeedButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Брзина на репродукција</value>
+  </data>
+  <data name="PlayerSubtitleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Преводи</value>
+  </data>
+  <data name="PlayerAudioButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Аудио Траки</value>
+  </data>
+  <data name="PlayerScaleButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Скалирање на видеото</value>
+  </data>
+  <data name="PlayerMoreButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Повеќе опции за репродукција</value>
+  </data>
+  <data name="ErrorDetailsButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Отвори ги целосните детали за грешката</value>
+  </data>
+  <data name="LibraryActionButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Додај во колекција</value>
+  </data>
+  <data name="EpisodeDetailsBackButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Назад кон епизодите</value>
+  </data>
+  <data name="StreamProviderCombo.AutomationProperties.Name" xml:space="preserve">
+    <value>Давател на стримови</value>
+  </data>
+  <data name="DiscordActivityToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Функцијата Discord Rich Presence не е достапна во контејнерот на апликацијата Xbox.</value>
+  </data>
+  <data name="QuitOnCloseToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox управува со суспендирањето и затворањето на апликацијата.</value>
+  </data>
+  <data name="ExternalPlayerCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Надворешните десктоп плеери не се достапни во контејнерот на апликацијата Xbox.</value>
+  </data>
+  <data name="HardwareAccelerationToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Media Foundation управува со хардверското декодирање на Xbox.</value>
+  </data>
+  <data name="GpuVideoProcessingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Контролите на Nvidia за обработка на десктоп не се достапни во контејнерот на апликацијата Xbox.</value>
+  </data>
+  <data name="VideoModeCombo.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation го избира режимот на видео.</value>
+  </data>
+  <data name="AssSubtitleStylingToggle.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Xbox Media Foundation не дозволува промена на стилот на ASS преводите.</value>
+  </data>
+  <data name="AddStreamingUrlButton.AutomationProperties.HelpText" xml:space="preserve">
+    <value>Вградениот Xbox мотор не користи URL на надворешен сервер за стриминг.</value>
+  </data>
+  <data name="SeeAllCatalogFormat" xml:space="preserve">
+    <value>Види сè: {0}</value>
+  </data>
+  <data name="AddToLibrary" xml:space="preserve">
+    <value>Додај во колекција</value>
+  </data>
+  <data name="RemoveFromLibrary" xml:space="preserve">
+    <value>Отстрани од колекција</value>
+  </data>
+  <data name="MarkEpisodeWatched" xml:space="preserve">
+    <value>Означи ја епизодата како гледана</value>
+  </data>
+  <data name="MarkEpisodeUnwatched" xml:space="preserve">
+    <value>Означи ја епизодата како негледана</value>
+  </data>
+  <data name="AccountSyncDeferred" xml:space="preserve">
+    <value>Сметката е поврзана. Синхронизацијата не успеа; изберете „Синхронизирај сметка“ за да се обидете повторно.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Сите</value>
+  </data>
+  <data name="AllAddonTypes" xml:space="preserve">
+    <value>Сите</value>
+  </data>
+  <data name="AnonymousUser" xml:space="preserve">
+    <value>Анонимен корисник</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Исчисти пребарување</value>
+  </data>
+  <data name="ClipboardInvalidPlayUrl" xml:space="preserve">
+    <value>Привремената меморија не содржи важечка URL или магнет врска.</value>
+  </data>
+  <data name="CommunityAddons" xml:space="preserve">
+    <value>Заедница</value>
+  </data>
+  <data name="InstalledAddons" xml:space="preserve">
+    <value>Инсталиран</value>
+  </data>
+  <data name="LibraryEmptyStatus" xml:space="preserve">
+    <value>Вашата колекција е празна. Додајте филм или серија преку страницата со детали.</value>
+  </data>
+  <data name="LibraryNoMatchesStatus" xml:space="preserve">
+    <value>Ниту една ставка од колекцијата не одговара на избраните филтри.</value>
+  </data>
+  <data name="LoginOrSignup" xml:space="preserve">
+    <value>Влез / Регистрирај се</value>
+  </data>
+  <data name="PlaybackCompletionFailed" xml:space="preserve">
+    <value>Завршувањето на репродукцијата не можеше да се зачува. Обидете се повторно.</value>
+  </data>
+  <data name="PlaybackInfo" xml:space="preserve">
+    <value>Информации за репродукцијата</value>
+  </data>
+  <data name="PlayerScaleCrop" xml:space="preserve">
+    <value>Исечи</value>
+  </data>
+  <data name="PlayerScaleFit" xml:space="preserve">
+    <value>Прилагоди</value>
+  </data>
+  <data name="PlayerScaleStretch" xml:space="preserve">
+    <value>Растегни</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>барај</value>
+  </data>
+  <data name="SelectEpisodeForStreams" xml:space="preserve">
+    <value>Изберете епизода за да ги видите стримовите.</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>Статистика</value>
+  </data>
+  <data name="ToggleSubtitles" xml:space="preserve">
+    <value>Вклучи / исклучи преводи</value>
+  </data>
+  <data name="VideoScale" xml:space="preserve">
+    <value>Скалирање на видеото</value>
+  </data>
+</root>
